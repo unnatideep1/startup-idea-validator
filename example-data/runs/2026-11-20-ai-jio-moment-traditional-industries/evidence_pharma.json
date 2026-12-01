@@ -1,0 +1,560 @@
+{
+ "items": [
+  {
+   "id": "E202",
+   "claim": "AIOCD represents 12.4 lakh chemists, pharmacists and distributors",
+   "source_id": "S152",
+   "url": "https://aiocd.org/about-us/",
+   "accessed": "2026-11-22",
+   "quote": "representing 12.4 lakh chemists, pharmacists, and distributors",
+   "confidence": "high",
+   "questions": [
+    "Q2",
+    "Q13"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Association reach is a channel"
+  },
+  {
+   "id": "E203",
+   "claim": "Almost half of India's pharma distribution and retail businesses use Marg; 500,000+ subscribers; 850+ channel partners in 650+ cities",
+   "source_id": "S153",
+   "url": "https://india.entrepreneur.com/news-and-trends/jashvik-capital-commits-over-inr-400-cr-to-marg-erp-for/495344",
+   "accessed": "2026-11-22",
+   "quote": "In India, almost half of the pharmaceutical distribution and retail businesses use Marg's software solutions... more than 850 channel partners across over 650 cities",
+   "confidence": "medium",
+   "questions": [
+    "Q3",
+    "Q11",
+    "Q13"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Company claim"
+  },
+  {
+   "id": "E204",
+   "claim": "Jashvik Capital invested over Rs 400 crore in Marg, citing its AI-enabled ordering and payment solutions",
+   "source_id": "S153",
+   "url": "https://india.entrepreneur.com/news-and-trends/jashvik-capital-commits-over-inr-400-cr-to-marg-erp-for/495344",
+   "accessed": "2026-11-22",
+   "quote": "investment exceeding INR 400 crore in Marg ERP... We are particularly impressed with how Marg is enabling pharmaceutical companies through its ECOD platform and its AI-enabled ordering and payment solutions",
+   "confidence": "high",
+   "questions": [
+    "Q3",
+    "Q9"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Incumbent is funded to build AI ordering"
+  },
+  {
+   "id": "E205",
+   "claim": "Marg founders bought back the 49% stake held by PharmEasy's parent API Holdings in 2025",
+   "source_id": "S153",
+   "url": "https://india.entrepreneur.com/news-and-trends/jashvik-capital-commits-over-inr-400-cr-to-marg-erp-for/495344",
+   "accessed": "2026-11-22",
+   "quote": "Earlier this year, Marg ERP's founders repurchased a 49 percent stake previously held by API Holdings, parent company of PharmEasy and Thyrocare",
+   "confidence": "high",
+   "questions": [
+    "Q3",
+    "Q11"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "E206",
+   "claim": "AIOCD mandated near-expiry (LBE) claims be settled at MRP minus 25%, deadline 31 Dec 2025, because chemists face arbitrary deductions and delays",
+   "source_id": "S154",
+   "url": "https://www.pharmabiz.com/ArticleDetails.aspx?aid=182863&sid=1",
+   "accessed": "2026-11-22",
+   "quote": "all claims on returned near-expiry stock must be settled strictly at the prevailing industry standard of \"MRP minus 25%\"... not subjected to arbitrary deductions or protracted settlement delays that severely impact their daily working capital",
+   "confidence": "high",
+   "questions": [
+    "Q1",
+    "Q5",
+    "Q8"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Claims are rule-bound and computable"
+  },
+  {
+   "id": "E207",
+   "claim": "35 FDCs were banned in Nov 2025, forcing returns and separate credit notes across the trade",
+   "source_id": "S154",
+   "url": "https://www.pharmabiz.com/ArticleDetails.aspx?aid=182863&sid=1",
+   "accessed": "2026-11-22",
+   "quote": "sudden ban on 35 fixed dose combinations (FDCs)... initiate the return and withdrawal of all unsold FDC stock without delay... promptly issued appropriate and separate credit notes",
+   "confidence": "high",
+   "questions": [
+    "Q1",
+    "Q5"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Regulatory shocks create return/claim bursts"
+  },
+  {
+   "id": "E208",
+   "claim": "Abbott issued zero-value credit notes on 8% of return claims (Feb-May 2026) because its system could not find purchase references; manual review promised",
+   "source_id": "S155",
+   "url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=186692&sid=2",
+   "accessed": "2026-11-22",
+   "quote": "approximately 92 percent of all claims between February and May 2026 had been successfully processed. The remaining 8 percent were issued as zero-value notes because the company's internal system could not locate the relevant purchase references",
+   "confidence": "high",
+   "questions": [
+    "Q1",
+    "Q8"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Matching return to original invoice/batch is the core failure"
+  },
+  {
+   "id": "E209",
+   "claim": "Abbott needs a two-month manual exercise to verify mismatched claims",
+   "source_id": "S155",
+   "url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=186692&sid=2",
+   "accessed": "2026-11-22",
+   "quote": "Abbott requested a two-month window to complete this manual exercise",
+   "confidence": "high",
+   "questions": [
+    "Q1",
+    "Q8"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "E210",
+   "claim": "Rs 48,000 crore of pharma value is lost each year (expiry, overstock, unused, spurious, treatment failure), ~24% of domestic spend",
+   "source_id": "S156",
+   "url": "https://www.expresspharma.in/primus-partners-launches-thought-leadership-report-highlighting-nearly-%e2%82%b948000-crore-annual-pharma-value-leakage/",
+   "accessed": "2026-11-22",
+   "quote": "nearly ₹48,000 crore in pharmaceutical value is lost annually through inefficiencies that are largely preventable",
+   "confidence": "medium",
+   "questions": [
+    "Q1",
+    "Q6"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Mostly govt stock and household; not trade-only"
+  },
+  {
+   "id": "E211",
+   "claim": "AIOCD held a nationwide protest (May 2026) against e-pharmacy and quick-commerce deep discounting; online pharmacy market $3.71B in 2025 to $14.08B by 2034 (IMARC)",
+   "source_id": "S157",
+   "url": "https://www.businesstoday.in/industry/pharma/story/chemists-protest-online-medicine-sales-seek-tighter-regulation-of-e-pharmacies-532550-2026-05-20",
+   "accessed": "2026-11-22",
+   "quote": "Chemists and druggists across India on Wednesday staged a nationwide protest against online sale of medicines... valued at $3.71 billion in 2025 and is projected to reach $14.08 billion by 2034",
+   "confidence": "high",
+   "questions": [
+    "Q5",
+    "Q6"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Offline chemists under pressure, want tools to compete"
+  },
+  {
+   "id": "E212",
+   "claim": "E-pharmacy draft rules (2018) remain unnotified as of mid-2026; conflicting HC orders",
+   "source_id": "S158",
+   "url": "https://doctors108.com/articles/for-doctors/e-pharmacies-in-india-the-regulatory-limbo-explained/",
+   "accessed": "2026-11-22",
+   "quote": "The draft rules meant to do exactly that were first published in August 2018. As of mid-2026, they remain unnotified",
+   "confidence": "medium",
+   "questions": [
+    "Q5"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Regulatory uncertainty; avoid building that depends on dispensing online"
+  },
+  {
+   "id": "E213",
+   "claim": "Marg already sells ERP-to-ERP ordering, Marg Pay, WhatsApp payment reminders and PDF/Excel purchase import to distributors",
+   "source_id": "S159",
+   "url": "https://margcompusoft.com/pharma-software.html",
+   "accessed": "2026-11-22",
+   "quote": "Get Chemists' Orders Directly in Your Computer with ERP to ERP Ordering... Auto-payment reminders on WhatsApp... Import purchase bills directly from suppliers in Excel, CSV, or PDF",
+   "confidence": "high",
+   "questions": [
+    "Q3",
+    "Q11"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Ordering and payment layer is crowded"
+  },
+  {
+   "id": "E214",
+   "claim": "Marg markets '0% loss from expiry & dump stock' and near-expiry alerts",
+   "source_id": "S159",
+   "url": "https://margcompusoft.com/pharma-software.html",
+   "accessed": "2026-11-22",
+   "quote": "0% loss from expiry & dump stock... alerts near-expiry items, controls MRP and schemes",
+   "confidence": "medium",
+   "questions": [
+    "Q3",
+    "Q8"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Claims vs E208/E206 show problem not solved upstream"
+  },
+  {
+   "id": "E215",
+   "claim": "Marg licence costs Rs 10,300-26,000 + GST one-time, renewal Rs 3,750-9,000 + GST per year",
+   "source_id": "S160",
+   "url": "https://www.margsolutions.com/marg-software-price-list.php",
+   "accessed": "2026-11-22",
+   "quote": "Marg Basic Edition INR10300+18% GST... Marg Gold Edition INR26000+18% GST... Renewal Marg Basic INR3750... Marg Gold INR9000+18% GST",
+   "confidence": "medium",
+   "questions": [
+    "Q4"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "WTP anchor: ~Rs 4-9k/yr per shop for core software"
+  },
+  {
+   "id": "E216",
+   "claim": "QR/barcode traceability expanded from top-300 brands to all vaccines, antimicrobials, narcotics, psychotropics and anti-cancer drugs; deadlines 1 Jul 2027 and 1 Jul 2028",
+   "source_id": "S161",
+   "url": "https://www.raps.org/resource/asia-pacific-roundup-india-expands-mandatory-use-of-qr-codes-for-traceability-starts-phased-transition.html",
+   "accessed": "2026-11-22",
+   "quote": "expanding the use of QR codes to all vaccines, antimicrobials, narcotics, psychotropic substances, and anti-cancer drugs... must comply by 1 July 2027. The deadline for antimicrobials is 1 July 2028",
+   "confidence": "high",
+   "questions": [
+    "Q5",
+    "Q7",
+    "Q12"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "New machine-readable batch/expiry rail on packs"
+  },
+  {
+   "id": "E217",
+   "claim": "QR code carries batch, manufacture and expiry dates - enabling automatic return/claim matching",
+   "source_id": "S161",
+   "url": "https://www.raps.org/resource/asia-pacific-roundup-india-expands-mandatory-use-of-qr-codes-for-traceability-starts-phased-transition.html",
+   "accessed": "2026-11-22",
+   "quote": "the batch number, the date of manufacture, the date of expiry, the manufacturing license number",
+   "confidence": "high",
+   "questions": [
+    "Q7",
+    "Q12"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "E218",
+   "claim": "Most chemists keep Schedule H1 registers on paper notebooks with blanks and missing doctor reg numbers",
+   "source_id": "S162",
+   "url": "https://shelflifepro.in/blog/schedule-h1-digital-register-pharmacy-compliance",
+   "accessed": "2026-11-22",
+   "quote": "It is a ruled notebook... purchased from a medical stationery supplier for ₹200-400... the doctor registration number column is increasingly filled with just \"Dr. Sharma\"",
+   "confidence": "medium",
+   "questions": [
+    "Q1",
+    "Q5"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Vendor narrative, but specific"
+  },
+  {
+   "id": "E219",
+   "claim": "H1 register must record drug, batch, patient, doctor and reg number, kept 3 years; digital is acceptable if tamper-proof",
+   "source_id": "S162",
+   "url": "https://shelflifepro.in/blog/schedule-h1-digital-register-pharmacy-compliance",
+   "accessed": "2026-11-22",
+   "quote": "drug name (generic and brand), quantity, batch number, patient name and address, prescribing doctor's name and registration number, and date of sale. It specifies a minimum three-year retention period",
+   "confidence": "medium",
+   "questions": [
+    "Q5"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "E220",
+   "claim": "Marg rated 2.9/5 on customer support; 22 of 55 reviews are 1-star; complaints about partner support and rising AMC",
+   "source_id": "S163",
+   "url": "https://www.softwareadvice.com/erp/marg-erp-9-plus-profile/reviews/",
+   "accessed": "2026-11-22",
+   "quote": "Customer Support 2.9... Marg charges for Annual Subscription / Renewal... Local Support Charges you separately",
+   "confidence": "medium",
+   "questions": [
+    "Q8",
+    "Q4"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Opening for an AI layer sold outside the partner model"
+  },
+  {
+   "id": "E221",
+   "claim": "A chemist reported Marg printed 4 different bills with the same bill number during a drug inspection",
+   "source_id": "S163",
+   "url": "https://www.softwareadvice.com/erp/marg-erp-9-plus-profile/reviews/",
+   "accessed": "2026-11-22",
+   "quote": "Had an inspection by drug inspector. He asked for 4 bills, and the software printed 4 different bills with the same bill number",
+   "confidence": "low",
+   "questions": [
+    "Q8",
+    "Q5"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Single review"
+  },
+  {
+   "id": "E222",
+   "claim": "Retailio offers smart reorder, UPI invoice payment and embedded credit via Indifi, FlexiLoans, Rupifi (up to 45 days)",
+   "source_id": "S164",
+   "url": "https://www.indianstartuptimes.com/startup-deep-dive/retailio-deep-dive/",
+   "accessed": "2026-11-22",
+   "quote": "retailer app offers smart reorder recommendations, deals, and UPI or netbanking payment of outstanding invoices... Rupifi partnership offering retailers up to 45 days of credit",
+   "confidence": "medium",
+   "questions": [
+    "Q3",
+    "Q11",
+    "Q12"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Credit layer already contested"
+  },
+  {
+   "id": "E223",
+   "claim": "Pharmarack revenue Rs 41.8 cr FY25, down 7.9%; only $3.75M raised",
+   "source_id": "S165",
+   "url": "https://inc42.com/company/pharmarack/",
+   "accessed": "2026-11-22",
+   "quote": "Pharmarack reported revenue of ₹41.8 Cr in FY25, a decrease of 7.9% from FY24 (₹45.3 Cr)",
+   "confidence": "high",
+   "questions": [
+    "Q9",
+    "Q3"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Ordering-network revenue ceiling looks low"
+  },
+  {
+   "id": "E224",
+   "claim": "Chemist reordering still runs on salesman visits, paper/WhatsApp orders, informal credit, manual reconciliation across 6.5 lakh pharmacies and 65,000 distributors",
+   "source_id": "S166",
+   "url": "https://beststartup.in/fundly-ai-4-million-pre-series-a-pharma-india-2026/",
+   "accessed": "2026-11-22",
+   "quote": "An order is written on paper or WhatsApp. Payment happens days or weeks later in cash. Credit is informal. Reconciliation is manual. The same workflow repeats across 6.5 lakh pharmacies and 65,000 distributors",
+   "confidence": "medium",
+   "questions": [
+    "Q1",
+    "Q2"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Counts are secondary"
+  },
+  {
+   "id": "E225",
+   "claim": "Fundly.ai (AI-native ordering+payments+credit) raised $4M pre-Series A from Accel (Sep 2026); 4,100+ retailers in 24 cities",
+   "source_id": "S166",
+   "url": "https://beststartup.in/fundly-ai-4-million-pre-series-a-pharma-india-2026/",
+   "accessed": "2026-11-22",
+   "quote": "raised $4 million in a pre-Series A round co-led by existing investors Accel and Multiply Ventures... serves more than 4,100 retailers across 24 cities",
+   "confidence": "medium",
+   "questions": [
+    "Q9",
+    "Q10",
+    "Q11"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Modest traction vs Marg's base"
+  },
+  {
+   "id": "E226",
+   "claim": "Rio Health takes prescriptions by text/voice in Hindi, English or Hinglish; AI parses each order, pharmacist verifies; 30,000 orders in Sep 2026, ~80% repeat",
+   "source_id": "S167",
+   "url": "https://founderland.ai/articles/rio-health-raises-45m-to-scale-20-minute-pharmacy-network-mukyxv4i",
+   "accessed": "2026-11-22",
+   "quote": "text or voice-message a prescription in Hindi, English or Hinglish, send a photo... An AI system parses each order, then a licensed pharmacist verifies it... more than 30,000 orders in September 2026, with nearly 80 percent coming from repeat customers",
+   "confidence": "medium",
+   "questions": [
+    "Q10",
+    "Q14",
+    "Q9",
+    "Q6"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "AI order parsing in Indian languages works at scale"
+  },
+  {
+   "id": "E227",
+   "claim": "CDSCO 2025 guidance: retailer must record expired stock and return to supplier within 30 days of expiry (Hindi press)",
+   "source_id": "S168",
+   "url": "https://www.aajtak.in/information/story/what-happens-to-expired-medicines-returned-to-pharmacy-companies-tstf-dskc-2630250-2026-08-26",
+   "accessed": "2026-11-22",
+   "quote": "रिटेलर के लिए यह भी कहा गया है कि वह एक्सपायरी के 30 दिनों के भीतर संबंधित स्टॉक को उस सप्लायर या निर्माता को वापस करे",
+   "confidence": "medium",
+   "questions": [
+    "Q5",
+    "Q14"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Guidance dated 27 May 2025"
+  },
+  {
+   "id": "E228",
+   "claim": "IPM Rs 2.46 lakh crore in FY26 (+8.8%, Pharmarack); IQVIA MAT Aug 2026 Rs 2.71 lakh crore (+12.3%)",
+   "source_id": "S169",
+   "url": "https://pharmarketin.com/indian-pharmaceutical-market-2026-size-growth-structure/",
+   "accessed": "2026-11-22",
+   "quote": "The Indian pharmaceutical market reached ₹2.46 lakh crore in FY26 (April 2025 to March 2026) with 8.8% growth",
+   "confidence": "medium",
+   "questions": [
+    "Q2",
+    "Q6"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Secondary compilation"
+  },
+  {
+   "id": "E229",
+   "claim": "From Oct 2025, GST IMS lets recipients hold credit notes one period and declare partial ITC reversal; IMS live since 14 Oct 2024",
+   "source_id": "S170",
+   "url": "https://tallysolutions.com/gst/gst-ims-and-gstr-2b-new-mechanism-to-correct-itc-mismatches-in-gstr-3b/",
+   "accessed": "2026-11-22",
+   "quote": "From the October 2025 tax period, the Goods and Services Tax Network (GSTN) added two options for credit notes. You can keep a credit note pending for one tax period",
+   "confidence": "high",
+   "questions": [
+    "Q7",
+    "Q12"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Every expiry/return credit note now flows through a public rail"
+  },
+  {
+   "id": "E230",
+   "claim": "Distributors on Marg still have staff copy-pasting order numbers and LR details into WhatsApp Web all day; Marg is on-prem with no public API",
+   "source_id": "S171",
+   "url": "https://richautomate.in/blog/marg-erp-whatsapp-integration-india-2026-setup-guide",
+   "accessed": "2026-11-22",
+   "quote": "tired of a staff member copy-pasting order numbers and LR details into WhatsApp Web all day... almost always on a Windows machine or small server in your own office",
+   "confidence": "medium",
+   "questions": [
+    "Q1",
+    "Q8"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Manual WhatsApp labour persists"
+  },
+  {
+   "id": "E231",
+   "claim": "WhatsApp utility messages cost about Rs 0.10-0.50 each via BSPs",
+   "source_id": "S171",
+   "url": "https://richautomate.in/blog/marg-erp-whatsapp-integration-india-2026-setup-guide",
+   "accessed": "2026-11-22",
+   "quote": "Order confirmation | Utility | ₹0.10 / message + Meta bills you direct | ₹0.50 / message",
+   "confidence": "medium",
+   "questions": [
+    "Q4",
+    "Q12"
+   ],
+   "industries": [
+    "Pharma distribution"
+   ],
+   "notes": "Channel cost is negligible"
+  }
+ ],
+ "dry_sources": [],
+ "idea_seeds": [
+  {
+   "idea": "AI expiry/returns & claims agent for distributors: reads chemist return lists (photos/WhatsApp), matches each strip to original invoice and batch (QR where present), computes LBE at agreed rules (MRP-25%), files claims to each manufacturer/CFA and chases credit notes, reconciling them in GST IMS. Distributor pays per claim recovered (take rate) or ~Rs 1-3k/month.",
+   "why": "Claim matching failures and manual reviews are the visible rupee pain (zero-value notes, LBE disputes); new QR and IMS rails make matching automatable; Marg focuses on ordering/payment, not claims recovery.",
+   "evidence": [
+    "E206",
+    "E207",
+    "E208",
+    "E209",
+    "E216",
+    "E217",
+    "E229",
+    "E214"
+   ]
+  },
+  {
+   "idea": "Hindi/Hinglish WhatsApp + voice order agent sitting on top of the distributor's existing Marg/on-prem ERP: chemist sends voice note or photo of a list, AI maps to SKUs, checks stock/scheme, posts order; sold via Marg channel partners or AIOCD state units at ~Rs 500-1,000/month per distributor.",
+   "why": "Ordering still on paper/WhatsApp with staff copy-pasting; AI order parsing in Hindi works (Rio Health); but Marg's AI ordering push means it must be a layer that partners resell, not a rival ERP.",
+   "evidence": [
+    "E224",
+    "E230",
+    "E226",
+    "E203",
+    "E204",
+    "E231"
+   ]
+  },
+  {
+   "idea": "Chemist compliance co-pilot: auto-fills Schedule H1 register from billing + prescription photo, flags DPCO/MRP and banned-FDC stock, and generates expiry return lists within the 30-day CDSCO window; chemists pay ~Rs 200-400/month, upsold by distributors.",
+   "why": "Paper registers and inspection risk; frequent rule shocks (FDC ban, MRP changes); offline chemists under e-pharmacy pressure need cheap tools; price anchored to Marg renewal Rs 4-9k/yr.",
+   "evidence": [
+    "E218",
+    "E219",
+    "E207",
+    "E227",
+    "E211",
+    "E215",
+    "E221"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,414 @@
+{
+ "industry": "Jewellery retail & manufacturing",
+ "sources": [
+  {
+   "id": "S112",
+   "name": "RBI Master Directions - lending against gold and silver collateral",
+   "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12859",
+   "type": "government/regulatory",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q5",
+    "Q7",
+    "Q12"
+   ],
+   "why": "Binding rules on assaying, valuation, LTV and e-certificates for gold loans",
+   "credibility": 5,
+   "recency": "2025-06 (in force 2026)",
+   "bias": "none (regulator)",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S113",
+   "name": "Bhaskar English - CAG report on BIS hallmarking inspection lapse",
+   "url": "https://www.bhaskarenglish.in/national/news/cag-report-bis-hallmarked-gold-purity-inspection-lapse-139701033.html",
+   "type": "local-language press / audit",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q5",
+    "Q8",
+    "Q2"
+   ],
+   "why": "CAG draft audit numbers on BIS licence holders and inspections",
+   "credibility": 4,
+   "recency": "2026-11-16",
+   "bias": "reports draft audit; mild sensational framing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S114",
+   "name": "Bhaskar Digital - CAG flags BIS lapses (English desk of Dainik Bhaskar)",
+   "url": "https://english.bhaskardigital.com/hallmarked-gold-purity-under-scanner-cag-flags-bis-lapses-81-of-jewellers-missed-inspection-in-2024-25/",
+   "type": "local-language press / audit",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q5",
+    "Q12"
+   ],
+   "why": "Second write-up of CAG draft; HUID verification via BIS Care app",
+   "credibility": 4,
+   "recency": "2026-11-16",
+   "bias": "consumer framing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S115",
+   "name": "CaratOS guide - jewellery stock management and HUID",
+   "url": "https://caratos.co.in/guides/jewellery-stock-management-huid/",
+   "type": "competitor / compliance guide",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q1",
+    "Q5",
+    "Q12",
+    "Q14"
+   ],
+   "why": "Plain description of per-piece record keeping, BIS district list and exemptions; Hindi version offered",
+   "credibility": 3,
+   "recency": "2026-10-25",
+   "bias": "vendor content",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S116",
+   "name": "GehnaERP vs Marg ERP 2026 comparison",
+   "url": "https://www.gehnaerp.com/resources/blog/gehnaerp-vs-marg-erp-2026-which-jewellery-software-fits-your-shop",
+   "type": "competitor & pricing",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q3",
+    "Q4",
+    "Q9",
+    "Q13"
+   ],
+   "why": "Leading jewellery-only cloud ERP; user count, Marg licence price, channel (dealer vs direct WhatsApp)",
+   "credibility": 3,
+   "recency": "2026-06-15",
+   "bias": "vendor comparing itself to rival",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S117",
+   "name": "Karigar ERP homepage and pricing page",
+   "url": "https://karigarerp.in/pricing",
+   "type": "competitor & pricing",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q1",
+    "Q3",
+    "Q4"
+   ],
+   "why": "Published monthly prices; states the karigar notebook problem",
+   "credibility": 3,
+   "recency": "2026",
+   "bias": "vendor",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S118",
+   "name": "ERIONT - jewellery manufacturing software (Jaipur)",
+   "url": "https://eriont.com/jewellery-software/manufacturing/",
+   "type": "competitor & pricing",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q1",
+    "Q3",
+    "Q4",
+    "Q8"
+   ],
+   "why": "Published cost bands by segment (off-the-shelf vs custom) and the trigger for buying (gold-loss dispute)",
+   "credibility": 3,
+   "recency": "2026",
+   "bias": "vendor selling custom builds",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S119",
+   "name": "JewelKhata - Best jewellery software in India 2026 (5 apps compared)",
+   "url": "https://jewelkhata.app/blog/best-jewellery-software-india-2026",
+   "type": "competitor review / customer voice proxy",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q3",
+    "Q8",
+    "Q14"
+   ],
+   "why": "Shows gaps of Khatabook/generic tools for jewellers; languages offered",
+   "credibility": 2,
+   "recency": "2026-05-01",
+   "bias": "vendor ranking itself first",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S120",
+   "name": "Fortiv Solutions case study - AI-native jewellery retail OS",
+   "url": "https://fortivsolutions.in/case-studies/ai-native-jewellery-retail-os",
+   "type": "competitor / AI case study",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q1",
+    "Q3",
+    "Q10",
+    "Q14"
+   ],
+   "why": "Only found AI deployment in Indian jewellery retail with reported outcomes; Gujarati/Hindi WhatsApp AI",
+   "credibility": 2,
+   "recency": "2026",
+   "bias": "client-reported, unaudited",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S121",
+   "name": "JewelMaker.ai homepage",
+   "url": "https://jewelmaker.ai/",
+   "type": "competitor",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q3",
+    "Q13",
+    "Q14"
+   ],
+   "why": "Small vendor; training languages and claimed customer count",
+   "credibility": 2,
+   "recency": "2025-04",
+   "bias": "vendor testimonials",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S122",
+   "name": "Orozone Jewel News - Aurevia AI design-to-CAD",
+   "url": "https://www.orozonejewelnews.in/article?slug=aurevia-targets-jewellery-s-design-to-cad-bottleneck-with-ai-powered-workflow",
+   "type": "trade press / newcomer",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q3",
+    "Q6",
+    "Q9",
+    "Q10"
+   ],
+   "why": "Trade press on AI CAD newcomer for manufacturers",
+   "credibility": 3,
+   "recency": "2026-09-08",
+   "bias": "trade-press PR-like",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S123",
+   "name": "IBEF - Gems and Jewellery Industry in India",
+   "url": "https://www.ibef.org/industry/gems-jewellery-india",
+   "type": "government-affiliated industry data",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q2",
+    "Q6"
+   ],
+   "why": "Market size, players, employment",
+   "credibility": 4,
+   "recency": "2026-08",
+   "bias": "promotional govt trust",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S124",
+   "name": "Kotak MF blog - India gold loan market 2026 (citing Motilal Oswal, TransUnion CIBIL)",
+   "url": "https://www.kotakmf.com/Information/blogs/india-gold-loan-market-growth-rbi-rules",
+   "type": "demand signal / market data",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q2",
+    "Q6",
+    "Q7"
+   ],
+   "why": "Gold loan market size and growth by state",
+   "credibility": 4,
+   "recency": "2026-10-22",
+   "bias": "AMC marketing, cites third parties",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S125",
+   "name": "ETBFSI - NBFC gold loan portfolio up 69.9% (RBI data)",
+   "url": "https://bfsi.economictimes.indiatimes.com/articles/nbfc-gold-loan-portfolio-rises-699-yoy-to-33-lakh-crore-by-may-2026-rbi-report/132239216",
+   "type": "news / RBI data",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q2",
+    "Q6"
+   ],
+   "why": "RBI sectoral NBFC data on gold loans",
+   "credibility": 4,
+   "recency": "2026-07-07",
+   "bias": "none",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S126",
+   "name": "The Hindu BusinessLine - Old gold finds new life",
+   "url": "https://www.thehindubusinessline.com/markets/gold/old-gold-finds-new-life-as-prices-hit-record-highs/article69545316.ece",
+   "type": "news / customer & retailer voice",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q1",
+    "Q6"
+   ],
+   "why": "CEO quotes on old-gold exchange share and processing costs",
+   "credibility": 4,
+   "recency": "2025-05-06",
+   "bias": "none",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S127",
+   "name": "SRF Capital Studio - cash for gold business white paper",
+   "url": "https://srfcapital.studio/resources/articles/cash-for-gold-business",
+   "type": "industry analysis",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q2",
+    "Q6",
+    "Q11"
+   ],
+   "why": "Recycled gold volumes, spread pool, value of the trusted counter",
+   "credibility": 3,
+   "recency": "2026-10-14",
+   "bias": "advisory firm, attributes figures",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S128",
+   "name": "Entrackr - GIVA raises $100M+",
+   "url": "https://entrackr.com/news/giva-raises-over-100-mn-in-funding-round-led-by-multiples-pe-12779542",
+   "type": "funding news",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q9"
+   ],
+   "why": "Newcomer success in organised jewellery retail",
+   "credibility": 4,
+   "recency": "2026-11-03",
+   "bias": "company press release",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S129",
+   "name": "Economic Times - Gold loan fintechs build own loan books",
+   "url": "https://economictimes.indiatimes.com/tech/technology/gold-loan-fintech-companies-build-own-loan-books-as-rbi-tightens-norms/printarticle/130476169.cms",
+   "type": "funding news / competitor",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q3",
+    "Q5",
+    "Q9",
+    "Q11"
+   ],
+   "why": "Rupeek/Indiagold/Oro strategy shift under RBI rules",
+   "credibility": 4,
+   "recency": "2026-04-24",
+   "bias": "anonymous executives",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S130",
+   "name": "Terra Insight - Old-gold exchange GST Rule 32(5) valuation",
+   "url": "https://www.terra-insight.com/insights/old-gold-exchange-new-purchase-reconciliation-section-194ia-india/",
+   "type": "compliance / tax practitioner",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q1",
+    "Q5",
+    "Q8",
+    "Q12"
+   ],
+   "why": "Explains GST, TCS and register mistakes in old-gold exchange that trigger notices",
+   "credibility": 3,
+   "recency": "2026-07-01",
+   "bias": "vendor of reconciliation software",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S131",
+   "name": "PIB press note - BIS hallmarking/HUID statistics (Oct 2026)",
+   "url": "https://pib.gov.in/PressNoteDetails.aspx?id=160709&NoteId=160709&ModuleId=3&reg=48&lang=2",
+   "type": "government/regulatory",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q2",
+    "Q5",
+    "Q7"
+   ],
+   "why": "Official HUID counts and registered jewellers; page returned 403 so not usable as evidence",
+   "credibility": 5,
+   "recency": "2026-11-05",
+   "bias": "government",
+   "access": "scrape",
+   "india_relevance": "high"
+  }
+ ],
+ "gaps": [
+  "Q13 buyer route: no association (GJC/IBJA) membership or channel data opened; dealer vs direct only from vendor pages",
+  "Q14 language: only vendor pages; no vernacular forum/YouTube opened",
+  "Q12 rails: no public HUID API; AA/ULI/ONDC use by jewellers not evidenced",
+  "Q8 customer voice: Play Store/appbrain reviews and Naukri job posts failed to load (timeouts/DNS)",
+  "PIB HUID stats (S131) and Business Standard Gullak funding returned 403",
+  "Q9: no funding found for jewellery B2B SaaS/AI vendors specifically"
+ ]
+}

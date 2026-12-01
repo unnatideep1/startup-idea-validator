@@ -1,0 +1,180 @@
+{
+ "agree_top3": true,
+ "rows": [
+  {
+   "name": "CA & tax practices (AI for multi-client GST, IMS and e-invoice work)",
+   "scan_score": 82,
+   "recheck_score": 77,
+   "scan_rank": 1,
+   "recheck_rank": 1,
+   "diff": -5
+  },
+  {
+   "name": "Cross-industry: MSME credit & receivables AI on AA, ULI, GST and TReDS data (sold to lenders)",
+   "scan_score": 76,
+   "recheck_score": 76,
+   "scan_rank": 2,
+   "recheck_rank": 2,
+   "diff": 0
+  },
+  {
+   "name": "Tier-2 hospitals & diagnostics (insurance and Ayushman claims)",
+   "scan_score": 73,
+   "recheck_score": 64,
+   "scan_rank": 3,
+   "recheck_rank": 3,
+   "diff": -9
+  },
+  {
+   "name": "Cross-industry: MSME back-office & compliance sold direct (GST, e-invoicing, Tally)",
+   "scan_score": 67,
+   "recheck_score": 63,
+   "scan_rank": 4,
+   "recheck_rank": 4,
+   "diff": -4
+  },
+  {
+   "name": "Construction & contractors",
+   "scan_score": 62,
+   "recheck_score": 59,
+   "scan_rank": 5,
+   "recheck_rank": 11,
+   "diff": -3
+  },
+  {
+   "name": "Cross-industry: vernacular voice & WhatsApp AI agents for MSME sales and support",
+   "scan_score": 61,
+   "recheck_score": 62,
+   "scan_rank": 6,
+   "recheck_rank": 7,
+   "diff": 1
+  },
+  {
+   "name": "Hotels & restaurants",
+   "scan_score": 61,
+   "recheck_score": 58,
+   "scan_rank": 7,
+   "recheck_rank": 13,
+   "diff": -3
+  },
+  {
+   "name": "Jewellery retail & manufacturing",
+   "scan_score": 60,
+   "recheck_score": 63,
+   "scan_rank": 8,
+   "recheck_rank": 5,
+   "diff": 3
+  },
+  {
+   "name": "Kirana & FMCG distributors (general trade)",
+   "scan_score": 58,
+   "recheck_score": 59,
+   "scan_rank": 9,
+   "recheck_rank": 12,
+   "diff": 1
+  },
+  {
+   "name": "MSME manufacturing clusters (engineering & auto components)",
+   "scan_score": 58,
+   "recheck_score": 60,
+   "scan_rank": 10,
+   "recheck_rank": 10,
+   "diff": 2
+  },
+  {
+   "name": "Dairy cooperatives & private dairies",
+   "scan_score": 54,
+   "recheck_score": 57,
+   "scan_rank": 11,
+   "recheck_rank": 14,
+   "diff": 3
+  },
+  {
+   "name": "Freight trucking (small fleet operators)",
+   "scan_score": 54,
+   "recheck_score": 53,
+   "scan_rank": 12,
+   "recheck_rank": 16,
+   "diff": -1
+  },
+  {
+   "name": "Pharma distribution & chemists",
+   "scan_score": 53,
+   "recheck_score": 62,
+   "scan_rank": 13,
+   "recheck_rank": 9,
+   "diff": 9
+  },
+  {
+   "name": "Textiles & garments",
+   "scan_score": 52,
+   "recheck_score": 63,
+   "scan_rank": 14,
+   "recheck_rank": 6,
+   "diff": 11
+  },
+  {
+   "name": "Schools & coaching centres",
+   "scan_score": 52,
+   "recheck_score": 54,
+   "scan_rank": 15,
+   "recheck_rank": 15,
+   "diff": 2
+  },
+  {
+   "name": "Cross-industry: ONDC seller-side AI (catalog, listing, order handling)",
+   "scan_score": 51,
+   "recheck_score": 53,
+   "scan_rank": 16,
+   "recheck_rank": 18,
+   "diff": 2
+  },
+  {
+   "name": "Agriculture & FPOs",
+   "scan_score": 50,
+   "recheck_score": 51,
+   "scan_rank": 17,
+   "recheck_rank": 20,
+   "diff": 1
+  },
+  {
+   "name": "Real estate brokerage",
+   "scan_score": 48,
+   "recheck_score": 52,
+   "scan_rank": 18,
+   "recheck_rank": 19,
+   "diff": 4
+  },
+  {
+   "name": "State & municipal departments",
+   "scan_score": 47,
+   "recheck_score": 47,
+   "scan_rank": 19,
+   "recheck_rank": 21,
+   "diff": 0
+  },
+  {
+   "name": "MSME exporters (trade documentation & export compliance)",
+   "scan_score": null,
+   "recheck_score": 62,
+   "recheck_rank": 8,
+   "added_by_recheck": true
+  },
+  {
+   "name": "Insurance agents & POSPs",
+   "scan_score": null,
+   "recheck_score": 53,
+   "recheck_rank": 17,
+   "added_by_recheck": true
+  }
+ ],
+ "sensitivity": "Top 2 (CA, MSME credit to lenders) stay top 2 under any single \u00b11 criterion change in either scan. Slot 3 is fragile in the recheck: hospitals 64 vs jewellery 63, textiles 63, MSME exporters 62, pharma distribution 62 \u2014 a single \u22121 on hospitals or +1 on any of those swaps it.",
+ "biggest_disagreements": [
+  "Textiles & garments +11 (52\u219263)",
+  "Pharma distribution +9 (53\u219262)",
+  "Tier-2 hospitals \u22129 (73\u219264)",
+  "Construction rank 5\u219211",
+  "Hotels rank 7\u219213"
+ ],
+ "kills_agree": "Both kill vernacular WhatsApp agents (Meta free Business AI); recheck also kills MSME back-office sold direct (TallyPrime bundles AI reconciliation)."
+}

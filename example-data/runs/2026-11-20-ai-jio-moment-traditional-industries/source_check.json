@@ -1,0 +1,147 @@
+{
+  "verdict": "PASS",
+  "round": 2,
+  "rounds": 2,
+  "gaps": [
+    "1. Q3/Q4/Q8 (CA & tax practices): the main GST/IMS reconciliation incumbents are missing; only Tally and Suvit are covered. Add product and pricing pages for ClearTax Clear GST (https://cleartax.in/s/gst-software), Masters India (https://www.mastersindia.co), IRIS GST (https://irisgst.com) and Zoho Books GST, plus a CA-tool comparison such as https://softwaresforca.com/compare/clear-gst-vs-masters-india. Also rename S17: suvit.io/pricing now redirects to Vyapar TaxOne (https://taxone.vyapar.com/pricing).",
+    "2. Q12/Q5 (CA & tax practices): the plan does not cover the terms for accessing the GSTN rail. Add GSTN's GSP/ASP list and API terms (https://www.gstn.org.in or https://developer.gst.gov.in). GSPs must sign an affidavit not to use GST data to sell financial products. That rule matters for any CA-to-credit cross-sell and for the MSME credit idea.",
+    "3. Q5 (all three industries): the question asks what approvals the product itself needs, but no source covers data or AI rules for the product. Add the DPDP Rules 2025 (MeitY, notified 14 Nov 2025: https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa), which cover financial and health data. For lenders, add the RBI FREE-AI committee report, Aug 2025 (https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306). For hospitals, add the ABDM/NHA health data management policy.",
+    "4. Q4 (MSME credit (lenders)): there is no actual price point for the per-call or per-file model, and the plan's own gap list admits this. Add public procurement documents that show how lenders buy and the price bands, for example the UIIC RFP for an Account Aggregator TSP (https://uiic.co.in/web/rfp-selection-technology-service-provider-tsp-supply-implementation-customization-integration-and), PSU bank RFPs for bank-statement analysers or lending platforms on https://eprocure.gov.in or https://gem.gov.in, and any public AA/TSP price lists (Setu, Finvu, OneMoney).",
+    "5. Q1/Q2 (Tier-2 hospitals): the plan says rejection and deduction rates and private empanelment counts are unpublished, but parliamentary data exists. Add Lok Sabha unstarred question AU1210, 2026 (https://sansad.in/getFile/loksabhaquestions/annex/187/AU1210_CaCGNZ.pdf?source=pqals): 15,733 private empanelled hospitals and a 15/30-day claim turnaround time. Add state-level rejection and deduction figures, e.g. the J&K assembly panel data reported by KNO (https://www.kashmirnewsobserver.com/top-stories/rs-601-cr-ayushman-bharat-claims-pending-in-jandk-health-department-tells-assembly-panel-kno-209125). Add one academic study, e.g. BMC Health Services Research 2024 on PM-JAY (https://link.springer.com/article/10.1186/s12913-024-11393-2). The hospital rows currently have no academic or parliamentary source.",
+    "6. Q1 (CA & tax practices): the only time and cost figure for manual GST/IMS work is Tally's own blog (S20), which is vendor-heavy. Add an independent source, such as the LocalCircles GST small-business survey (https://www.localcircles.com/a/press/page/gst-small-business-survey), where 75% name invoice matching as their top GST issue and 50% report higher accounting costs, or an ICAI or CAclubindia practitioner survey.",
+    "7. Q11 (value capture): every source is from a company or rail operator (NPCI stats, Pine Labs prospectus, Paytm annual report, Razorpay financials), so no source explains why value pooled where it did. Add a neutral analysis such as BIS Papers 152, 'Lessons from UPI' (https://www.bis.org/publ/bppdf/bispap152_e_rh.pdf), and the government zero-MDR policy on UPI (PIB or MeitY notification). Zero MDR is the main reason the rail captured little value and the layers above it captured more, which is the implication the brief asks for.",
+    "8. Q14 (language) and the local-language requirement: there are no sources in languages other than Hindi for the target states (Gujarat, Maharashtra), and the plan admits this. The only local-language source for MSME credit is a lender's own Hindi blog (S41, IIFL). Add a Gujarati or Marathi business source, such as Divya Bhaskar (https://www.divyabhaskar.co.in) or Lokmat (https://www.lokmat.com) coverage of GST IMS or Ayushman dues. Also add one borrower-side Hindi source, such as Hindi YouTube or forum threads on business-loan rejection or AA consent.",
+    "9. Vague entries: several sources point to a homepage rather than a specific document. Replace them with the exact page: S16 ICAI homepage with the 76th Annual Report PDF; S54 AHPI homepage with a specific AHPI statement on PM-JAY dues or rates; S42 FACE homepage with a specific FACE report; S39 the r/IndiaBusiness root with a search URL; S12 ONDC homepage with ONDC network statistics (or drop it, since none of the three industries uses ONDC)."
+  ],
+  "resolved": [
+    "1. GST incumbents added: ClearTax (S56), Masters India (S57), IRIS/Sovos (S58), Zoho Books pricing (S59), SoftwaresForCA price bands (S60); S17 now Vyapar TaxOne pricing.",
+    "2. GSTN rail terms added: GSP eligibility PDF with the no-financial-product-selling affidavit (S61, verified), GSP list (S62), API portal (S63).",
+    "3. Product rules added: DPDP Rules 2025 (S91, S64), RBI FREE-AI (S65) and model-risk draft (S66), ABDM health data policy (S67).",
+    "4. Lender buying and price bands added: Union Bank and GeM statement-analysis tenders (S68, S70), UIIC AA-TSP RFP (S69), Sahamati AA rate card via press (S71-S72), price examples (S73-S74), Sahamati fees (S75).",
+    "5. Hospital data added: Lok Sabha AU1210 (S76, verified: 15/30-day claim TAT), J&K pending/rejected/deducted split (S77), Marathe et al. BMC HSR 2025 (S78, verified: 13% private empanelment in Maharashtra).",
+    "6. Independent CA pain source added: LocalCircles GST survey (S79) and CAclubindia 2026 IMS/ITC playbook (S80).",
+    "7. Neutral value-capture analysis added: BIS Papers 152 (S81) and the MDR policy trail (S82 verified: new MDR above Rs 2,000, about 96% of P2M stays free; S83, S84).",
+    "8. Regional languages added: Marathi Lokmat on MJPJAY hospital arrears (S85, S86 verified: Rs 647 cr), Gujarati GST/ITC coverage (S87, S88), Hindi borrower-side sources (S89, S90).",
+    "9. Homepage entries replaced with specific pages: S16 ICAI annual report PDF, S54 AHPI statement on PM-JAY dues, S42 FACE report PDF, S39 Reddit search, S12 ONDC open data, S10 Entrackr search."
+  ],
+  "unresolved_gaps": [
+    "Lender prices are still indirect. The AA rate card is known only from press reports, the tenders show total value rather than per-file prices, and Perfios and FinBox publish no price lists. Confirm per-call prices in interviews.",
+    "No public voice from lender credit heads. Lender-side pain needs 5-10 interviews.",
+    "Independent CA time-cost data predates IMS (LocalCircles, 2022). Post-IMS hours per client still come from Tally and practitioner articles.",
+    "Hospital rejection and deduction rates exist only for some states (J&K, Maharashtra). There is no national split by hospital size.",
+    "No Gujarati source covers GST IMS specifically, and Tamil and Telugu are not covered."
+  ],
+  "independent_list_size": 41,
+  "overlap": 29,
+  "coverage": {
+    "method": "Distinct source types per question x shortlisted industry (sources tagged to the industry and question).",
+    "cells_checked": 42,
+    "cells_below_3_types": 0,
+    "notes": "Every question has at least 3 types for every industry. Several cells reach 3 only through the 12 cross-cutting sources (S01-S12), which are tagged to all three industries: Q11 for all, Q12 for CA and hospitals, Q13 for CA and hospitals. Gaps 4, 5 and 7 cover the cells where the types are present but the substance is thin."
+  },
+  "lopsidedness": "Not lopsided. Industry-specific sources: CA & tax practices 13, MSME credit (lenders) 17, Tier-2 hospitals 13, plus 12 cross-cutting sources. Credit is slightly heavier but within tolerance.",
+  "bias_check": {
+    "too_global": "No. Only S01 and S38 have medium India relevance.",
+    "stale": "Mostly fine. S38 (G2 Perfios reviews, 2023-24) is the oldest customer-voice source and has medium India relevance.",
+    "paywalled": "Minor. Tracxn and Inc42 are freemium. NPCI, G2 and Naukri need a browser, and the plan notes this.",
+    "single_type": "No. Types are well spread across government, public rails, competitors, customer voice, demand, funding, industry body and trade media.",
+    "vendor_heavy": "Partly. CA people-hours come from Tally (S20), hospital pain from the Hodo HIS vendor blog (S51), and TReDS size from an RXIL-sourced article (S32). See gaps 4, 6 and 7.",
+    "vague": "Yes. Several homepage entries (S10, S12, S16, S39, S42, S54). See gap 9."
+  },
+  "spot_checks": [
+    {
+      "id": "S13",
+      "url": "https://tutorial.gst.gov.in/userguide/returns/FAQ_IMS_Dashboard.htm",
+      "status": 200,
+      "on_topic": true
+    },
+    {
+      "id": "S17",
+      "url": "https://www.suvit.io/pricing",
+      "status": 200,
+      "on_topic": true,
+      "note": "Redirects to taxone.vyapar.com/pricing (Suvit rebranded as Vyapar TaxOne)"
+    },
+    {
+      "id": "S22",
+      "url": "https://www.caclubindia.com/forum/gst-invoices-no-action-ims-612491.asp",
+      "status": 200,
+      "on_topic": true,
+      "note": "IMS 'no action' thread, Apr 2025"
+    },
+    {
+      "id": "S25",
+      "url": "https://www.youtube.com/watch?v=8wqwJSV-0kc",
+      "status": 200,
+      "on_topic": true,
+      "note": "Hindi: IMS offline tool / GSTR-2B reconciliation"
+    },
+    {
+      "id": "S31",
+      "url": "https://egazette.gov.in/WriteReadData/2024/258523.pdf",
+      "status": 200,
+      "on_topic": true,
+      "note": "S.O. 4845(E), 7 Nov 2024: TReDS onboarding for companies with turnover above Rs 250 crore, by 31 Mar 2025"
+    },
+    {
+      "id": "S53",
+      "url": "https://www.youtube.com/watch?v=W5bUWWSzZN8",
+      "status": 200,
+      "on_topic": true,
+      "note": "ICICI Lombard TPA portal pre-auth/IPD claim walkthrough"
+    },
+    {
+      "id": "S03,S06,S07,S18,S19,S20,S21,S29,S30,S32,S41,S44,S46,S49,S50,S51,S52,S54",
+      "status": 200,
+      "on_topic": "HTTP 200 only; content not opened"
+    },
+    {
+      "id": "S61",
+      "url": "https://gstn.org.in/assets/mainDashboard/Pdf/eligibility-batch-5.pdf",
+      "status": 200,
+      "on_topic": true,
+      "note": "Round 2: affidavit that GST data will not be used for selling financial products"
+    },
+    {
+      "id": "S76",
+      "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU1210_CaCGNZ.pdf?source=pqals",
+      "status": 200,
+      "on_topic": true,
+      "note": "Round 2: PM-JAY private hospital claims; 15-day / 30-day TAT"
+    },
+    {
+      "id": "S78",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11912764/",
+      "status": 200,
+      "on_topic": true,
+      "note": "Round 2: Marathe et al. 2025, 13% private empanelment, Maharashtra"
+    },
+    {
+      "id": "S82",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2310586",
+      "status": 200,
+      "on_topic": true,
+      "note": "Round 2: UPI MDR above Rs 2,000; ~96% P2M remains free (web_fetch 403, curl OK)"
+    },
+    {
+      "id": "S86",
+      "url": "https://www.lokmat.com/maharashtra/mahatma-jyotiba-phule-health-scheme-has-arrears-of-rs-647-crore-a-a746/",
+      "status": 200,
+      "on_topic": true,
+      "note": "Round 2: Marathi, Rs 647 cr MJPJAY hospital arrears, Jun 2025"
+    },
+    {
+      "id": "S71",
+      "url": "https://www.business-standard.com/industry/banking/account-aggregator-network-gets-a-rate-card-tech-middlemen-cut-out-126101201021_1.html",
+      "status": 200,
+      "on_topic": true,
+      "note": "Round 2: title confirms AA rate card article (body paywalled/403 to fetcher)"
+    },
+    {
+      "id": "S56,S60,S64,S67,S70,S81,S87,S91",
+      "status": 200,
+      "on_topic": "Round 2: HTTP 200 only; content not opened"
+    }
+  ],
+  "dead_links": []
+}

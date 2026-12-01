@@ -1,0 +1,3533 @@
+{
+ "playbook": "india-traditional-ai (primary); b2b-saas (secondary)",
+ "shortlist": [
+  "CA & tax practices",
+  "MSME credit (lenders)",
+  "Tier-2 hospitals",
+  "Textiles",
+  "Jewellery",
+  "MSME exporters",
+  "Pharma distribution"
+ ],
+ "questions": [
+  {
+   "id": "Q1",
+   "question": "Pain: which tasks in each industry are still done by hand, on paper or on WhatsApp (GST/IMS matching, bank-statement and GST reading for underwriting, claim-file assembly), and how many people-hours or rupees do they cost?"
+  },
+  {
+   "id": "Q2",
+   "question": "Demand: how many buyers are there (practising CA firms, MSME lenders, empanelled Tier-2 hospitals), and what signals (hiring for the manual role, search interest, rail adoption) show they need help now?"
+  },
+  {
+   "id": "Q3",
+   "question": "Competition: which products already sell AI or automation for this job (Tally, Suvit/Vyapar, Perfios, FinBox, Care.fi, Vitraya, Meta Business AI), and what exactly do they cover?"
+  },
+  {
+   "id": "Q4",
+   "question": "Pricing and willingness to pay: what does each buyer pay today for software or outsourced staff for this work, and on what model (per seat, per client, per API call, take rate)?"
+  },
+  {
+   "id": "Q5",
+   "question": "Regulation: which rule forces this work (GST IMS and e-invoice timelines, RBI digital-lending directions, TReDS mandate, IRDAI cashless timelines, PM-JAY norms), what is the penalty, and what approvals would the product itself need?"
+  },
+  {
+   "id": "Q6",
+   "question": "Trends: how fast are the relevant rails and workflows growing (IMS and e-invoice volume, AA consents, ULI lenders, TReDS financing, PM-JAY admissions, NHCX onboarding)?"
+  },
+  {
+   "id": "Q7",
+   "question": "Why now: which rule, rail or cost drop from the last two years makes an AI product possible or necessary in this industry today?"
+  },
+  {
+   "id": "Q8",
+   "question": "White space: what do buyers complain about in current tools and workarounds, and which jobs are left uncovered?"
+  },
+  {
+   "id": "Q9",
+   "question": "Rising products and newcomer success: which startups in or next to this job have raised money, grown revenue or been acquired in the last three years, and why?"
+  },
+  {
+   "id": "Q10",
+   "question": "AI's 'Jio moment' (brief key question): which cost collapse or new capability (cheap LLM inference, Indian-language speech, document understanding, subsidised GPUs) now makes adoption cheap for small Indian businesses, and by how much did the cost fall?"
+  },
+  {
+   "id": "Q11",
+   "question": "Value capture (brief key question): in the Jio and UPI wave, which layer captured the most value (NPCI rails, payment gateways and POS such as Razorpay and Pine Labs, or apps such as Paytm), and what does that imply for an AI product?"
+  },
+  {
+   "id": "Q12",
+   "question": "Public rails (brief key question): which live public rails (GSTN/IMS, e-invoice IRP, Account Aggregator, ULI, TReDS, NHCX/ABDM, PM-JAY, Bhashini, UPI, ONDC) can an AI product plug into for each industry, and on what terms?"
+  },
+  {
+   "id": "Q13",
+   "question": "Buyer and route: who signs the cheque in each industry (CA partner, lender's credit or product head, hospital owner or billing head), from which budget, and how do they buy (direct, association, channel)?"
+  },
+  {
+   "id": "Q14",
+   "question": "Language: which languages do the people doing the work use (article assistants, credit officers and borrowers, hospital TPA desks), and where does language friction slow the work?"
+  }
+ ],
+ "sources": [
+  {
+   "id": "S01",
+   "name": "Stanford HAI AI Index 2025: State of AI in 10 charts",
+   "url": "https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts",
+   "type": "Academic",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q10",
+    "Q7"
+   ],
+   "why": "Quantifies the cost collapse: GPT-3.5-level inference fell from $20 to $0.07 per million tokens (Nov 2022-Oct 2024), a 280-fold drop. Global benchmark for the 'Jio moment'.",
+   "credibility": 4,
+   "recency": "2022-2024 data, published Apr 2025",
+   "bias": "Academic; neutral but global, US-model centric",
+   "access": "free",
+   "india_relevance": "medium"
+  },
+  {
+   "id": "S02",
+   "name": "Sarvam AI API pricing",
+   "url": "https://www.sarvam.ai/api-pricing",
+   "type": "Competitors & pricing",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q10",
+    "Q14",
+    "Q7",
+    "Q12"
+   ],
+   "why": "Indian-language speech-to-text, TTS and translation prices (about Rs 0.49/min STT); shows what voice and vernacular now cost for an Indian product.",
+   "credibility": 4,
+   "recency": "Live (checked Nov 2026)",
+   "bias": "Vendor list price",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S03",
+   "name": "PIB: IndiaAI Mission common compute at under Rs 100 per GPU-hour",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2097709",
+   "type": "Government / regulatory",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q10",
+    "Q7"
+   ],
+   "why": "Government-subsidised GPU access (~Rs 115/hr, under Rs 100 after subsidy vs $2.5-3 global) - the state-backed side of the cost collapse.",
+   "credibility": 5,
+   "recency": "Jan 2025",
+   "bias": "Government announcement; actual availability may lag",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S04",
+   "name": "Bhashini (National Language Translation Mission)",
+   "url": "https://bhashini.gov.in/",
+   "type": "Public rails / platforms",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q12",
+    "Q14",
+    "Q10"
+   ],
+   "why": "Free/low-cost Indian-language ASR, TTS and translation APIs; the public language rail an AI product can build on.",
+   "credibility": 5,
+   "recency": "Live (checked Nov 2026)",
+   "bias": "Government programme; usage numbers self-reported",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S05",
+   "name": "NPCI UPI product statistics",
+   "url": "https://www.npci.org.in/what-we-do/upi/product-statistics",
+   "type": "Public rails / platforms",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q11",
+    "Q6"
+   ],
+   "why": "Monthly UPI volume and value (25.47 bn txns, Rs 31.5 lakh crore in Oct 2026) - shows how big the rail became while charging zero MDR. Site blocks bots; open in browser.",
+   "credibility": 5,
+   "recency": "Monthly, to Oct 2026",
+   "bias": "Rail operator's own data",
+   "access": "free (browser; blocks scrapers)",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S06",
+   "name": "SEBI: Pine Labs Limited prospectus (Nov 2025)",
+   "url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/pine-labs-limited-prospectus_97725.html",
+   "type": "Public data / filings",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q11",
+    "Q13"
+   ],
+   "why": "Audited revenue mix (MDR share, device subscriptions, bank/distributor channel) of the POS layer; tests which layer earned money on UPI and how it reached merchants through banks.",
+   "credibility": 5,
+   "recency": "FY23-FY25 financials",
+   "bias": "Issuer's own disclosure; risk factors are candid, marketing sections are not",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S07",
+   "name": "Paytm (One97) Annual Report FY2025-26",
+   "url": "https://paytm.com/document/ir/agm/fy/2025-26/Paytm_Annual_Report_2026.pdf",
+   "type": "Public data / filings",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q11",
+    "Q4"
+   ],
+   "why": "Shows the app/merchant-tools layer: 1.51 crore Soundbox/POS subscribers, subscription and lending revenue vs tiny UPI incentive - how value was captured on top of a free rail.",
+   "credibility": 5,
+   "recency": "FY26 (Mar 2026)",
+   "bias": "Listed company's own report",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S08",
+   "name": "Inc42: Razorpay financials",
+   "url": "https://inc42.com/company/razorpay/financials/",
+   "type": "Funding news & databases",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q11",
+    "Q9"
+   ],
+   "why": "Razorpay revenue (~Rs 3,900 crore FY25) and losses - the gateway layer's scale and economics on UPI.",
+   "credibility": 3,
+   "recency": "FY20-FY25",
+   "bias": "Aggregated from MCA filings; Inc42 data products are partly paywalled",
+   "access": "freemium",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S09",
+   "name": "Meta: Business AI on WhatsApp for small businesses in India (May 2026)",
+   "url": "https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/",
+   "type": "Competitors & pricing",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q3",
+    "Q8",
+    "Q10",
+    "Q14"
+   ],
+   "why": "Free vernacular AI agent bundled into WhatsApp Business; tells us what generic chat/voice the product must NOT compete on and what is already free.",
+   "credibility": 4,
+   "recency": "May 2026",
+   "bias": "Incumbent PR",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S10",
+   "name": "Entrackr (search: GST; repeat for 'claims', 'lending infra')",
+   "url": "https://entrackr.com/?s=GST",
+   "type": "Funding news & databases",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q9",
+    "Q6"
+   ],
+   "why": "Specific Entrackr search for raises and shutdowns in GST compliance; repeat with 'claims' and 'lending infra' for the other two jobs.",
+   "credibility": 3,
+   "recency": "Daily, 2019-2026",
+   "bias": "Relies on filings and founder PR",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S11",
+   "name": "Google Trends (India; English and Hindi queries)",
+   "url": "https://trends.google.com/trends/explore?geo=IN&q=GST%20IMS",
+   "type": "Demand signals",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q2",
+    "Q6"
+   ],
+   "why": "Search interest for 'GST IMS', 'GSTR-2B reconciliation', 'TReDS', 'account aggregator loan', 'Ayushman claim status', incl. Hindi queries, by state.",
+   "credibility": 3,
+   "recency": "2019-2026, weekly",
+   "bias": "Relative index only, no absolute volume",
+   "access": "free (rate-limited)",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S12",
+   "name": "ONDC open-data dashboard",
+   "url": "https://open-data-internal.ondc.org/",
+   "type": "Public rails / platforms",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q12",
+    "Q6"
+   ],
+   "why": "Monthly order data by domain (incl. financial services) to test whether ONDC is a live, usable rail for any of the three industries; kept as a cross-cutting rail analogue for Q11/Q12 (brief lists ONDC) rather than the homepage.",
+   "credibility": 4,
+   "recency": "Live (checked Nov 2026)",
+   "bias": "Network operator promotes its own adoption",
+   "access": "free (JavaScript dashboard; open in a browser)",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S13",
+   "name": "GST Portal: Invoice Management System (IMS) FAQ",
+   "url": "https://tutorial.gst.gov.in/userguide/returns/FAQ_IMS_Dashboard.htm",
+   "type": "Government / regulatory",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q1",
+    "Q5",
+    "Q7",
+    "Q12"
+   ],
+   "why": "Official rules for accept/reject/pending of every supplier invoice since Oct 2024 - the monthly matching work and the rail a product reads from.",
+   "credibility": 5,
+   "recency": "Oct 2024-2026",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S14",
+   "name": "GSTN e-Invoice advisory: 30-day reporting limit for AATO Rs 10 crore+",
+   "url": "https://einvoice1.gst.gov.in/Documents/advisory270325.pdf",
+   "type": "Government / regulatory",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q5",
+    "Q7",
+    "Q12"
+   ],
+   "why": "New hard deadline from Apr 2025; e-invoice/IRP data is also verifiable invoice data for receivables lenders.",
+   "credibility": 5,
+   "recency": "Mar 2025",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S15",
+   "name": "GST Portal: GST statistics (returns filed, taxpayers)",
+   "url": "https://www.gst.gov.in/download/gststatistics",
+   "type": "Public data / filings",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q2",
+    "Q6"
+   ],
+   "why": "Number of active taxpayers and monthly return filings - sizes the client base CA firms serve and filing-volume trend.",
+   "credibility": 5,
+   "recency": "2017-2026, monthly",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S16",
+   "name": "ICAI 76th Annual Report 2024-25 (PDF)",
+   "url": "https://resource.cdn.icai.org/8747476th-annual-report-icai.pdf",
+   "type": "Industry body",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q2",
+    "Q13",
+    "Q5"
+   ],
+   "why": "Official member counts: 4,23,104 members on 1 Apr 2025, of whom 1,54,552 in full-time and 7,013 in part-time practice - the CA-firm buyer count. ICAI code limits CA advertising, which shapes go-to-market. Post page: icai.org/post/76th-annual-report-and-accounts-icai-year-2024-25.",
+   "credibility": 5,
+   "recency": "Year 2024-25 (Gazette 31 Jul 2025)",
+   "bias": "Professional body; protects members' turf",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S17",
+   "name": "Vyapar TaxOne (formerly Suvit) pricing page",
+   "url": "https://taxone.vyapar.com/pricing",
+   "type": "Competitors & pricing",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q3",
+    "Q4",
+    "Q8",
+    "Q9"
+   ],
+   "why": "Suvit has been renamed Vyapar TaxOne (old suvit.io/pricing superseded). Price and plan structure of the main AI data-entry tool sold to CA firms - anchor for willingness to pay.",
+   "credibility": 3,
+   "recency": "Live (checked Nov 2026)",
+   "bias": "Vendor list price",
+   "access": "free (prices load by JavaScript; open in a browser)",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S18",
+   "name": "TallyPrime buy page (Silver/Gold, rental and lifetime)",
+   "url": "https://tallysolutions.com/buy-tally/",
+   "type": "Competitors & pricing",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q4",
+    "Q3"
+   ],
+   "why": "What every CA client already pays (Rs 750/month rental, Rs 22,500 Silver lifetime + TSS) - the ceiling and anchor for add-on pricing.",
+   "credibility": 4,
+   "recency": "Live (checked Nov 2026)",
+   "bias": "Vendor list price",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S19",
+   "name": "TallyandGST: AI in Tally ('Docs by Ira', TallyPrime 7.1)",
+   "url": "https://tallyandgst.in/blog/ai-in-tally/",
+   "type": "Trade media",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q3",
+    "Q8",
+    "Q6"
+   ],
+   "why": "Describes Tally's bundled invoice-to-voucher AI; defines what is now free for single businesses and what remains for multi-client CA work.",
+   "credibility": 3,
+   "recency": "2026",
+   "bias": "Tally partner blog; promotional",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S20",
+   "name": "Tally Solutions: The hidden cost of manual work in GST compliance for CA practices",
+   "url": "https://tallysolutions.com/smart-moves/expert-insights/the-hidden-cost-of-manual-work-in-gst-compliance-for-ca-practices/",
+   "type": "Competitors & pricing",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q1",
+    "Q8",
+    "Q3"
+   ],
+   "why": "Step-by-step time cost of GSTR-2B reconciliation per client (e.g. 45 min matching, 800-bill client); incumbent's own view of the pain.",
+   "credibility": 3,
+   "recency": "Nov 2026",
+   "bias": "Incumbent marketing for Connected GST",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S21",
+   "name": "Inc42: Vyapar acquires Suvit (Nov 2025)",
+   "url": "https://inc42.com/buzz/vyapar-acquires-suvit-to-boost-ai-led-accounting-automation-for-msmes/",
+   "type": "Funding news & databases",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q9",
+    "Q3"
+   ],
+   "why": "Newcomer outcome in the CA-automation niche: acquisition rather than independent scale - a signal on ceiling and exits. Cross-check Suvit's Rs 3.39 crore FY25 revenue (Tracxn, cited in the industry scan).",
+   "credibility": 3,
+   "recency": "Nov 2025",
+   "bias": "Company statement",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S22",
+   "name": "CAclubindia forum: IMS threads (e.g. 'GST invoices: is no action acceptance in IMS?')",
+   "url": "https://www.caclubindia.com/forum/gst-invoices-no-action-ims-612491.asp",
+   "type": "Customer voice",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q1",
+    "Q8",
+    "Q5"
+   ],
+   "why": "Practitioners asking how to handle IMS actions per client - shows confusion, manual steps and tools used. Browse /forum/ for more threads.",
+   "credibility": 2,
+   "recency": "2024-2026",
+   "bias": "Self-selected posters; some answers are AI-generated",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S23",
+   "name": "Reddit r/CharteredAccountants (search 'IMS', 'reconciliation', 'Suvit', 'articleship')",
+   "url": "https://www.reddit.com/r/CharteredAccountants/search/?q=IMS",
+   "type": "Customer voice",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q1",
+    "Q8",
+    "Q4",
+    "Q13",
+    "Q9"
+   ],
+   "why": "Candid posts by Indian CAs and article assistants on workload, tools paid for and who in the firm decides on software.",
+   "credibility": 2,
+   "recency": "2023-2026",
+   "bias": "Skews young/urban; anonymous",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S24",
+   "name": "Naukri: 'accounts executive / TDS / GST accountant' jobs",
+   "url": "https://www.naukri.com/accounts-executive-tds-gst-accountant-jobs",
+   "type": "Demand signals",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q1",
+    "Q2",
+    "Q4",
+    "Q14"
+   ],
+   "why": "~7,800 openings at Rs 2-5 lakh/yr, many at CA firms; headcount and salary = money spent on the manual job. JDs show language asks.",
+   "credibility": 3,
+   "recency": "Live (Nov 2026)",
+   "bias": "Listings include duplicates and agency posts",
+   "access": "free (JS; scrape)",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S25",
+   "name": "CA Guruji Classes (Hindi YouTube): IMS offline tool / GSTR-2B reconciliation",
+   "url": "https://www.youtube.com/watch?v=8wqwJSV-0kc",
+   "type": "Customer voice",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q1",
+    "Q14",
+    "Q6",
+    "Q8"
+   ],
+   "why": "Hindi walkthrough with comment threads from practitioners - local-language voice on how IMS work is actually done and where it hurts.",
+   "credibility": 2,
+   "recency": "Apr 2026",
+   "bias": "Educator monetises courses",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S26",
+   "name": "RBI (Digital Lending) Directions, 2025",
+   "url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12848",
+   "type": "Government / regulatory",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q5",
+    "Q13",
+    "Q7"
+   ],
+   "why": "Rules for lenders and lending service providers (LSP outsourcing, data, DLA reporting) - what a vendor selling AI to lenders must comply with.",
+   "credibility": 5,
+   "recency": "May 2025, in force 2025",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S27",
+   "name": "RBIH: Unified Lending Interface (ULI) developer docs",
+   "url": "https://docs.rbihub.in/",
+   "type": "Public rails / platforms",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q12",
+    "Q7",
+    "Q4",
+    "Q5"
+   ],
+   "why": "Lists ULI data services (AA, GST, land records, bank-statement analyser) and pay-per-call pricing model; shows the rail and the gaps a product can fill.",
+   "credibility": 5,
+   "recency": "Live (checked Nov 2026)",
+   "bias": "Rail operator",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S28",
+   "name": "BusinessLine: 64 lenders live on Unified Lending Interface (RBI)",
+   "url": "https://www.thehindubusinessline.com/money-and-banking/64-lenders-are-now-live-on-unified-lending-interface-platform-rbi-says/article70449875.ece",
+   "type": "Trade media",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q6",
+    "Q2",
+    "Q7"
+   ],
+   "why": "41 banks and 23 NBFCs live on ULI with 136+ data services by Dec 2025 - adoption of the rail.",
+   "credibility": 3,
+   "recency": "Dec 2025",
+   "bias": "Reports RBI figures",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S29",
+   "name": "Sahamati: Account Aggregator ecosystem dashboard",
+   "url": "https://sahamati.org.in/aa-dashboard/",
+   "type": "Public rails / platforms",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q6",
+    "Q12",
+    "Q2"
+   ],
+   "why": "Monthly AA consents and linked accounts (595 million consents by Sep 2026) and FIU counts by type.",
+   "credibility": 4,
+   "recency": "Monthly, to 2026",
+   "bias": "Industry alliance promoting AA",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S30",
+   "name": "Sahamati & CRIF: Consent to Credit - AA impact report (Samvaad 2026)",
+   "url": "https://sahamati.org.in/samvaad2026-consent-to-credit-aa-impact-report-by-sahamati-crif/",
+   "type": "Industry body",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q6",
+    "Q9",
+    "Q7",
+    "Q1",
+    "Q8"
+   ],
+   "why": "AA-enabled lending ~Rs 3.82 lakh crore in FY26 and higher NTC share - whether cash-flow data actually changes MSME underwriting.",
+   "credibility": 4,
+   "recency": "FY26",
+   "bias": "Promotes AA adoption",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S31",
+   "name": "MSME Ministry gazette: companies above Rs 250 crore turnover must onboard TReDS",
+   "url": "https://egazette.gov.in/WriteReadData/2024/258523.pdf",
+   "type": "Government / regulatory",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q5",
+    "Q7",
+    "Q12"
+   ],
+   "why": "The TReDS mandate (deadline 31 Mar 2025) that pushes large buyers' MSME invoices onto a financeable rail.",
+   "credibility": 5,
+   "recency": "Nov 2024",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S32",
+   "name": "Outlook Business: RXIL TReDS crosses Rs 2 lakh crore MSME invoice financing",
+   "url": "https://www.outlookbusiness.com/industry/rxil-msme-invoice-financing-2lakh-crore-fy25",
+   "type": "Trade media",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q6",
+    "Q2"
+   ],
+   "why": "Rs 80,500 crore financed on RXIL in FY25; four platforms at Rs 2.38 lakh crore cumulative - receivables-finance trend.",
+   "credibility": 3,
+   "recency": "Jul 2025",
+   "bias": "Platform-sourced figures",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S33",
+   "name": "MSME Samadhaan (delayed payment monitoring portal)",
+   "url": "https://samadhaan.msme.gov.in/",
+   "type": "Public data / filings",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q1",
+    "Q2"
+   ],
+   "why": "Live count and value of delayed-payment cases by state and buyer type - the rupee size of stuck MSME receivables.",
+   "credibility": 5,
+   "recency": "2017-2026, live",
+   "bias": "Only cases MSEs chose to file",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S34",
+   "name": "Rajya Sabha unstarred question AU2660 (Ministry of MSME): delayed payment cases",
+   "url": "https://www.sansad.in/getFile/annex/270/AU2660_oijwWV.pdf?source=pqars",
+   "type": "Government / regulatory",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q1"
+   ],
+   "why": "2,56,892 cases worth Rs 55,244 crore filed; Rs 22,097 crore outstanding (Dec 2025) - official pain size.",
+   "credibility": 5,
+   "recency": "Dec 2025",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S35",
+   "name": "SIDBI-TransUnion CIBIL MSME Pulse (May 2025)",
+   "url": "https://www.sidbi.in/head/uploads/msmepluse_documents/MSME_Pulse_Report_May_2025_Digital_Version_compressed.pdf",
+   "type": "Public data / filings",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q2",
+    "Q6",
+    "Q1"
+   ],
+   "why": "Commercial credit demand, supply and delinquency by lender type and state; NBFC share and new-to-credit share show who is underwriting thin files.",
+   "credibility": 4,
+   "recency": "Jan-Mar 2025",
+   "bias": "Bureau + development bank; neutral",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S36",
+   "name": "Economic Times: FinBox raises $40M for AI credit infrastructure (Sep 2025)",
+   "url": "https://economictimes.indiatimes.com/tech/funding/digital-credit-infra-startup-finbox-raises-40-million-from-westbridge-capital-others/articleshow/123935989.cms",
+   "type": "Funding news & databases",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q9",
+    "Q3",
+    "Q4"
+   ],
+   "why": "Largest recent raise in lender-side AI infra; customer counts and revenue model show WTP and competition.",
+   "credibility": 3,
+   "recency": "Sep 2025",
+   "bias": "Founder/investor PR",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S37",
+   "name": "Perfios (product pages: Insights, OneCAM, FIN360)",
+   "url": "https://www.perfios.com/",
+   "type": "Competitors & pricing",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q3",
+    "Q8",
+    "Q9"
+   ],
+   "why": "Incumbent bank-statement/GST analysis and AA gateway used by 900+ FIs; maps what is already covered.",
+   "credibility": 3,
+   "recency": "Live (checked Nov 2026)",
+   "bias": "Vendor claims",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S38",
+   "name": "G2: Perfios reviews",
+   "url": "https://www.g2.com/products/perfios/reviews",
+   "type": "Customer voice",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q8",
+    "Q4",
+    "Q3"
+   ],
+   "why": "User complaints (cost, support, customisation, categorisation quality) from lender and fintech staff. G2 blocks bots; open in browser.",
+   "credibility": 3,
+   "recency": "2023-2024 reviews",
+   "bias": "Small sample; vendor-solicited reviews possible",
+   "access": "free (browser)",
+   "india_relevance": "medium"
+  },
+  {
+   "id": "S39",
+   "name": "Reddit r/IndiaBusiness (search 'business loan rejected', 'GST bank mismatch')",
+   "url": "https://www.reddit.com/r/IndiaBusiness/search/?q=business%20loan",
+   "type": "Customer voice",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q1",
+    "Q8",
+    "Q14"
+   ],
+   "why": "Specific search inside r/IndiaBusiness for 'business loan' (rejections, GST vs bank mismatch, documents) - borrower-side pain lenders pass on.",
+   "credibility": 2,
+   "recency": "2023-2026",
+   "bias": "Anonymous; skews English-speaking owners",
+   "access": "free (Reddit returns 403 to scripts; open in a browser)",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S40",
+   "name": "Naukri: 'credit manager MSME' jobs",
+   "url": "https://www.naukri.com/credit-manager-msme-jobs",
+   "type": "Demand signals",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q1",
+    "Q2",
+    "Q4",
+    "Q13",
+    "Q8"
+   ],
+   "why": "Headcount and salaries banks/NBFCs pay for manual MSME underwriting (bank-statement reading, CAM writing, field visits); JDs name the tools used and reporting lines.",
+   "credibility": 3,
+   "recency": "Live (Nov 2026)",
+   "bias": "Listings include duplicates and agency posts",
+   "access": "free (JS; scrape)",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S41",
+   "name": "IIFL Finance (Hindi): Account Aggregator framework for business loans",
+   "url": "https://www.iifl.com/hi/blogs/business-loan/account-aggregator-framework-business-loans",
+   "type": "Trade media",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q14",
+    "Q12",
+    "Q13",
+    "Q5"
+   ],
+   "why": "How a large NBFC explains AA consent to Hindi-speaking MSME borrowers - evidence of vernacular friction in the borrower journey.",
+   "credibility": 3,
+   "recency": "Jun 2026",
+   "bias": "Lender marketing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S42",
+   "name": "FACE: Digital Personal Loans report (Q1 FY26)",
+   "url": "https://faceofindia.org/wp-content/uploads/2025/10/Digital-Personal-Loans-Jun-2025.pdf",
+   "type": "Industry body",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q5",
+    "Q13",
+    "Q2"
+   ],
+   "why": "Specific FACE data report: digital NBFCs were 80% of personal-loan sanction volume and 20% of value in Q1 FY26, Rs 1.20 lakh cr outstanding. Caveat: personal loans, not MSME - proxy for digital-lender scale from the RBI-recognised fintech SRO.",
+   "credibility": 4,
+   "recency": "Jun 2025 quarter (published Oct 2025)",
+   "bias": "Lobbies for member fintechs",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S43",
+   "name": "NHCX (National Health Claims Exchange) portal",
+   "url": "https://nhcx.abdm.gov.in/",
+   "type": "Public rails / platforms",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q12",
+    "Q7",
+    "Q6"
+   ],
+   "why": "Official exchange for cashless claims (FHIR); participant lists and onboarding steps for hospitals, insurers and TPAs.",
+   "credibility": 5,
+   "recency": "Live (checked Nov 2026)",
+   "bias": "Official; promotes own adoption",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S44",
+   "name": "ABDM developer docs: NHCX concepts",
+   "url": "https://docs.abdm.gov.in/docs/nhcx/v1/concepts/",
+   "type": "Public rails / platforms",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q12",
+    "Q1",
+    "Q7"
+   ],
+   "why": "Step-by-step claim flow (coverage check, pre-auth, claim, payment) and data formats a product would generate from hospital paperwork.",
+   "credibility": 5,
+   "recency": "Sep 2026",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S45",
+   "name": "PM-JAY integrated portal (NHA)",
+   "url": "https://pmjay.nha.gov.in/",
+   "type": "Government / regulatory",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q2",
+    "Q6",
+    "Q5",
+    "Q12"
+   ],
+   "why": "Empanelled hospitals, authorised admissions (Rs 1.5 lakh crore+) and claim-processing norms; NHA public dashboard at dashboard.nha.gov.in/public adds state splits.",
+   "credibility": 5,
+   "recency": "Live, 2018-2026",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S46",
+   "name": "IRDAI Master Circular on Health Insurance Business (29 May 2024)",
+   "url": "https://ftp.caalley.com/irda24/Master_Circular_on_Health_Insurance_Business_29052024.pdf",
+   "type": "Government / regulatory",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q5",
+    "Q7",
+    "Q12"
+   ],
+   "why": "1-hour cashless and 3-hour discharge authorisation rules and the push to onboard hospitals on NHCX. Mirror copy; original on irdai.gov.in.",
+   "credibility": 5,
+   "recency": "May 2024",
+   "bias": "Official text (mirror)",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S47",
+   "name": "IRDAI annual reports",
+   "url": "https://irdai.gov.in/annual-reports",
+   "type": "Public data / filings",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q2",
+    "Q6",
+    "Q1"
+   ],
+   "why": "Health claims count, value, settlement and repudiation ratios by insurer - sizes the claims flow and rejection pain.",
+   "credibility": 5,
+   "recency": "FY20-FY25",
+   "bias": "Official, insurer-reported",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S48",
+   "name": "Moneycontrol: Limited uptake hobbles NHCX",
+   "url": "https://www.moneycontrol.com/banking/limited-uptake-hobbles-ambition-for-india-s-national-health-claims-exchange-article-13689719.html",
+   "type": "Trade media",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q6",
+    "Q8",
+    "Q7",
+    "Q3",
+    "Q9"
+   ],
+   "why": "Only ~450 hospitals onboarded by Mar 2025; why hospitals lag - the gap between the rail and hospital paperwork.",
+   "credibility": 3,
+   "recency": "Mar 2025",
+   "bias": "Journalist; insurer and hospital sources",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S49",
+   "name": "Care.fi (hospital revenue-cycle and claims platform)",
+   "url": "https://carefi.in/",
+   "type": "Competitors & pricing",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q3",
+    "Q8",
+    "Q4",
+    "Q9"
+   ],
+   "why": "Main AI claims/RCM entrant: product scope (HIS/billing/claims integration, claim financing) and target hospital size. Note: care.fi domain is parked; use carefi.in.",
+   "credibility": 3,
+   "recency": "Live (checked Nov 2026)",
+   "bias": "Vendor claims",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S50",
+   "name": "Tracxn: Care.fi profile",
+   "url": "https://tracxn.com/d/companies/carefi/__N0TccpU1oq-m0rvhPcxS7AwblKqZi7hSRJxdAFlJS9M",
+   "type": "Funding news & databases",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q9",
+    "Q3",
+    "Q4"
+   ],
+   "why": "$10.6M raised, revenue under Rs 10 crore (FY25, 34% growth), 260 listed competitors incl. Vitraya, Olyv - newcomer traction and crowding. Also profiles Vitraya ($12.8M raised, payer-side AI adjudication).",
+   "credibility": 3,
+   "recency": "FY25, updated Nov 2026",
+   "bias": "Database; revenue bands",
+   "access": "freemium",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S51",
+   "name": "Hodo HIS blog: ABDM and PM-JAY review - what 100-bed hospitals must fix",
+   "url": "https://hodo.in/post-abdm-pm-jay-review-what-100-bed-hospitals-must-fix-now",
+   "type": "Competitors & pricing",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q1",
+    "Q8",
+    "Q3"
+   ],
+   "why": "HIS vendor describing the manual TPA desk, submission lag and top denial reasons at 100-bed hospitals.",
+   "credibility": 3,
+   "recency": "Nov 2026",
+   "bias": "Vendor content marketing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S52",
+   "name": "Dainik Bhaskar (Hindi): Haryana private hospitals strike over Rs 1,200 crore Ayushman dues",
+   "url": "https://www.bhaskar.com/g/local/haryana/hisar/news/haryana-ayushman-bharat-hospitals-strike-payment-protest-hisar-138895264.html",
+   "type": "Customer voice",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q1",
+    "Q14",
+    "Q13",
+    "Q5"
+   ],
+   "why": "Local-language voice of Tier-2 hospital owners: Rs 250 crore stuck in Hisar alone; shows the cash pain and that IMA district bodies organise owners.",
+   "credibility": 3,
+   "recency": "Sep 2026",
+   "bias": "Hospital lobby framing; state-budget delay is not a paperwork problem",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S53",
+   "name": "YouTube (Hindi): ICICI Lombard TPA portal - pre-authorisation and IPD claim step by step",
+   "url": "https://www.youtube.com/watch?v=W5bUWWSzZN8",
+   "type": "Customer voice",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q1",
+    "Q14",
+    "Q8",
+    "Q3"
+   ],
+   "why": "Hindi training video for hospital billing staff, TPA executives and Ayushman Mitras - shows per-insurer portals, uploads and language of the users.",
+   "credibility": 2,
+   "recency": "2026",
+   "bias": "Creator content",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S54",
+   "name": "Medical Dialogues: AHPI seeks 1% interest on delayed Ayushman Bharat payments",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/ayushman-bharat-faces-setback-in-delhi-ahpi-seeks-1-per-cent-interest-for-payment-delays-151053",
+   "type": "Trade media",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q1",
+    "Q13",
+    "Q5"
+   ],
+   "why": "AHPI's stated position (DG Dr Girdhar Gyani): 1% interest on dues unpaid beyond 30 days, a clause states removed; CGHS rates unchanged since 2014. Hospital-owner pain on payment delays from the main private-hospital body (ahpi.in has no specific position-paper page).",
+   "credibility": 3,
+   "recency": "Jul 2025",
+   "bias": "Lobbies for hospitals",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S55",
+   "name": "Naukri: 'TPA executive' jobs",
+   "url": "https://www.naukri.com/tpa-executive-jobs",
+   "type": "Demand signals",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q1",
+    "Q2",
+    "Q4",
+    "Q14"
+   ],
+   "why": "Count, salary and cities of hospital TPA/insurance-desk roles - headcount on manual claim work, Tier-2 spread and language asks.",
+   "credibility": 3,
+   "recency": "Live (Nov 2026)",
+   "bias": "Listings include duplicates and agency posts",
+   "access": "free (JS; scrape)",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S56",
+   "name": "ClearTax Clear GST (product page)",
+   "url": "https://cleartax.in/gst",
+   "type": "Competitors & pricing",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q3",
+    "Q8",
+    "Q4"
+   ],
+   "why": "Market leader in GST software: AI-powered ITC reconciliation, smart recommended IMS actions, PAN-level filing GSTR-1 to 9C. Sets the feature bar an AI CA tool must beat (the old /s/gst-software URL returns 410 Gone).",
+   "credibility": 3,
+   "recency": "Live (checked Nov 2026)",
+   "bias": "Vendor marketing; price on request",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S57",
+   "name": "Masters India GST software",
+   "url": "https://www.mastersindia.co/gst-software/",
+   "type": "Competitors & pricing",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q3",
+    "Q4"
+   ],
+   "why": "GSP-backed GST reconciliation, returns and e-filing platform used by enterprises and CA firms; second direct competitor (pricing page is 404; quote-based).",
+   "credibility": 3,
+   "recency": "Live (checked Nov 2026)",
+   "bias": "Vendor marketing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S58",
+   "name": "Sovos press release: acquisition of IRIS APAC tax-technology business (IRIS GST)",
+   "url": "https://sovos.com/press-releases/sovos-expands-global-einvoicing-and-tax-compliance-coverage-with-acquisition-of-iris-apac-tax-technology-business/",
+   "type": "Competitors & pricing",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q3",
+    "Q9"
+   ],
+   "why": "IRIS GST (GSP/ASP) was bought by Sovos in Aug 2025; irisgst.com now redirects to sovos.com/in. Global players are consolidating Indian GST rails - both an exit route and a competitor.",
+   "credibility": 3,
+   "recency": "Aug 2025",
+   "bias": "Acquirer PR",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S59",
+   "name": "Zoho Books India pricing",
+   "url": "https://www.zoho.com/in/books/pricing/",
+   "type": "Competitors & pricing",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q4",
+    "Q3"
+   ],
+   "why": "Public list prices with GST filing included: Free, then Rs 749 / 1,499 / 2,999 / 4,999 / 7,999 per org per month (billed annually) - hard price anchor for SME compliance software.",
+   "credibility": 3,
+   "recency": "Live (checked Nov 2026)",
+   "bias": "Vendor list price",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S60",
+   "name": "SoftwaresForCA: Clear GST vs Masters India comparison",
+   "url": "https://softwaresforca.com/compare/clear-gst-vs-masters-india",
+   "type": "Competitors & pricing",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q4",
+    "Q3",
+    "Q8"
+   ],
+   "why": "Third-party price bands for CA firms: Clear GST about Rs 12k-35k/yr, Masters India AutoCount about Rs 10k-30k/yr, quote-based on GSTIN count - fills the missing competitor prices.",
+   "credibility": 3,
+   "recency": "2025-2026",
+   "bias": "Comparison site; may have affiliate ties",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S61",
+   "name": "GSTN: Eligibility criteria for GST Suvidha Providers (GSP) 5.0",
+   "url": "https://gstn.org.in/assets/mainDashboard/Pdf/eligibility-batch-5.pdf",
+   "type": "Government / regulatory",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q12",
+    "Q5",
+    "Q11"
+   ],
+   "why": "Access terms for the GST rail: GSP affidavit that GST-system data 'shall not be used for any financial product selling to taxpayers directly or indirectly', on pain of licence cancellation; MPLS link within 60 days, servers in India, 1 lakh+ transactions/month, Rs 50 lakh+ average turnover. Decides who can build on GSTN and blocks GSP-routed GST-data lending.",
+   "credibility": 5,
+   "recency": "GSP batch 5 (current)",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S62",
+   "name": "e-Invoice portal: list of GSPs",
+   "url": "https://einvoice1.gst.gov.in/Others/GSPSLIST",
+   "type": "Public rails / platforms",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q12",
+    "Q3"
+   ],
+   "why": "Official list of licensed GSPs (ClearTax etc.) - the gatekeepers a new AI CA tool must partner with or become.",
+   "credibility": 5,
+   "recency": "Live (checked Nov 2026)",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S63",
+   "name": "GST developer API portal",
+   "url": "https://developer.gst.gov.in/apiportal/",
+   "type": "Public rails / platforms",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q12",
+    "Q7"
+   ],
+   "why": "API specs and onboarding for GST/IMS APIs via GSPs - what an AI tool can read and write programmatically.",
+   "credibility": 5,
+   "recency": "Live (checked Nov 2026)",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S64",
+   "name": "PIB: Government notifies DPDP Rules, 2025",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190014",
+   "type": "Government / regulatory",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q5",
+    "Q7"
+   ],
+   "why": "Rules any product handling client, borrower or patient data must follow: 18-month phased compliance, standalone consent notices, consent managers must be Indian companies.",
+   "credibility": 5,
+   "recency": "14 Nov 2025",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S65",
+   "name": "RBI: FREE-AI Committee report (Framework for Responsible and Ethical Enablement of AI)",
+   "url": "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306",
+   "type": "Government / regulatory",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q5",
+    "Q7",
+    "Q10"
+   ],
+   "why": "RBI's AI framework for regulated entities: 7 sutras, 26 recommendations, 6 pillars, AI innovation sandbox - what lenders will demand of an AI underwriting vendor.",
+   "credibility": 5,
+   "recency": "13 Aug 2025",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S66",
+   "name": "RBI: draft Guidance on Regulatory Principles for Model Risk Management",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63006",
+   "type": "Government / regulatory",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q5",
+    "Q13"
+   ],
+   "why": "Board-approved model-risk framework covering third-party and AI/ML models, model inventory and fairness assessment - an AI underwriting vendor's models fall in scope (guidance text: rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5089).",
+   "credibility": 5,
+   "recency": "24 Jun 2026 (draft)",
+   "bias": "Official; draft may change",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S67",
+   "name": "ABDM: Health Data Management Policy",
+   "url": "https://abdm.gov.in/strapicms/uploads/health_management_policy_bac9429a79.pdf",
+   "type": "Government / regulatory",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q5",
+    "Q12"
+   ],
+   "why": "Consent, grievance officer, breach notification and data-fiduciary duties for any product touching patient records on ABDM/NHCX.",
+   "credibility": 5,
+   "recency": "Dec 2020 (current policy)",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S68",
+   "name": "Union Bank of India RFP: additional vendor for bank-statement analysis and OCR (Tender ID 2024_UBoI_768377_1)",
+   "url": "https://eprocure.gov.in/epublish/app?component=%24DirectLink&page=FrontEndViewTender&service=direct&sp=Smp%2FtdcndL4ZnEkh%2FXA48Rg%3D%3D",
+   "type": "Public data / filings",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q4",
+    "Q13",
+    "Q2"
+   ],
+   "why": "Lender-side buying evidence: a public-sector bank buys bank-statement analysis/OCR by RFP (ref UBI/DIGI/2024-25/BSA#2/32); tender value Rs 3 crore, EMD Rs 6 lakh, commercial bid in XLS - budget size and procurement route.",
+   "credibility": 5,
+   "recency": "2024-25",
+   "bias": "Official tender; link may expire - search CPPP by Tender ID",
+   "access": "free (documents no longer downloadable)",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S69",
+   "name": "UIIC RFP: Account Aggregator technology service provider",
+   "url": "https://uiic.co.in/web/rfp-selection-technology-service-provider-tsp-supply-implementation-customization-integration-and",
+   "type": "Public data / filings",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q4",
+    "Q13"
+   ],
+   "why": "3-year RFP for an AA TSP - procurement shape for AA-based data products. Caveat: UIIC is an insurer, not a lender.",
+   "credibility": 5,
+   "recency": "2025-2026",
+   "bias": "Official tender",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S70",
+   "name": "SFIO GeM bid: AI/ML bank-statement analysis tool",
+   "url": "https://bidplus.gem.gov.in/bidding/bid/documentdownload/9268897/1777441552.pdf",
+   "type": "Public data / filings",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q4",
+    "Q3"
+   ],
+   "why": "Government buyer procuring an AI/ML bank-statement analyser on GeM - further public procurement evidence for this job and its spec.",
+   "credibility": 5,
+   "recency": "2026",
+   "bias": "Official bid document (scanned PDF)",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S71",
+   "name": "Business Standard: Account aggregator network gets a rate card; tech middlemen cut out",
+   "url": "https://www.business-standard.com/industry/banking/account-aggregator-network-gets-a-rate-card-tech-middlemen-cut-out-126101201021_1.html",
+   "type": "Trade media",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q4",
+    "Q11",
+    "Q12"
+   ],
+   "why": "Reports the Sahamati circular: lenders pay Rs 5.88-6.55 per bank account for a 7-month statement (Rs 2.80 to the bank, 40 paise to Sahamati, rest to the AA); TSPs cut out; success-rate floor 80% from 1 Dec. Hard per-fetch price for AA data and a live value-capture case.",
+   "credibility": 4,
+   "recency": "12 Oct 2026",
+   "bias": "Reputable business daily; circular itself not public",
+   "access": "free (may be paywalled)",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S72",
+   "name": "Elets BFSI: Sahamati defers AA fee model to 1 December 2026",
+   "url": "https://bfsi.eletsonline.com/sahamati-defers-account-aggregator-pricing-model-december-1-fiu-fip-fees/",
+   "type": "Trade media",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q4",
+    "Q6"
+   ],
+   "why": "Rollout moved to 1 Dec 2026; three-part fee (AA utility fee, FIP fee, Sahamati fee) billed once by the AA; AAs may still charge for value-added services.",
+   "credibility": 3,
+   "recency": "27 Oct 2026",
+   "bias": "Trade media",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S73",
+   "name": "CASParser: Account Aggregator pricing 2026",
+   "url": "https://casparser.in/blog/account-aggregator-pricing-2026/",
+   "type": "Competitors & pricing",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q4"
+   ],
+   "why": "Worked examples of the new AA rate card (e.g. up to Rs 96 per account for 20 years of investment history) - cross-check for the Business Standard numbers.",
+   "credibility": 3,
+   "recency": "2026",
+   "bias": "Vendor blog",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S74",
+   "name": "Precisa: bank-statement analysis pricing in India",
+   "url": "https://precisa.in/blog/bank-statement-analysis-pricing-india/",
+   "type": "Competitors & pricing",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q4",
+    "Q3"
+   ],
+   "why": "Market price bands: about Rs 1-50 per statement, subscriptions Rs 10k to Rs 1 lakh+ per month - the per-call anchor lenders compare against.",
+   "credibility": 3,
+   "recency": "2025-2026",
+   "bias": "Vendor blog",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S75",
+   "name": "Sahamati: benefits and fees of RE members",
+   "url": "https://sahamati.org.in/benefits-fees-of-re-members/",
+   "type": "Industry body",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q4",
+    "Q13"
+   ],
+   "why": "Fixed ecosystem cost for lenders joining the AA network: Rs 5 lakh / 1.25 lakh / 25k a year by category.",
+   "credibility": 4,
+   "recency": "Live (checked Nov 2026)",
+   "bias": "SRO's own page",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S76",
+   "name": "Lok Sabha unstarred question AU1210: AB PM-JAY claims and empanelment",
+   "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU1210_CaCGNZ.pdf?source=pqals",
+   "type": "Government / regulatory",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q1",
+    "Q2",
+    "Q6",
+    "Q5"
+   ],
+   "why": "Official: claim TAT 15 days intra-state / 30 days portability; 33,270+ hospitals empanelled at 31 Dec 2025 incl. 15,733 private; private empanelment grew from 5,981 (FY21) to 15,733 - buyer count and growth.",
+   "credibility": 5,
+   "recency": "6 Feb 2026",
+   "bias": "Official reply; national averages",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S77",
+   "name": "KNO: Rs 601 cr Ayushman Bharat claims pending in J&K (by public/private hospital)",
+   "url": "https://www.kashmirnewsobserver.com/top-stories/rs-601-cr-ayushman-bharat-claims-pending-in-jandk-health-department-tells-assembly-panel-kno-209125",
+   "type": "Trade media",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q1",
+    "Q8"
+   ],
+   "why": "State-level split by hospital type: Rs 601 cr pending (private Rs 225 cr), Rs 106 cr rejected (private Rs 7.6 cr), Rs 44 cr deducted (private Rs 5.9 cr), Rs 406 cr paid; State Anti-Fraud Unit. Closest public number to a private-hospital rejection/deduction rate.",
+   "credibility": 3,
+   "recency": "17 Nov 2026",
+   "bias": "Regional news citing health department data",
+   "access": "free",
+   "india_relevance": "medium"
+  },
+  {
+   "id": "S78",
+   "name": "Marathe et al., BMC Health Services Research 2025: private hospitals in PM-JAY/MJPJAY, Maharashtra",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11912764/",
+   "type": "Academic",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q1",
+    "Q8",
+    "Q13"
+   ],
+   "why": "Peer-reviewed mixed-methods study: only 13% of private hospitals empanelled, mostly <50 beds; claim delays 3 months to a year, partial sanctions and rejections, 2012 rates unchanged, complex claims - independent evidence of Tier-2 hospital pain.",
+   "credibility": 4,
+   "recency": "2025 (fieldwork 2023-24)",
+   "bias": "Academic; one state",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S79",
+   "name": "LocalCircles: GST small-business survey",
+   "url": "https://www.localcircles.com/a/press/page/gst-small-business-survey",
+   "type": "Demand signals",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q1",
+    "Q4",
+    "Q8"
+   ],
+   "why": "Independent survey: 75% name invoice matching as the top GST issue (2,472 responses); 50% report higher monthly accounting costs, 37% more time - non-vendor check on Tally's cost claims. Caveat: pre-IMS (Jun 2022).",
+   "credibility": 4,
+   "recency": "30 Jun 2022",
+   "bias": "Self-selected online panel",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S80",
+   "name": "CAclubindia: GSTR-2B mismatch and ITC protection - the complete 2026 playbook",
+   "url": "https://www.caclubindia.com/articles/gstr2b-mismatch-and-itc-protection-the-complete-2026-playbook-55807.asp",
+   "type": "Trade media",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q1",
+    "Q5",
+    "Q7"
+   ],
+   "why": "Practitioner account of the post-IMS workload: Notification 16/2025-CT (17 Sep 2025) substituted s.38, tying ITC to IMS acceptance - why matching work rose.",
+   "credibility": 3,
+   "recency": "2026",
+   "bias": "Practitioner article",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S81",
+   "name": "BIS Papers No 152: Faster digital payments, incl. 'The organisation of digital payments in India - lessons from UPI'",
+   "url": "https://www.bis.org/publications/paper-152-faster-digital-payments-global-and-regional-perspectives",
+   "type": "Academic",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q11",
+    "Q10"
+   ],
+   "why": "Independent analysis (Cornelli, Frost, Gambacorta, Sinha, Townsend, pp 61-73): zero end-user fees and an open multi-app design meant the rail captured little; value went to apps and downstream services.",
+   "credibility": 5,
+   "recency": "2024",
+   "bias": "Central-bank research; favourable to public DPI",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S82",
+   "name": "PIB (Ministry of Finance): MDR on UPI P2M transactions",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2310586",
+   "type": "Government / regulatory",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q11",
+    "Q6"
+   ],
+   "why": "End of zero-MDR: 0.4% on P2M above Rs 2,000, capped at Rs 300, shared by banks, PSPs and apps; P2P, small merchants and sub-Rs 2,000 exempt (~96% of P2M untouched). Value capture on the UPI rail only returns after a decade.",
+   "credibility": 5,
+   "recency": "15 Sep 2026",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S83",
+   "name": "PIB: Taxation and Other Laws (Amendment) Bill 2026 amending PSS Act s.10A",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2296594",
+   "type": "Government / regulatory",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q11",
+    "Q5"
+   ],
+   "why": "Legal basis for ending the 2020-2026 zero-MDR regime - why payment companies monetised via lending, POS and software rather than the rail.",
+   "credibility": 5,
+   "recency": "2026",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S84",
+   "name": "The Hindu: NPCI introduces 0.4% MDR on UPI payments above Rs 2,000",
+   "url": "https://www.thehindu.com/business/npci-introduces-04-percent-mdr-charge-on-upi-payments-above-rs-2000-exempts-small-merchants-person-to-person-transfers/article71468913.ece",
+   "type": "Trade media",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q11"
+   ],
+   "why": "NPCI circular details: flat Rs 5 for essential sectors; aim to make UPI 'self-sustainable' - who captures value now.",
+   "credibility": 4,
+   "recency": "Sep 2026",
+   "bias": "Reputable daily",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S85",
+   "name": "Lokmat (Marathi): Rs 108 crore arrears under Mahatma Phule scheme in Kolhapur",
+   "url": "https://www.lokmat.com/kolhapur/rs-108-crore-in-arrears-under-the-mahatma-phule-scheme-in-kolhapur-district-a746/",
+   "type": "Trade media",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q14",
+    "Q1",
+    "Q8"
+   ],
+   "why": "Marathi coverage of hospital-owner pain: Rs 108 cr stuck for 241 Kolhapur hospitals (117 private), blamed on the new claim process.",
+   "credibility": 3,
+   "recency": "Nov 2026",
+   "bias": "Regional daily",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S86",
+   "name": "Lokmat (Marathi): Mahatma Jyotiba Phule health scheme arrears of Rs 647 crore",
+   "url": "https://www.lokmat.com/maharashtra/mahatma-jyotiba-phule-health-scheme-has-arrears-of-rs-647-crore-a-a746/",
+   "type": "Trade media",
+   "industries": [
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q14",
+    "Q1",
+    "Q2"
+   ],
+   "why": "Rs 647 cr arrears across 35 districts; claims due in 45 days unpaid for two months; small hospitals hit hardest - Tier-2 Maharashtra demand signal in Marathi.",
+   "credibility": 3,
+   "recency": "Nov 2026",
+   "bias": "Regional daily",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S87",
+   "name": "Divya Bhaskar (Gujarati): 57th GST Council meeting - relief and ITC disputes",
+   "url": "https://www.divyabhaskar.co.in/business/news/gst-council-meeting-relief-delivery-tax-arrest-powers-business-india-139290403.html",
+   "type": "Trade media",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q14",
+    "Q5"
+   ],
+   "why": "How GST/ITC changes reach Gujarati-speaking traders and their accountants.",
+   "credibility": 3,
+   "recency": "Oct 2026",
+   "bias": "Regional daily",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S88",
+   "name": "Gujarat Samachar (Gujarati): GST tribunal ruling allowing ITC on showroom interiors",
+   "url": "https://www.gujaratsamachar.com/news/business-plus/details-of-gst-tribunals-verdict-allowing-input-tax-credit-on-showroom-decoration-and-interior-carpentry-work-51908616962",
+   "type": "Trade media",
+   "industries": [
+    "CA & tax practices"
+   ],
+   "questions": [
+    "Q14",
+    "Q5"
+   ],
+   "why": "Gujarati coverage of ITC disputes - the language CA staff and clients read on ITC.",
+   "credibility": 3,
+   "recency": "2026",
+   "bias": "Regional daily",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S89",
+   "name": "YouTube (Hindi): Loan reject hone se pehle ye 5 baatein sudhaar lo - business loan approval",
+   "url": "https://www.youtube.com/watch?v=9szUuUXku_Q",
+   "type": "Customer voice",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q14",
+    "Q1",
+    "Q8"
+   ],
+   "why": "Hindi video for small traders on repeated business-loan rejection (CIBIL, project report, Mudra/PMEGP/CGTMSE, ombudsman); its comments are a Hindi borrower voice.",
+   "credibility": 2,
+   "recency": "2026",
+   "bias": "Creator/advisor content; comments self-selected",
+   "access": "free (open in a browser for comments)",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S90",
+   "name": "Amar Ujala (Hindi): RBI asks banks to explain delays in loans to small industries",
+   "url": "https://www.amarujala.com/jammu/business-news-jammu-news-c-10-jam1024-1060618-2026-11-11",
+   "type": "Trade media",
+   "industries": [
+    "MSME credit (lenders)"
+   ],
+   "questions": [
+    "Q14",
+    "Q1",
+    "Q5"
+   ],
+   "why": "Hindi report on an RBI review of delays in deciding MSE loan applications up to Rs 25 lakh - regulator-noted borrower pain in Hindi.",
+   "credibility": 3,
+   "recency": "11 Nov 2026",
+   "bias": "Regional daily",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S91",
+   "name": "MeitY: Digital Personal Data Protection Rules, 2025 (notified text)",
+   "url": "https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa",
+   "type": "Government / regulatory",
+   "industries": [
+    "CA & tax practices",
+    "MSME credit (lenders)",
+    "Tier-2 hospitals"
+   ],
+   "questions": [
+    "Q5"
+   ],
+   "why": "The notified rules text itself (consent notices, consent managers, breach intimation, data-fiduciary duties) - the approval baseline for any AI product processing tax, financial or health data. PIB summary in S64.",
+   "credibility": 5,
+   "recency": "14 Nov 2025",
+   "bias": "Official",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S92",
+   "name": "Textile Insights: Tiruppur knitwear exports FY25",
+   "url": "https://textileinsights.in/tiruppur-knitwear-exports-surge-20-to-rs-40000-cr-in-fy25/",
+   "type": "industry press (quotes TEA, AEPC)",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q2",
+    "Q6"
+   ],
+   "why": "Cluster size and AEPC RMG export total, quoted from association heads",
+   "credibility": 3,
+   "recency": "2025-07-04",
+   "bias": "trade press, association optimism",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S93",
+   "name": "European Commission: Digital Product Passport - textile apparel",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+   "type": "government / regulatory (EU)",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q5",
+    "Q7",
+    "Q12"
+   ],
+   "why": "Primary source on DPP scope and timeline for textiles",
+   "credibility": 5,
+   "recency": "2026 (page live Nov 2026)",
+   "bias": "none (regulator)",
+   "access": "free",
+   "india_relevance": "medium"
+  },
+  {
+   "id": "S94",
+   "name": "YourStory: Kosha.ai textile traceability profile",
+   "url": "https://yourstory.com/2025/12/this-startup-is-bringing-clarity-to-indias-textile-supply-chain",
+   "type": "funding & newcomers",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q3",
+    "Q8",
+    "Q9"
+   ],
+   "why": "Indian AI/traceability newcomer, funding and founder view of data gaps",
+   "credibility": 3,
+   "recency": "2025-12-05",
+   "bias": "founder-sourced profile",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S95",
+   "name": "AprilTax (CA, Surat): Section 43B(h) MSME 45-day rule",
+   "url": "https://getapril.in/blog/section-43b-h-msme-payment-45-days",
+   "type": "regulatory explainer (CA)",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q5",
+    "Q7"
+   ],
+   "why": "Clear statement of 15/45-day payment rule and 2026 section mapping",
+   "credibility": 4,
+   "recency": "updated 2026-11-12",
+   "bias": "vendor blog but cites Act",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S96",
+   "name": "Vastra ERP pricing page",
+   "url": "https://vastraerp.com/pricing",
+   "type": "competitor pricing",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q3",
+    "Q4"
+   ],
+   "why": "Published price for textile ERP",
+   "credibility": 4,
+   "recency": "live Nov 2026",
+   "bias": "vendor",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S97",
+   "name": "Wizix: Textile ERP software price in India (Surat)",
+   "url": "https://wizix.in/blog/textile-erp-software-price-india/",
+   "type": "competitor pricing",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q4"
+   ],
+   "why": "Market price bands for textile software in India",
+   "credibility": 3,
+   "recency": "2026-07-28",
+   "bias": "vendor marketing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S98",
+   "name": "US CBP: UFLPA enforcement statistics",
+   "url": "https://www.cbp.gov/newsroom/stats/trade/uyghur-forced-labor-prevention-act-enforcement-statistics",
+   "type": "government / regulatory (US)",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q5"
+   ],
+   "why": "Primary statement of UFLPA rebuttable presumption on cotton goods",
+   "credibility": 5,
+   "recency": "modified 2026-11-04",
+   "bias": "none (regulator)",
+   "access": "free",
+   "india_relevance": "medium"
+  },
+  {
+   "id": "S99",
+   "name": "Terra Insight: ITC-04 quarterly reconciliation for textile job work",
+   "url": "https://www.terra-insight.com/insights/itc-04-quarterly-return-textile-job-work-reconciliation/",
+   "type": "practitioner how-to (vendor)",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q1",
+    "Q5",
+    "Q12"
+   ],
+   "why": "Describes manual challan-to-ITC-04 reconciliation in job-work chains",
+   "credibility": 3,
+   "recency": "2026-07-06",
+   "bias": "reconciliation vendor content",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S100",
+   "name": "Economic Times: Groyyo raises $9.3M",
+   "url": "https://economictimes.indiatimes.com/tech/funding/manufacturing-automation-platform-groyyo-raises-9-3-million-led-by-cornerstone-ventures/articleshow/132443199.cms",
+   "type": "funding & newcomers",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q3",
+    "Q9",
+    "Q11"
+   ],
+   "why": "Largest recent AI-apparel raise; revenue and network size",
+   "credibility": 4,
+   "recency": "2026-07-16",
+   "bias": "company-provided numbers",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S101",
+   "name": "UN ESCAP/ILO/UN Women: Migrant women garment workers in Tiruppur",
+   "url": "https://repository.unescap.org/items/2afa26c3-33d7-4cb1-bf0f-85229b23bb84",
+   "type": "academic / multilateral",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q14"
+   ],
+   "why": "Origin states of Tiruppur workforce -> languages",
+   "credibility": 5,
+   "recency": "2026-06-15",
+   "bias": "none",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S102",
+   "name": "BusinessLine: Bhashini 22 languages, 20M requests/day",
+   "url": "https://www.thehindubusinessline.com/news/bhashini-eyes-100-language-translation-accuracy-expand-languages-list/article70098988.ece",
+   "type": "public rails",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q10",
+    "Q12",
+    "Q14"
+   ],
+   "why": "Bhashini capability and usage",
+   "credibility": 4,
+   "recency": "2025-09-27",
+   "bias": "CEO interview",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S103",
+   "name": "Apparel-Merchandising: Spider net of certifications and audits",
+   "url": "https://www.apparel-merchandising.com/2026/07/the-spider-net-of-certifications-and.html",
+   "type": "customer voice / practitioner blog",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q1",
+    "Q4",
+    "Q8"
+   ],
+   "why": "Audit fatigue, WRAP survey numbers, cost per audit",
+   "credibility": 3,
+   "recency": "2026-07-03",
+   "bias": "practitioner opinion; cost estimates are illustrative",
+   "access": "free",
+   "india_relevance": "medium"
+  },
+  {
+   "id": "S104",
+   "name": "Asia Sourcing: Factory audit India pricing",
+   "url": "https://asiasourcing.co.in/services/factory-audit-india",
+   "type": "competitor pricing (outsourced service)",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q4"
+   ],
+   "why": "Published price of social/technical audits in India",
+   "credibility": 4,
+   "recency": "live Nov 2026",
+   "bias": "vendor",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S105",
+   "name": "BusinessLine: US tariffs choke orders for Indian textile exporters",
+   "url": "https://www.thehindubusinessline.com/companies/punitive-us-tariffs-choke-orders-squeeze-margins-and-force-production-cuts-for-indian-textile-exporters/article70402455.ece",
+   "type": "news (quotes AEPC, exporters)",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q1",
+    "Q6"
+   ],
+   "why": "Margin squeeze, order losses in Tiruppur",
+   "credibility": 4,
+   "recency": "2025-12-16",
+   "bias": "exporter lobbying angle",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S106",
+   "name": "New Indian Express: India-EU FTA to expand market for textile exporters",
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Jan/26/india-eu-fta-to-expand-market-for-textile-and-apparel-exporters",
+   "type": "news (quotes TEA, AEPC)",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q6",
+    "Q7"
+   ],
+   "why": "EU FTA, Tiruppur EU exposure",
+   "credibility": 4,
+   "recency": "2026-01-26",
+   "bias": "association optimism",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S107",
+   "name": "Times of India: FOSTTA polls (Surat traders body)",
+   "url": "https://timesofindia.indiatimes.com/city/surat/fostta-polls-on-june-20-to-decide-leadership-of-surat-textile-traders/articleshow/131428302.cms",
+   "type": "news / association",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q2",
+    "Q13"
+   ],
+   "why": "Size of Surat traders' association = channel",
+   "credibility": 4,
+   "recency": "2026-06-01",
+   "bias": "none",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S108",
+   "name": "Rabi Agrawal & Associates: GST IMS practical guide",
+   "url": "https://www.rabiagrawalassociates.com/blog/gst-invoice-management-system-ims-accept-reject-pending-credit-notes",
+   "type": "regulatory explainer (CA)",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q7",
+    "Q12"
+   ],
+   "why": "IMS rail mechanics and 2026 GST Council status",
+   "credibility": 4,
+   "recency": "2026-10-16",
+   "bias": "CA firm blog",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S109",
+   "name": "Dinamalar (Tamil): Tiruppur job-work firms await dues before Diwali",
+   "url": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/job-firms-expect-to-clear-dues-before-diwali/4353452",
+   "type": "local-language press",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q1",
+    "Q5",
+    "Q8",
+    "Q14"
+   ],
+   "why": "Voice of Tamil job-work owners on 30-90 day payment delays",
+   "credibility": 4,
+   "recency": "2026-10-18",
+   "bias": "none",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S110",
+   "name": "TrusTrace (about + home)",
+   "url": "https://trustrace.com/about-us",
+   "type": "competitor",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q3",
+    "Q11"
+   ],
+   "why": "Global traceability SaaS with Indian roots, sells to brands",
+   "credibility": 4,
+   "recency": "live Nov 2026",
+   "bias": "vendor",
+   "access": "free",
+   "india_relevance": "medium"
+  },
+  {
+   "id": "S111",
+   "name": "ZipDo: Top 10 textile billing software 2026",
+   "url": "https://zipdo.co/best/textile-billing-software/",
+   "type": "customer voice proxy (review listicle)",
+   "industries": [
+    "Textiles"
+   ],
+   "questions": [
+    "Q3",
+    "Q8"
+   ],
+   "why": "Lists Tally/Busy/Vyapar as default and cons on job-work reconciliation",
+   "credibility": 2,
+   "recency": "updated 2026-11-20",
+   "bias": "commissioned desk research, likely AI-written",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S112",
+   "name": "RBI Master Directions - lending against gold and silver collateral",
+   "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12859",
+   "type": "government/regulatory",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q5",
+    "Q7",
+    "Q12"
+   ],
+   "why": "Binding rules on assaying, valuation, LTV and e-certificates for gold loans",
+   "credibility": 5,
+   "recency": "2025-06 (in force 2026)",
+   "bias": "none (regulator)",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S113",
+   "name": "Bhaskar English - CAG report on BIS hallmarking inspection lapse",
+   "url": "https://www.bhaskarenglish.in/national/news/cag-report-bis-hallmarked-gold-purity-inspection-lapse-139701033.html",
+   "type": "local-language press / audit",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q5",
+    "Q8",
+    "Q2"
+   ],
+   "why": "CAG draft audit numbers on BIS licence holders and inspections",
+   "credibility": 4,
+   "recency": "2026-11-16",
+   "bias": "reports draft audit; mild sensational framing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S114",
+   "name": "Bhaskar Digital - CAG flags BIS lapses (English desk of Dainik Bhaskar)",
+   "url": "https://english.bhaskardigital.com/hallmarked-gold-purity-under-scanner-cag-flags-bis-lapses-81-of-jewellers-missed-inspection-in-2024-25/",
+   "type": "local-language press / audit",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q5",
+    "Q12"
+   ],
+   "why": "Second write-up of CAG draft; HUID verification via BIS Care app",
+   "credibility": 4,
+   "recency": "2026-11-16",
+   "bias": "consumer framing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S115",
+   "name": "CaratOS guide - jewellery stock management and HUID",
+   "url": "https://caratos.co.in/guides/jewellery-stock-management-huid/",
+   "type": "competitor / compliance guide",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q1",
+    "Q5",
+    "Q12",
+    "Q14"
+   ],
+   "why": "Plain description of per-piece record keeping, BIS district list and exemptions; Hindi version offered",
+   "credibility": 3,
+   "recency": "2026-10-25",
+   "bias": "vendor content",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S116",
+   "name": "GehnaERP vs Marg ERP 2026 comparison",
+   "url": "https://www.gehnaerp.com/resources/blog/gehnaerp-vs-marg-erp-2026-which-jewellery-software-fits-your-shop",
+   "type": "competitor & pricing",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q3",
+    "Q4",
+    "Q9",
+    "Q13"
+   ],
+   "why": "Leading jewellery-only cloud ERP; user count, Marg licence price, channel (dealer vs direct WhatsApp)",
+   "credibility": 3,
+   "recency": "2026-06-15",
+   "bias": "vendor comparing itself to rival",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S117",
+   "name": "Karigar ERP homepage and pricing page",
+   "url": "https://karigarerp.in/pricing",
+   "type": "competitor & pricing",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q1",
+    "Q3",
+    "Q4"
+   ],
+   "why": "Published monthly prices; states the karigar notebook problem",
+   "credibility": 3,
+   "recency": "2026",
+   "bias": "vendor",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S118",
+   "name": "ERIONT - jewellery manufacturing software (Jaipur)",
+   "url": "https://eriont.com/jewellery-software/manufacturing/",
+   "type": "competitor & pricing",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q1",
+    "Q3",
+    "Q4",
+    "Q8"
+   ],
+   "why": "Published cost bands by segment (off-the-shelf vs custom) and the trigger for buying (gold-loss dispute)",
+   "credibility": 3,
+   "recency": "2026",
+   "bias": "vendor selling custom builds",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S119",
+   "name": "JewelKhata - Best jewellery software in India 2026 (5 apps compared)",
+   "url": "https://jewelkhata.app/blog/best-jewellery-software-india-2026",
+   "type": "competitor review / customer voice proxy",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q3",
+    "Q8",
+    "Q14"
+   ],
+   "why": "Shows gaps of Khatabook/generic tools for jewellers; languages offered",
+   "credibility": 2,
+   "recency": "2026-05-01",
+   "bias": "vendor ranking itself first",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S120",
+   "name": "Fortiv Solutions case study - AI-native jewellery retail OS",
+   "url": "https://fortivsolutions.in/case-studies/ai-native-jewellery-retail-os",
+   "type": "competitor / AI case study",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q1",
+    "Q3",
+    "Q10",
+    "Q14"
+   ],
+   "why": "Only found AI deployment in Indian jewellery retail with reported outcomes; Gujarati/Hindi WhatsApp AI",
+   "credibility": 2,
+   "recency": "2026",
+   "bias": "client-reported, unaudited",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S121",
+   "name": "JewelMaker.ai homepage",
+   "url": "https://jewelmaker.ai/",
+   "type": "competitor",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q3",
+    "Q13",
+    "Q14"
+   ],
+   "why": "Small vendor; training languages and claimed customer count",
+   "credibility": 2,
+   "recency": "2025-04",
+   "bias": "vendor testimonials",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S122",
+   "name": "Orozone Jewel News - Aurevia AI design-to-CAD",
+   "url": "https://www.orozonejewelnews.in/article?slug=aurevia-targets-jewellery-s-design-to-cad-bottleneck-with-ai-powered-workflow",
+   "type": "trade press / newcomer",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q3",
+    "Q6",
+    "Q9",
+    "Q10"
+   ],
+   "why": "Trade press on AI CAD newcomer for manufacturers",
+   "credibility": 3,
+   "recency": "2026-09-08",
+   "bias": "trade-press PR-like",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S123",
+   "name": "IBEF - Gems and Jewellery Industry in India",
+   "url": "https://www.ibef.org/industry/gems-jewellery-india",
+   "type": "government-affiliated industry data",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q2",
+    "Q6"
+   ],
+   "why": "Market size, players, employment",
+   "credibility": 4,
+   "recency": "2026-08",
+   "bias": "promotional govt trust",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S124",
+   "name": "Kotak MF blog - India gold loan market 2026 (citing Motilal Oswal, TransUnion CIBIL)",
+   "url": "https://www.kotakmf.com/Information/blogs/india-gold-loan-market-growth-rbi-rules",
+   "type": "demand signal / market data",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q2",
+    "Q6",
+    "Q7"
+   ],
+   "why": "Gold loan market size and growth by state",
+   "credibility": 4,
+   "recency": "2026-10-22",
+   "bias": "AMC marketing, cites third parties",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S125",
+   "name": "ETBFSI - NBFC gold loan portfolio up 69.9% (RBI data)",
+   "url": "https://bfsi.economictimes.indiatimes.com/articles/nbfc-gold-loan-portfolio-rises-699-yoy-to-33-lakh-crore-by-may-2026-rbi-report/132239216",
+   "type": "news / RBI data",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q2",
+    "Q6"
+   ],
+   "why": "RBI sectoral NBFC data on gold loans",
+   "credibility": 4,
+   "recency": "2026-07-07",
+   "bias": "none",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S126",
+   "name": "The Hindu BusinessLine - Old gold finds new life",
+   "url": "https://www.thehindubusinessline.com/markets/gold/old-gold-finds-new-life-as-prices-hit-record-highs/article69545316.ece",
+   "type": "news / customer & retailer voice",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q1",
+    "Q6"
+   ],
+   "why": "CEO quotes on old-gold exchange share and processing costs",
+   "credibility": 4,
+   "recency": "2025-05-06",
+   "bias": "none",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S127",
+   "name": "SRF Capital Studio - cash for gold business white paper",
+   "url": "https://srfcapital.studio/resources/articles/cash-for-gold-business",
+   "type": "industry analysis",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q2",
+    "Q6",
+    "Q11"
+   ],
+   "why": "Recycled gold volumes, spread pool, value of the trusted counter",
+   "credibility": 3,
+   "recency": "2026-10-14",
+   "bias": "advisory firm, attributes figures",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S128",
+   "name": "Entrackr - GIVA raises $100M+",
+   "url": "https://entrackr.com/news/giva-raises-over-100-mn-in-funding-round-led-by-multiples-pe-12779542",
+   "type": "funding news",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q9"
+   ],
+   "why": "Newcomer success in organised jewellery retail",
+   "credibility": 4,
+   "recency": "2026-11-03",
+   "bias": "company press release",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S129",
+   "name": "Economic Times - Gold loan fintechs build own loan books",
+   "url": "https://economictimes.indiatimes.com/tech/technology/gold-loan-fintech-companies-build-own-loan-books-as-rbi-tightens-norms/printarticle/130476169.cms",
+   "type": "funding news / competitor",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q3",
+    "Q5",
+    "Q9",
+    "Q11"
+   ],
+   "why": "Rupeek/Indiagold/Oro strategy shift under RBI rules",
+   "credibility": 4,
+   "recency": "2026-04-24",
+   "bias": "anonymous executives",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S130",
+   "name": "Terra Insight - Old-gold exchange GST Rule 32(5) valuation",
+   "url": "https://www.terra-insight.com/insights/old-gold-exchange-new-purchase-reconciliation-section-194ia-india/",
+   "type": "compliance / tax practitioner",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q1",
+    "Q5",
+    "Q8",
+    "Q12"
+   ],
+   "why": "Explains GST, TCS and register mistakes in old-gold exchange that trigger notices",
+   "credibility": 3,
+   "recency": "2026-07-01",
+   "bias": "vendor of reconciliation software",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S131",
+   "name": "PIB press note - BIS hallmarking/HUID statistics (Oct 2026)",
+   "url": "https://pib.gov.in/PressNoteDetails.aspx?id=160709&NoteId=160709&ModuleId=3&reg=48&lang=2",
+   "type": "government/regulatory",
+   "industries": [
+    "Jewellery"
+   ],
+   "questions": [
+    "Q2",
+    "Q5",
+    "Q7"
+   ],
+   "why": "Official HUID counts and registered jewellers; page returned 403 so not usable as evidence",
+   "credibility": 5,
+   "recency": "2026-11-05",
+   "bias": "government",
+   "access": "scrape",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S132",
+   "name": "PIB Backgrounder: Export Promotion Mission (6 Dec 2025)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2199733",
+   "type": "government/regulatory",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q5",
+    "Q6",
+    "Q7",
+    "Q12",
+    "Q13"
+   ],
+   "why": "Official design of Rs 25,060 cr EPM: sub-schemes, DGFT digital platform, CGSE",
+   "credibility": 5,
+   "recency": "2025-12",
+   "bias": "Government promotional framing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S133",
+   "name": "PIB: Department of Commerce first-100-days (eBRC, Trade Connect)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2057038",
+   "type": "government/regulatory",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q1",
+    "Q2",
+    "Q7",
+    "Q12"
+   ],
+   "why": "Pre-reform eBRC cost per certificate; IEC holders on Trade Connect",
+   "credibility": 5,
+   "recency": "2024-09",
+   "bias": "Government self-reporting of savings",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S134",
+   "name": "PIB: MSME exports and number of exporting MSMEs",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2087361",
+   "type": "government/data",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q2",
+    "Q6"
+   ],
+   "why": "Count of exporting MSMEs and export value 2020-21 to 2024-25",
+   "credibility": 5,
+   "recency": "2025",
+   "bias": "Government data; Udyam-linked count likely undercounts unregistered exporters",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S135",
+   "name": "ETManufacturing: MSME share in merchandise exports 48.55% (2024-25)",
+   "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/msme-share-in-indias-merchandise-exports-rises-to-48-55-in-2024-25-govt/129902979",
+   "type": "news (citing government)",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q2",
+    "Q6"
+   ],
+   "why": "MSME share of merchandise exports trend",
+   "credibility": 4,
+   "recency": "2026-03",
+   "bias": "Relays government reply",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S136",
+   "name": "DGFT Monthly MIS Report on Export Promotion Schemes (April 2026 edition, FY2025-26 data)",
+   "url": "https://content.dgft.gov.in/Website/dgftprod/d7fcfaa2-4fa2-450d-90f6-da9a0be197f4/Monthly%20MIS%20Report%20for%20the%20Month%20of%20April-2026.pdf",
+   "type": "government/data",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q2",
+    "Q6"
+   ],
+   "why": "New IEC issuance per year: flow of new exporters (demand signal)",
+   "credibility": 5,
+   "recency": "2026-04",
+   "bias": "None; official statistics",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S137",
+   "name": "DGFT Trade Notice 12/2024-25: API integration and bulk upload for eBRC self-certification",
+   "url": "https://content.dgft.gov.in/Website/dgftprod/8ad44712-e64d-4e0f-8ae7-47d6d86588fb/API%20Integration%20and%20Bulk%20Upload%20Facility%20for%20Self-Certification%20of%20eBRC%20Signed.pdf",
+   "type": "government/regulatory (public rail)",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q5",
+    "Q7",
+    "Q12"
+   ],
+   "why": "Shows eBRC is now an API rail software can plug into",
+   "credibility": 5,
+   "recency": "2024-08",
+   "bias": "None",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S138",
+   "name": "PIB: DGFT eCoO 2.0 launch (Certificate of Origin)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2096786",
+   "type": "government/regulatory (public rail)",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q5",
+    "Q7",
+    "Q12",
+    "Q2"
+   ],
+   "why": "Mandatory electronic CoO; daily volumes and issuing agencies",
+   "credibility": 5,
+   "recency": "2025-01",
+   "bias": "Government framing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S139",
+   "name": "GTRI: Product & sectoral impact of US tariffs (Nov 2025)",
+   "url": "https://www.gtri.co.in/upload/flagshipreport/1768537926.pdf",
+   "type": "think tank",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q6",
+    "Q7"
+   ],
+   "why": "Quantifies drop in exports to US after 50% tariffs",
+   "credibility": 4,
+   "recency": "2025-11",
+   "bias": "Independent think tank, critical of policy",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S140",
+   "name": "GTRI: EU plans to tax 180 more products under CBAM from Jan 2028",
+   "url": "https://www.gtri.co.in/upload/flagshipreport/1778050699.pdf",
+   "type": "think tank",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q5",
+    "Q6",
+    "Q7"
+   ],
+   "why": "CBAM scope expanding to engineering goods: new compliance data work",
+   "credibility": 4,
+   "recency": "2026-04",
+   "bias": "Independent; based on draft EU report not final law",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S141",
+   "name": "Times of India: Tirupur MSMEs face crisis from 50% US tariff",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/impact-of-50-us-tariff-on-indian-textile-exports-tirupur-msmes-face-crisis/articleshow/124238360.cms",
+   "type": "news / customer voice (cluster)",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q6",
+    "Q13"
+   ],
+   "why": "Cluster-level voice from Tirupur Exporters' Association",
+   "credibility": 4,
+   "recency": "2025-09",
+   "bias": "Journalistic; focuses on distress",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S142",
+   "name": "SoftwareSuggest: ExportEase pricing (post-shipment compliance SaaS)",
+   "url": "https://www.softwaresuggest.com/exportease",
+   "type": "competitor pricing",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q3",
+    "Q4",
+    "Q9"
+   ],
+   "why": "Public INR price points for exporter compliance SaaS incl. eBRC filing",
+   "credibility": 4,
+   "recency": "2026-10",
+   "bias": "Vendor-supplied listing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S143",
+   "name": "Eximly: Best export documentation software India 2026 buyer's guide",
+   "url": "https://www.eximly.in/blog/best-export-documentation-software-india",
+   "type": "competitor / market map",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q1",
+    "Q3",
+    "Q8",
+    "Q11"
+   ],
+   "why": "Category map of incumbents and their limits, from a vendor",
+   "credibility": 3,
+   "recency": "2026-08",
+   "bias": "Vendor-authored (Eximly sells a trade ERP)",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S144",
+   "name": "Liquidmind AI homepage (TradeGuard, TariffIQ, Patram)",
+   "url": "https://www.liquidmind.ai/",
+   "type": "competitor (AI-native)",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q3",
+    "Q9",
+    "Q10",
+    "Q13"
+   ],
+   "why": "AI-native export compliance suite launched Nov 2026; channel notes (CHAs, CAIT)",
+   "credibility": 3,
+   "recency": "2026-11",
+   "bias": "Vendor marketing; stats unverified",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S145",
+   "name": "Asia Business Outlook: Skydo raises $10M Series A",
+   "url": "https://www.asiabusinessoutlook.com/news/skydo-raises-10m-to-boost-indias-crossborder-payments-nwid-10842.html",
+   "type": "funding news",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q9",
+    "Q11",
+    "Q1"
+   ],
+   "why": "Exporter fintech scale and its compliance-doc bundling",
+   "credibility": 3,
+   "recency": "2025-12",
+   "bias": "Press-release driven",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S146",
+   "name": "AmbitionBox: Executive Export Documentation salary",
+   "url": "https://www.ambitionbox.com/profile/executive-export-documentation-salary",
+   "type": "demand signal / labour cost",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q4",
+    "Q1"
+   ],
+   "why": "Cost of the in-house documentation clerk the product would augment",
+   "credibility": 3,
+   "recency": "2025-2026",
+   "bias": "Self-reported salaries; skews to shipping lines",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S147",
+   "name": "ShiftMyCargo: CHA agent in Mumbai fees (2026)",
+   "url": "https://www.shiftmycargo.com/blog/cha-agent-in-mumbai-fees-documents-how-to-choose",
+   "type": "outsourced service pricing",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q4",
+    "Q13"
+   ],
+   "why": "Per-shipment fees exporters pay CHAs for shipping bill and CoO",
+   "credibility": 3,
+   "recency": "2026-11",
+   "bias": "Written by a CHA/forwarder selling the service",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S148",
+   "name": "Stavyx guide: Export refund stuck (SB005, EGM, IGST, drawback, RoDTEP)",
+   "url": "https://www.stavyx.com/guides/export-refund-stuck-sb005-igst-drawback-rodtep",
+   "type": "customer voice / practitioner guide",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q1",
+    "Q8",
+    "Q12"
+   ],
+   "why": "Concrete error codes and mismatch failure modes exporters face",
+   "credibility": 3,
+   "recency": "2026-10",
+   "bias": "Vendor content marketing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S149",
+   "name": "Scriphouse: Forgot to claim RoDTEP? Amend the shipping bill",
+   "url": "https://scriphouse.com/resources/forgot-to-claim-rodtep-shipping-bill-amendment",
+   "type": "customer voice / practitioner guide",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q1",
+    "Q5",
+    "Q8",
+    "Q13"
+   ],
+   "why": "How CHA keying errors lose RoDTEP; one-year post-export window",
+   "credibility": 3,
+   "recency": "2026-10",
+   "bias": "Vendor content marketing (sells to CHAs)",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S150",
+   "name": "RightToInformation.wiki: AD code stuck at port/ICEGATE (Tirupur case)",
+   "url": "https://righttoinformation.wiki/practical-guides/ad-code-registration-port-icegate-stuck-exporter-checklist",
+   "type": "customer voice / case",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q1",
+    "Q8"
+   ],
+   "why": "Worked case of a first-time MSME exporter losing a sailing over one document field",
+   "credibility": 2,
+   "recency": "2026-07",
+   "bias": "Illustrative case, not verified",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S151",
+   "name": "YouTube: iiiEM Export Import Business Development Center (regional-language channels)",
+   "url": "https://www.youtube.com/@iiiemeximinstitute",
+   "type": "customer voice / local language",
+   "industries": [
+    "MSME exporters"
+   ],
+   "questions": [
+    "Q14",
+    "Q13"
+   ],
+   "why": "Export training run in Bengali, Marathi, Tamil, Telugu: signal on working languages",
+   "credibility": 2,
+   "recency": "2026-11",
+   "bias": "Training business; small audience",
+   "access": "free",
+   "india_relevance": "medium"
+  },
+  {
+   "id": "S152",
+   "name": "AIOCD - About us",
+   "url": "https://aiocd.org/about-us/",
+   "type": "industry body",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q2",
+    "Q13"
+   ],
+   "why": "Apex trade body; member count and channel for reaching chemists",
+   "credibility": 4,
+   "recency": "undated page, crawled 2026-11",
+   "bias": "Advocacy body; inflates reach",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S153",
+   "name": "Entrepreneur India - Jashvik commits Rs 400 cr+ to Marg ERP",
+   "url": "https://india.entrepreneur.com/news-and-trends/jashvik-capital-commits-over-inr-400-cr-to-marg-erp-for/495344",
+   "type": "funding news",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q3",
+    "Q9",
+    "Q11",
+    "Q13"
+   ],
+   "why": "Incumbent's share, channel network and AI ordering push",
+   "credibility": 4,
+   "recency": "2025-08-01",
+   "bias": "Company-supplied claims",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S154",
+   "name": "Pharmabiz - AIOCD mandates 'MRP minus 25%' for LBE claims",
+   "url": "https://www.pharmabiz.com/ArticleDetails.aspx?aid=182863&sid=1",
+   "type": "trade press",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q1",
+    "Q5",
+    "Q8"
+   ],
+   "why": "Expiry/near-expiry claim disputes and FDC-ban returns",
+   "credibility": 4,
+   "recency": "2025-12-06",
+   "bias": "Pro-trade framing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S155",
+   "name": "Pharmabiz - Abbott to review zero-value credit notes",
+   "url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=186692&sid=2",
+   "type": "trade press",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q1",
+    "Q8"
+   ],
+   "why": "Concrete claims-matching failure (missing purchase references)",
+   "credibility": 4,
+   "recency": "2026-06-23",
+   "bias": "Pro-trade framing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S156",
+   "name": "Express Pharma - Primus Partners Rs 48,000 cr leakage report",
+   "url": "https://www.expresspharma.in/primus-partners-launches-thought-leadership-report-highlighting-nearly-%e2%82%b948000-crore-annual-pharma-value-leakage/",
+   "type": "consulting report coverage",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q1",
+    "Q6"
+   ],
+   "why": "Rupee size of expiry/overstock leakage",
+   "credibility": 3,
+   "recency": "2026-07-22",
+   "bias": "Consultancy thought leadership; mostly govt/household leakage, not trade",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S157",
+   "name": "Business Today - Chemists protest online medicine sales",
+   "url": "https://www.businesstoday.in/industry/pharma/story/chemists-protest-online-medicine-sales-seek-tighter-regulation-of-e-pharmacies-532550-2026-05-20",
+   "type": "news",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q5",
+    "Q6"
+   ],
+   "why": "E-pharmacy and quick-commerce threat; market size",
+   "credibility": 4,
+   "recency": "2026-05-20",
+   "bias": "Balanced news",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S158",
+   "name": "Doctors108 - E-pharmacies: the regulatory limbo explained",
+   "url": "https://doctors108.com/articles/for-doctors/e-pharmacies-in-india-the-regulatory-limbo-explained/",
+   "type": "legal explainer",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q5"
+   ],
+   "why": "Status of 2018 draft e-pharmacy rules and court orders",
+   "credibility": 3,
+   "recency": "2026-08-30",
+   "bias": "Secondary explainer, not primary law",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S159",
+   "name": "Marg ERP - Pharma distribution software page",
+   "url": "https://margcompusoft.com/pharma-software.html",
+   "type": "competitor product page",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q3",
+    "Q11",
+    "Q12"
+   ],
+   "why": "Incumbent feature set: ERP-to-ERP ordering, Marg Pay, PDF purchase import",
+   "credibility": 4,
+   "recency": "live 2026-11",
+   "bias": "Vendor marketing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S160",
+   "name": "Unify Software (Marg partner) - Marg price list",
+   "url": "https://www.margsolutions.com/marg-software-price-list.php",
+   "type": "pricing page",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q4",
+    "Q13"
+   ],
+   "why": "Rupee price of the dominant pharma ERP via channel partner",
+   "credibility": 3,
+   "recency": "live 2026-11",
+   "bias": "Reseller page; may differ from Marg list",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S161",
+   "name": "RAPS - India expands mandatory QR codes for traceability",
+   "url": "https://www.raps.org/resource/asia-pacific-roundup-india-expands-mandatory-use-of-qr-codes-for-traceability-starts-phased-transition.html",
+   "type": "regulatory news",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q5",
+    "Q7",
+    "Q12"
+   ],
+   "why": "New track-and-trace rail and deadlines (PIB original blocked)",
+   "credibility": 4,
+   "recency": "2026-06-29",
+   "bias": "Neutral",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S162",
+   "name": "ShelfLifePro - Schedule H1 digital register",
+   "url": "https://shelflifepro.in/blog/schedule-h1-digital-register-pharmacy-compliance",
+   "type": "vendor blog / customer voice",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q1",
+    "Q5",
+    "Q3"
+   ],
+   "why": "Paper register reality at chemists and compliance fields",
+   "credibility": 3,
+   "recency": "2026-01-20",
+   "bias": "Vendor selling the fix",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S163",
+   "name": "Software Advice - MARG ERP 9+ reviews",
+   "url": "https://www.softwareadvice.com/erp/marg-erp-9-plus-profile/reviews/",
+   "type": "customer reviews",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q8",
+    "Q4"
+   ],
+   "why": "Complaints about incumbent support, pricing, partner model",
+   "credibility": 3,
+   "recency": "reviews 2019-2026",
+   "bias": "Self-selected reviewers; small n=55",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S164",
+   "name": "Indian Startup Times - Retailio deep dive",
+   "url": "https://www.indianstartuptimes.com/startup-deep-dive/retailio-deep-dive/",
+   "type": "startup profile",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q3",
+    "Q9",
+    "Q11"
+   ],
+   "why": "B2B ordering + embedded credit model",
+   "credibility": 3,
+   "recency": "2026-10",
+   "bias": "Aggregator; funding undisclosed",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S165",
+   "name": "Inc42 - Pharmarack profile",
+   "url": "https://inc42.com/company/pharmarack/",
+   "type": "startup database",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q3",
+    "Q9"
+   ],
+   "why": "Revenue of a B2B ordering/SaaS player",
+   "credibility": 4,
+   "recency": "FY25 data",
+   "bias": "Datalabs estimates",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S166",
+   "name": "BestStartup - Fundly.ai $4M pre-Series A",
+   "url": "https://beststartup.in/fundly-ai-4-million-pre-series-a-pharma-india-2026/",
+   "type": "funding news",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q1",
+    "Q2",
+    "Q9",
+    "Q10",
+    "Q11"
+   ],
+   "why": "AI-native ordering+credit newcomer; workflow description",
+   "credibility": 3,
+   "recency": "2026-09-09",
+   "bias": "Promotional tone",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S167",
+   "name": "Founderland - Rio Health raises $4.5M",
+   "url": "https://founderland.ai/articles/rio-health-raises-45m-to-scale-20-minute-pharmacy-network-mukyxv4i",
+   "type": "funding news",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q6",
+    "Q9",
+    "Q10",
+    "Q14"
+   ],
+   "why": "AI order parsing in Hindi/Hinglish, quick pharmacy",
+   "credibility": 3,
+   "recency": "2026-09-28",
+   "bias": "Secondary, cites Business Standard",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S168",
+   "name": "AajTak (Hindi) - What companies do with returned expired medicines",
+   "url": "https://www.aajtak.in/information/story/what-happens-to-expired-medicines-returned-to-pharmacy-companies-tstf-dskc-2630250-2026-08-26",
+   "type": "local-language press",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q5",
+    "Q14"
+   ],
+   "why": "CDSCO 2025 guidance on return within 30 days; Hindi framing",
+   "credibility": 3,
+   "recency": "2026-08-26",
+   "bias": "General audience",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S169",
+   "name": "Pharmarketin - Indian Pharmaceutical Market 2026",
+   "url": "https://pharmarketin.com/indian-pharmaceutical-market-2026-size-growth-structure/",
+   "type": "market data compilation",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q2",
+    "Q6"
+   ],
+   "why": "IPM size from Pharmarack/IQVIA",
+   "credibility": 3,
+   "recency": "2026-10-13",
+   "bias": "Secondary compilation",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S170",
+   "name": "Tally Solutions - GST IMS and GSTR-2B credit-note changes",
+   "url": "https://tallysolutions.com/gst/gst-ims-and-gstr-2b-new-mechanism-to-correct-itc-mismatches-in-gstr-3b/",
+   "type": "public rail explainer",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q7",
+    "Q12"
+   ],
+   "why": "IMS rail that touches every credit note",
+   "credibility": 4,
+   "recency": "2026-10-19",
+   "bias": "Vendor but factual",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S171",
+   "name": "RichAutomate - Marg ERP WhatsApp integration guide 2026",
+   "url": "https://richautomate.in/blog/marg-erp-whatsapp-integration-india-2026-setup-guide",
+   "type": "integrator blog / workaround",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q8",
+    "Q1",
+    "Q12"
+   ],
+   "why": "Workarounds: staff copy-pasting into WhatsApp; on-prem Marg",
+   "credibility": 3,
+   "recency": "2026-07-30",
+   "bias": "Vendor selling integration",
+   "access": "free",
+   "india_relevance": "high"
+  }
+ ],
+ "gaps": [
+  "Lender list prices remain partial: the Sahamati AA rate card is known only via press (Business Standard/Elets; the circular itself is not public), and RFPs (Union Bank, UIIC, GeM) show tender value and scope, not per-file commercial bids. Perfios, FinBox and Care.fi still publish no price lists; confirm per-call prices in validation interviews.",
+  "Lender customer voice is weak: credit and product heads at banks/NBFCs do not post publicly; G2 has few Perfios reviews and Reddit/YouTube are borrower-side. Fill with 5-10 interviews or LinkedIn posts by named credit heads during research.",
+  "Independent CA time-cost data is pre-IMS (LocalCircles, Jun 2022); post-IMS people-hours per client still come from Tally (S20) and practitioner articles. Needs a CAclubindia/Reddit poll or CA interviews.",
+  "Tier-2 private-hospital rejection and deduction rates exist only at state level (J&K via KNO, Maharashtra arrears via Lokmat, one academic study); no national split by hospital size. NHA dashboard (dashboard.nha.gov.in/public) is JS-heavy and needs a browser session.",
+  "NPCI, G2, TransUnion CIBIL, Capterra and Reddit block scripted access (HTTP 403); verified through search results and must be opened in a browser. Google Trends rate-limits (HTTP 429). Vyapar TaxOne and ONDC dashboards load data by JavaScript.",
+  "Naukri search pages load listings via JavaScript; counts must be read in a browser or with a scraper, and the 'medical billing' search mixes US-RCM BPO roles.",
+  "Regional languages: Marathi (hospitals) and Gujarati (GST/ITC) are now covered, but no Gujarati source is specific to IMS, and Tamil/Telugu remain uncovered; Hindi borrower voice is creator/advisor content rather than a borrower forum.",
+  "IRDAI master circular is cited from a mirror (caalley.com); the irdai.gov.in document page is slow to resolve by URL - confirm the original before quoting.",
+  "No Play Store review source for the three buyer groups: the target tools (Vyapar TaxOne, Care.fi, Perfios) are web/B2B products without consumer apps; CAclubindia, Reddit, G2 and Hindi YouTube comments stand in.",
+  "Union Bank tender link (eprocure session URL) may expire; search CPPP by Tender ID 2024_UBoI_768377_1.",
+  "Textiles & garments: Q9/Q13 partial: no named customer reviews (Play Store/Reddit blocked) and no sales-cycle data; route inferred from associations (TEA, FOSTTA).",
+  "Textiles & garments: Q2: no textile-specific Udyam/MSME count opened; PIB pages returned 403 (pib.gov.in PRID 2157862, 2098770, 2219250).",
+  "Textiles & garments: Q10: no source directly on AI cost collapse for this industry; Bhashini only.",
+  "Textiles & garments: Dry/unreachable URLs not registered: TOI Surat weavers Rs 25 cr default (no body), News18 Gujarati Rs 100 cr Nepal dues (no body), Business Standard Groyyo (403), Naukri (timeout), Reddit (bot wall), AEPC home, GST portal news.",
+  "Textiles & garments: Q4: no evidence of what job workers/traders pay for collections or factoring (TReDS) - next step.",
+  "Jewellery retail & manufacturing: Q13 buyer route: no association (GJC/IBJA) membership or channel data opened; dealer vs direct only from vendor pages",
+  "Jewellery retail & manufacturing: Q14 language: only vendor pages; no vernacular forum/YouTube opened",
+  "Jewellery retail & manufacturing: Q12 rails: no public HUID API; AA/ULI/ONDC use by jewellers not evidenced",
+  "Jewellery retail & manufacturing: Q8 customer voice: Play Store/appbrain reviews and Naukri job posts failed to load (timeouts/DNS)",
+  "Jewellery retail & manufacturing: PIB HUID stats (S131) and Business Standard Gullak funding returned 403",
+  "Jewellery retail & manufacturing: Q9: no funding found for jewellery B2B SaaS/AI vendors specifically",
+  "MSME exporters (trade documentation & export compliance): Q14 language: only weak signal (regional-language training channels); no survey of languages used by documentation staff in clusters (Tirupur, Moradabad, Morbi, Ludhiana).",
+  "MSME exporters (trade documentation & export compliance): Q4 WTP: no MSME survey on software spend; only vendor list prices and CHA fees.",
+  "MSME exporters (trade documentation & export compliance): Q8 white space: no review-site (G2/Play Store/Reddit) complaints about ExportEase/Export EMS etc. were found; customer voice is via vendor guides.",
+  "MSME exporters (trade documentation & export compliance): EUDR: sources found (coolx.earth, carbonbhoomi.com) but not logged for ID budget; EU-side cost figures not India-specific.",
+  "MSME exporters (trade documentation & export compliance): GTRI 'EU carbon tax is here' report (https://www.gtri.co.in/upload/flagshipreport/1768538813.pdf) is an image PDF; could not extract MSME-burden text.",
+  "MSME exporters (trade documentation & export compliance): Pre-shipment LUT/IGST-refund volumes and ICEGATE API access terms for third-party software not sourced.",
+  "MSME exporters (trade documentation & export compliance): Funding data for export-doc SaaS (Eximly, ExportEase, Liquidmind, Trezix) not found; only fintech (Skydo, Xflow) rounds.",
+  "Pharma distribution & chemists: Q13 sales cycle length and who signs at distributors not directly evidenced (only channel-partner route via Marg)",
+  "Pharma distribution & chemists: Q14 language: thin; only Hindi/Hinglish ordering (Rio) and Hindi press; no survey of chemists' working language",
+  "Pharma distribution & chemists: Q4: no price data for B2B ordering apps (Pharmarack/Retailio take rates) or for claims-clerk salaries",
+  "Pharma distribution & chemists: Demand-signal job posts: Naukri page timed out; PIB QR press release returned 403; RebateLedger buyback page 402 (no source IDs left, not logged)",
+  "Pharma distribution & chemists: Q1 rupee cost of trade-level expiry (distributor/chemist) not found; only system-wide Rs 48,000 cr estimate"
+ ],
+ "changes": [
+  "Gap 1: Added S56 ClearTax Clear GST (cleartax.in/gst; the suggested /s/gst-software is 410), S57 Masters India GST software (/pricing is 404), S58 Sovos acquisition of IRIS GST (irisgst.com now redirects to sovos.com/in), S59 Zoho Books India pricing (Rs 749-7,999/org/month), S60 SoftwaresForCA price bands (Clear GST ~Rs 12-35k/yr, Masters India ~Rs 10-30k/yr). Replaced S17 Suvit pricing with Vyapar TaxOne (formerly Suvit) pricing, same id.",
+  "Gap 2: Added S61 GSTN GSP eligibility criteria 5.0 PDF (affidavit that GST data won't be used to sell financial products; MPLS, India servers, volume and turnover tests), S62 e-invoice portal GSP list, S63 GST developer API portal. gstn.org.in is a single-page app, so the PDF is the only deep link that verifies.",
+  "Gap 3: Added S91 MeitY DPDP Rules 2025 text and S64 PIB summary (all three), S65 RBI FREE-AI report and S66 RBI draft model-risk guidance of 24 Jun 2026 (lenders; covers third-party AI/ML models), S67 ABDM Health Data Management Policy (hospitals).",
+  "Gap 4: Added S68 Union Bank of India RFP for bank-statement analysis/OCR (tender value Rs 3 cr), S69 UIIC AA-TSP RFP (insurer, noted), S70 SFIO GeM bid for AI/ML statement analysis, S71 Business Standard on the Sahamati AA rate card (Rs 5.88-6.55 per account for 7 months), S72 Elets on deferral to 1 Dec 2026, S73 CASParser rate-card examples, S74 Precisa price bands (Rs 1-50/statement), S75 Sahamati RE membership fees.",
+  "Gap 5: Added S76 Lok Sabha AU1210 (15,733 private of 33,270+ empanelled; claim TAT norms; private empanelment by year), S77 KNO J&K claims pending/rejected/deducted split by public and private hospitals, S78 Marathe et al. BMC HSR 2025 Maharashtra study (13% private empanelment, 3-12 month delays) - chosen over the checker's s12913-024-11393-2, which is an out-of-pocket-spending study, not a hospital-claims one. Removed the 'not published' wording from gaps.",
+  "Gap 6: Added S79 LocalCircles GST survey (75% name invoice matching as top issue, 50% higher accounting cost; pre-IMS caveat noted) and S80 CAclubindia 2026 practitioner playbook on IMS-linked ITC (Notification 16/2025-CT).",
+  "Gap 7: Added S81 BIS Papers 152 (canonical page; chapter 'The organisation of digital payments in India - lessons from UPI'), S82 PIB 15 Sep 2026 on the new 0.4% UPI P2M MDR and its split, S83 PIB on the PSS Act s.10A amendment ending zero-MDR, S84 The Hindu on the NPCI circular.",
+  "Gap 8: Added Marathi S85-S86 (Lokmat on Rs 108 cr Kolhapur and Rs 647 cr state-wide MJPJAY hospital arrears), Gujarati S87-S88 (Divya Bhaskar on GST Council/ITC, Gujarat Samachar on a GSTAT ITC ruling), Hindi borrower-side S89 (YouTube on business-loan rejection; comments as voice) and S90 (Amar Ujala on RBI review of MSE loan delays).",
+  "Gap 9: Made specific in place: S16 -> ICAI 76th Annual Report PDF; S54 -> Medical Dialogues AHPI statement on PM-JAY dues (retyped Trade media, cred 3); S42 -> FACE Digital Personal Loans Q1 FY26 PDF (personal-loan caveat); S39 -> r/IndiaBusiness search URL; S12 -> ONDC open-data dashboard (kept as a Q11/Q12 rail analogue, not an industry rail); also S10 Entrackr homepage -> search URL.",
+  "2026-11-22: added S92-S171 for 4 contenders (blind re-check near-tie at slot 3)"
+ ]
+}

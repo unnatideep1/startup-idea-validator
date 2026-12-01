@@ -94,4 +94,4 @@ Only the fields shown are read by the renderer; agents may add more.
  "test": {"method": "", "success_signal": "", "cost": "", "duration": ""}}
 ```
 
-See `${CLAUDE_PLUGIN_ROOT}/example-data/runs/2026-11-20-ai-traditional-indian-industries/` for a complete example.
+See `${CLAUDE_PLUGIN_ROOT}/example-data/runs/2026-11-20-ai-jio-moment-traditional-industries/` for a complete example.

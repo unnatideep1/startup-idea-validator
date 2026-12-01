@@ -1,0 +1,510 @@
+{
+  "level": "industry",
+  "summary": "CA and tax practices score highest (82): about 1.5 lakh practising CAs already handle GST for most of India's 1.5 crore registered businesses, and new GSTN rules add monthly matching work that AI does well, so selling to CAs reaches many MSMEs at once. MSME credit on AA/ULI/TReDS data (76) has the most money at stake but is crowded and regulated, and Tier-2 hospital insurance claims (73) is a different buyer with fresh NHCX rails. Generic vernacular WhatsApp/voice agents were killed because Meta now gives them free, and state departments were killed as tender-only; nothing broke the no-hardware constraint, though factory AI sits close to it.",
+  "rubric": [
+    {
+      "criterion": "Pain & money at stake",
+      "weight": 20
+    },
+    {
+      "criterion": "Digital readiness",
+      "weight": 15
+    },
+    {
+      "criterion": "Buyer reachability & sales cycle",
+      "weight": 15
+    },
+    {
+      "criterion": "Willingness to pay for software",
+      "weight": 15
+    },
+    {
+      "criterion": "Competition density (low is good)",
+      "weight": 15
+    },
+    {
+      "criterion": "Why now (rules & rails)",
+      "weight": 10
+    },
+    {
+      "criterion": "Regulatory friction (low is good)",
+      "weight": 10
+    }
+  ],
+  "candidates": [
+    {
+      "name": "CA & tax practices (AI for multi-client GST, IMS and e-invoice work)",
+      "one_liner": "Practising CA firms that keep books and file GST for dozens to hundreds of MSME clients each; staff key invoices into Tally, reconcile ITC and chase clients on WhatsApp.",
+      "score": 82,
+      "scores": {
+        "Pain & money at stake": 4,
+        "Digital readiness": 4,
+        "Buyer reachability & sales cycle": 5,
+        "Willingness to pay for software": 4,
+        "Competition density (low is good)": 3,
+        "Why now (rules & rails)": 5,
+        "Regulatory friction (low is good)": 4
+      },
+      "shortlisted": true,
+      "reason": "Low-hanging fruit with the widest reach: about 1.5 lakh practising CAs already sit between GSTN and 1.5 crore GST-registered businesses, so selling to one firm reaches many MSMEs at once (the Pine Labs-through-banks pattern). New GSTN rules (IMS accept/reject from Oct 2024, 30-day e-invoice reporting from Apr 2025) add monthly work that is mostly matching documents, which AI does well, and CA firms already pay for Tally and tools like Suvit. Watch-out: Tally now bundles invoice-to-voucher AI, so the product must be the multi-client CA layer, not single-business data entry.",
+      "signals": [
+        {
+          "text": "ICAI had 4.23 lakh members on 1 Apr 2025, of whom 1,54,552 are in full-time practice",
+          "url": "https://www.jurishour.in/columns/india-has-around-4-23-lakh-active-ca/",
+          "source": "Juris Hour (ICAI 76th Annual Report)"
+        },
+        {
+          "text": "GSTN Invoice Management System went live in Oct 2024: recipients must accept, reject or keep pending each supplier invoice to claim ITC",
+          "url": "https://tutorial.gst.gov.in/userguide/returns/FAQ_IMS_Dashboard.htm",
+          "source": "GST Portal"
+        },
+        {
+          "text": "About 7,800 open 'accounts executive / TDS / GST accountant' jobs on Naukri, many at CA firms, at Rs 2-5 lakh a year",
+          "url": "https://www.naukri.com/accounts-executive-tds-gst-accountant-jobs",
+          "source": "Naukri"
+        },
+        {
+          "text": "Suvit, AI accounting automation sold to CAs on subscription, reached Rs 3.39 Cr revenue (FY25) and was acquired by Vyapar in Nov 2025",
+          "url": "https://tracxn.com/d/companies/suvit/__EbV0aCofPF12HV7_itCmUst35md1Kqu8EKxBmtztWz0",
+          "source": "Tracxn"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "name": "Cross-industry: MSME credit & receivables AI on AA, ULI, GST and TReDS data (sold to lenders)",
+      "one_liner": "Banks and NBFCs lending to MSMEs; underwriting, invoice verification and collections still lean on PDFs, bank statements and phone calls.",
+      "score": 76,
+      "scores": {
+        "Pain & money at stake": 5,
+        "Digital readiness": 4,
+        "Buyer reachability & sales cycle": 3,
+        "Willingness to pay for software": 5,
+        "Competition density (low is good)": 2,
+        "Why now (rules & rails)": 5,
+        "Regulatory friction (low is good)": 2
+      },
+      "shortlisted": true,
+      "reason": "Biggest money at stake: tens of thousands of crore in delayed MSME payments, and new rails (ULI with 64 lenders, Account Aggregator with 24.8 crore consents, the TReDS mandate for buyers above Rs 250 crore) make cash-flow data cheap to pull. This is the closest analogue to Razorpay on UPI. Lenders already pay well for this, but it is crowded (FinBox, Perfios) and RBI digital-lending rules slow sales, so the wedge must be narrow, e.g. vernacular AI that turns AA/GST data into an underwriting note or a collections call.",
+      "signals": [
+        {
+          "text": "MSEs filed 2,56,892 delayed-payment cases worth Rs 55,244 crore on MSME Samadhaan till Dec 2025; Rs 22,097 crore still outstanding",
+          "url": "https://www.sansad.in/getFile/annex/270/AU2660_oijwWV.pdf?source=pqars",
+          "source": "Rajya Sabha answer, Ministry of MSME"
+        },
+        {
+          "text": "64 lenders (41 banks, 23 NBFCs) live on RBI's Unified Lending Interface by Dec 2025, using 136+ data services",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/64-lenders-are-now-live-on-unified-lending-interface-platform-rbi-says/article70449875.ece",
+          "source": "BusinessLine (RBI report)"
+        },
+        {
+          "text": "Account Aggregator crossed 24.8 crore consents and 18.2 crore linked accounts by Jun 2025; lending is ~65% of consents",
+          "url": "https://sahamati.org.in/wp-content/uploads/2025/10/Credit-Reimagined-H2-FY25-Abridged-1.pdf",
+          "source": "Sahamati"
+        },
+        {
+          "text": "FinBox raised $40M (Sep 2025) to build AI credit infrastructure for lenders - shows willingness to pay and competition",
+          "url": "https://economictimes.indiatimes.com/tech/funding/digital-credit-infra-startup-finbox-raises-40-million-from-westbridge-capital-others/articleshow/123935989.cms",
+          "source": "Economic Times"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "name": "Tier-2 hospitals & diagnostics (insurance and Ayushman claims)",
+      "one_liner": "Owner-run 30-200 bed hospitals in Tier-2/3 towns; billing desks assemble discharge papers, pre-auths and claim files by hand and wait weeks for payment.",
+      "score": 73,
+      "scores": {
+        "Pain & money at stake": 5,
+        "Digital readiness": 3,
+        "Buyer reachability & sales cycle": 3,
+        "Willingness to pay for software": 4,
+        "Competition density (low is good)": 3,
+        "Why now (rules & rails)": 4,
+        "Regulatory friction (low is good)": 3
+      },
+      "shortlisted": true,
+      "reason": "Clear rupee pain (rejected and delayed claims block hospital cash) on a new rail: NHCX now has all insurers and thousands of hospitals registering, and Ayushman Bharat has pushed cashless volume to Tier-2 towns. Care.fi's raise shows hospitals pay for AI claims work, but the field is still thin outside a few players. A different buyer from CAs and lenders, so it hedges the shortlist.",
+      "signals": [
+        {
+          "text": "Indian insurers settled 32.6 million health claims worth over Rs 94,000 crore in FY25; Care.fi raised $8M Series A for AI hospital claims and revenue-cycle software",
+          "url": "https://www.bwhealthcareworld.com/article/care-fi-raises-8-million-to-scale-ai-led-hospital-revenue-infrastructure-593151",
+          "source": "BW Healthcare World"
+        },
+        {
+          "text": "All insurers are on the National Health Claims Exchange; close to 1,000 hospitals live and 6,000+ registered",
+          "url": "https://www.financialexpress.com/business/industry-claims-exchange-will-end-insurer-hospital-friction-qampa-with-tapan-singhel-md-bajaj-general-insurance-4067401/",
+          "source": "Financial Express"
+        },
+        {
+          "text": "Hospital uptake of NHCX has been slow (about 450 hospitals onboarded by Mar 2025), leaving manual claim work in place",
+          "url": "https://www.moneycontrol.com/banking/limited-uptake-hobbles-ambition-for-india-s-national-health-claims-exchange-article-13689719.html",
+          "source": "Moneycontrol"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "name": "Cross-industry: MSME back-office & compliance sold direct (GST, e-invoicing, Tally)",
+      "one_liner": "Small manufacturers and traders keying purchase bills, reconciling ITC and generating e-invoices themselves.",
+      "score": 67,
+      "scores": {
+        "Pain & money at stake": 3,
+        "Digital readiness": 4,
+        "Buyer reachability & sales cycle": 3,
+        "Willingness to pay for software": 4,
+        "Competition density (low is good)": 2,
+        "Why now (rules & rails)": 5,
+        "Regulatory friction (low is good)": 3
+      },
+      "shortlisted": false,
+      "reason": "Same pain as the CA candidate, but selling one MSME at a time is slow, and Tally now ships AI invoice-to-voucher entry free with its subscription; reach these businesses through CA firms instead.",
+      "signals": [
+        {
+          "text": "From 1 Apr 2025, taxpayers with AATO of Rs 10 crore+ cannot report e-invoices older than 30 days on the IRP",
+          "url": "https://einvoice1.gst.gov.in/Documents/advisory270325.pdf",
+          "source": "GSTN e-Invoice portal"
+        },
+        {
+          "text": "TallyPrime 7.1 (May 2026) added 'Docs by Ira', AI that reads invoices into draft vouchers for licensed users with an active subscription",
+          "url": "https://tallyandgst.in/blog/ai-in-tally/",
+          "source": "TallyandGST"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "name": "Construction & contractors",
+      "one_liner": "Civil and MEP contractors and builders; billing engineers prepare RA bills, BOQs and measurement sheets by hand.",
+      "score": 62,
+      "scores": {
+        "Pain & money at stake": 4,
+        "Digital readiness": 3,
+        "Buyer reachability & sales cycle": 3,
+        "Willingness to pay for software": 3,
+        "Competition density (low is good)": 3,
+        "Why now (rules & rails)": 2,
+        "Regulatory friction (low is good)": 3
+      },
+      "shortlisted": false,
+      "reason": "Real pain in RA bills, but no new rule or rail, and Powerplay's Rs 4.39 crore revenue after Rs 117 crore raised shows contractors pay little for software.",
+      "signals": [
+        {
+          "text": "About 3,700 open 'billing engineer' jobs on Naukri preparing RA bills, BOQs and labour bills",
+          "url": "https://www.naukri.com/billing-engineer-jobs",
+          "source": "Naukri"
+        },
+        {
+          "text": "Powerplay, construction management app, reported FY24 revenue of Rs 4.39 crore and a Rs 31.9 crore loss; valued ~$30M in 2025 after a markdown",
+          "url": "https://www.indianstartuptimes.com/startup-deep-dive/powerplay-deep-dive/",
+          "source": "Indian Startup Times"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "name": "Cross-industry: vernacular voice & WhatsApp AI agents for MSME sales and support",
+      "one_liner": "Shops and service businesses answering customer calls and WhatsApp chats in Indian languages.",
+      "score": 61,
+      "scores": {
+        "Pain & money at stake": 3,
+        "Digital readiness": 5,
+        "Buyer reachability & sales cycle": 3,
+        "Willingness to pay for software": 2,
+        "Competition density (low is good)": 1,
+        "Why now (rules & rails)": 5,
+        "Regulatory friction (low is good)": 3
+      },
+      "shortlisted": false,
+      "reason": "Killed (kill criterion: a large incumbent bundles it free): Meta launched free Business AI inside the WhatsApp Business app in all Indian languages in May 2026, and funded voice players (Bolna, Sarvam-based agents) already serve enterprises.",
+      "signals": [
+        {
+          "text": "Meta launched Business AI in the WhatsApp Business app for Indian small businesses, in all native Indian languages, no extra tools needed",
+          "url": "https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/",
+          "source": "Meta"
+        },
+        {
+          "text": "Indian-language speech-to-text now costs Rs 0.49 a minute on Sarvam's API",
+          "url": "https://www.sarvam.ai/api-pricing",
+          "source": "Sarvam AI"
+        }
+      ],
+      "rank": 6
+    },
+    {
+      "name": "Hotels & restaurants",
+      "one_liner": "Independent restaurants and small hotels; ordering, inventory and supplier bills.",
+      "score": 61,
+      "scores": {
+        "Pain & money at stake": 3,
+        "Digital readiness": 4,
+        "Buyer reachability & sales cycle": 3,
+        "Willingness to pay for software": 4,
+        "Competition density (low is good)": 2,
+        "Why now (rules & rails)": 2,
+        "Regulatory friction (low is good)": 3
+      },
+      "shortlisted": false,
+      "reason": "Restaurants do pay for software, but Petpooja already runs 1 lakh+ outlets and is adding invoice and payroll automation, leaving little room.",
+      "signals": [
+        {
+          "text": "Petpooja raised Rs 137 crore (Sep 2025); works with 1 lakh+ restaurants and processes 7M orders a day",
+          "url": "https://www.moneycontrol.com/news/business/startup/restaurant-tech-platform-petpooja-raises-rs-137-crore-from-dharana-capital-urban-company-founders-13591033.html",
+          "source": "Moneycontrol"
+        }
+      ],
+      "rank": 7
+    },
+    {
+      "name": "Jewellery retail & manufacturing",
+      "one_liner": "Family-run jewellers handling stock, karigar job-work, HUID hallmarking and old-gold exchange.",
+      "score": 60,
+      "scores": {
+        "Pain & money at stake": 3,
+        "Digital readiness": 3,
+        "Buyer reachability & sales cycle": 3,
+        "Willingness to pay for software": 3,
+        "Competition density (low is good)": 3,
+        "Why now (rules & rails)": 3,
+        "Regulatory friction (low is good)": 3
+      },
+      "shortlisted": false,
+      "reason": "Moderate on every criterion but the HUID mandate is several years old and the segment is smaller in business count than the cross-industry options.",
+      "signals": [],
+      "rank": 8
+    },
+    {
+      "name": "Kirana & FMCG distributors (general trade)",
+      "one_liner": "400,000+ distributors supplying 1.2 crore kiranas; orders, schemes and credit run on salesmen, paper and WhatsApp.",
+      "score": 58,
+      "scores": {
+        "Pain & money at stake": 3,
+        "Digital readiness": 4,
+        "Buyer reachability & sales cycle": 3,
+        "Willingness to pay for software": 3,
+        "Competition density (low is good)": 2,
+        "Why now (rules & rails)": 2,
+        "Regulatory friction (low is good)": 3
+      },
+      "shortlisted": false,
+      "reason": "Huge breadth, but brand-paid SFA/DMS players (FieldAssist, Bizom, HUL's Shikhar) already sit in the flow and distributors on 10-12% margins rarely pay for software themselves.",
+      "signals": [
+        {
+          "text": "~12 million kiranas and 400,000+ distributors; FieldAssist tracks 8.9M outlets and 75,000 distributors, Bizom ~8M outlets",
+          "url": "https://www.dsstream.com/post/ai-distributor-management-india-fmcg",
+          "source": "DS Stream"
+        }
+      ],
+      "rank": 9
+    },
+    {
+      "name": "MSME manufacturing clusters (engineering & auto components)",
+      "one_liner": "Small machine shops and component makers; quotes, job cards and quality checks on paper.",
+      "score": 58,
+      "scores": {
+        "Pain & money at stake": 3,
+        "Digital readiness": 3,
+        "Buyer reachability & sales cycle": 3,
+        "Willingness to pay for software": 3,
+        "Competition density (low is good)": 3,
+        "Why now (rules & rails)": 2,
+        "Regulatory friction (low is good)": 3
+      },
+      "shortlisted": false,
+      "reason": "The high-value AI here (vision inspection, predictive maintenance) needs sensors and plant integration, close to the brief's no-hardware constraint and slow to sell.",
+      "signals": [],
+      "rank": 10
+    },
+    {
+      "name": "Dairy cooperatives & private dairies",
+      "one_liner": "Milk collection centres and chilling plants recording fat/SNF and payments to farmers.",
+      "score": 54,
+      "scores": {
+        "Pain & money at stake": 3,
+        "Digital readiness": 2,
+        "Buyer reachability & sales cycle": 3,
+        "Willingness to pay for software": 2,
+        "Competition density (low is good)": 3,
+        "Why now (rules & rails)": 3,
+        "Regulatory friction (low is good)": 3
+      },
+      "shortlisted": false,
+      "reason": "Collection is already digitised by machine vendors and large cooperatives buy through slow committee processes.",
+      "signals": [],
+      "rank": 11
+    },
+    {
+      "name": "Freight trucking (small fleet operators)",
+      "one_liner": "Owners of 1-20 trucks finding loads, managing drivers, paperwork and delayed freight payments.",
+      "score": 54,
+      "scores": {
+        "Pain & money at stake": 3,
+        "Digital readiness": 3,
+        "Buyer reachability & sales cycle": 2,
+        "Willingness to pay for software": 2,
+        "Competition density (low is good)": 3,
+        "Why now (rules & rails)": 3,
+        "Regulatory friction (low is good)": 3
+      },
+      "shortlisted": false,
+      "reason": "Over 70% of fleets are owners with fewer than five trucks, which makes them hard to reach and unwilling to pay for software.",
+      "signals": [
+        {
+          "text": "More than 70% of fleet ownership sits with operators who have fewer than five trucks",
+          "url": "https://community.nasscom.in/communities/digital-transformation/small-fleet-operators-carry-indias-freight-what-software-should",
+          "source": "NASSCOM Community"
+        }
+      ],
+      "rank": 12
+    },
+    {
+      "name": "Pharma distribution & chemists",
+      "one_liner": "Stockists and neighbourhood chemists ordering by phone and matching prescriptions to stock.",
+      "score": 53,
+      "scores": {
+        "Pain & money at stake": 3,
+        "Digital readiness": 3,
+        "Buyer reachability & sales cycle": 3,
+        "Willingness to pay for software": 3,
+        "Competition density (low is good)": 2,
+        "Why now (rules & rails)": 2,
+        "Regulatory friction (low is good)": 2
+      },
+      "shortlisted": false,
+      "reason": "Drug-licence and e-pharmacy rules add friction, and well-funded AI pharmacy players are already moving in.",
+      "signals": [
+        {
+          "text": "Plazza raised $15M (Jul 2026) for AI-run neighbourhood pharmacies claiming 95% fill rates vs 50-60% at a typical chemist",
+          "url": "https://www.techtimes.com/articles/321092/20260720/ai-pharmacy-startup-plazza-raises-15m-solve-indias-medicine-fill-rate-crisis.htm",
+          "source": "Tech Times"
+        }
+      ],
+      "rank": 13
+    },
+    {
+      "name": "Textiles & garments",
+      "one_liner": "Weaving, processing and garment units in Surat, Tiruppur, Ludhiana; orders and job-work tracked on paper.",
+      "score": 52,
+      "scores": {
+        "Pain & money at stake": 3,
+        "Digital readiness": 2,
+        "Buyer reachability & sales cycle": 3,
+        "Willingness to pay for software": 2,
+        "Competition density (low is good)": 3,
+        "Why now (rules & rails)": 2,
+        "Regulatory friction (low is good)": 3
+      },
+      "shortlisted": false,
+      "reason": "Very fragmented, thin margins and low software spend, with no recent rail that changes the cost of adoption.",
+      "signals": [],
+      "rank": 14
+    },
+    {
+      "name": "Schools & coaching centres",
+      "one_liner": "Private K-12 schools and coaching institutes; fees, attendance, parent communication.",
+      "score": 52,
+      "scores": {
+        "Pain & money at stake": 3,
+        "Digital readiness": 3,
+        "Buyer reachability & sales cycle": 3,
+        "Willingness to pay for software": 2,
+        "Competition density (low is good)": 2,
+        "Why now (rules & rails)": 2,
+        "Regulatory friction (low is good)": 3
+      },
+      "shortlisted": false,
+      "reason": "Crowded edtech/ERP market and price-sensitive buyers, with no new rule forcing change.",
+      "signals": [],
+      "rank": 15
+    },
+    {
+      "name": "Cross-industry: ONDC seller-side AI (catalog, listing, order handling)",
+      "one_liner": "Small sellers listing products on ONDC via seller apps.",
+      "score": 51,
+      "scores": {
+        "Pain & money at stake": 2,
+        "Digital readiness": 3,
+        "Buyer reachability & sales cycle": 3,
+        "Willingness to pay for software": 2,
+        "Competition density (low is good)": 3,
+        "Why now (rules & rails)": 2,
+        "Regulatory friction (low is good)": 3
+      },
+      "shortlisted": false,
+      "reason": "ONDC retail orders fell after incentives were cut, so there is little seller demand to build on right now.",
+      "signals": [
+        {
+          "text": "ONDC retail orders fell from 6.5 million (Oct 2024) to 4.6 million (Feb 2025) as incentives faded",
+          "url": "https://economictimes.indiatimes.com/tech/technology/ondc-retail-order-numbers-decline-as-financial-incentives-fade/articleshow/119550959.cms",
+          "source": "Economic Times"
+        }
+      ],
+      "rank": 16
+    },
+    {
+      "name": "Agriculture & FPOs",
+      "one_liner": "Farmer producer organisations and agri input dealers serving smallholders.",
+      "score": 50,
+      "scores": {
+        "Pain & money at stake": 3,
+        "Digital readiness": 2,
+        "Buyer reachability & sales cycle": 2,
+        "Willingness to pay for software": 1,
+        "Competition density (low is good)": 3,
+        "Why now (rules & rails)": 4,
+        "Regulatory friction (low is good)": 3
+      },
+      "shortlisted": false,
+      "reason": "AgriStack is a real new rail, but farmers and FPOs expect free or subsidised tools, so revenue would come from lenders or government, not the users.",
+      "signals": [
+        {
+          "text": "8.48 crore Farmer IDs generated under AgriStack as of Feb 2026",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2225978&reg=3&lang=1",
+          "source": "PIB"
+        }
+      ],
+      "rank": 17
+    },
+    {
+      "name": "Real estate brokerage",
+      "one_liner": "Local brokers handling listings, site visits and buyer follow-ups on WhatsApp.",
+      "score": 48,
+      "scores": {
+        "Pain & money at stake": 2,
+        "Digital readiness": 3,
+        "Buyer reachability & sales cycle": 3,
+        "Willingness to pay for software": 2,
+        "Competition density (low is good)": 2,
+        "Why now (rules & rails)": 2,
+        "Regulatory friction (low is good)": 3
+      },
+      "shortlisted": false,
+      "reason": "Weak, hard-to-measure pain and many listing portals and CRMs already serve brokers.",
+      "signals": [],
+      "rank": 18
+    },
+    {
+      "name": "State & municipal departments",
+      "one_liner": "Revenue, urban local body and transport offices processing applications and records.",
+      "score": 47,
+      "scores": {
+        "Pain & money at stake": 3,
+        "Digital readiness": 3,
+        "Buyer reachability & sales cycle": 1,
+        "Willingness to pay for software": 2,
+        "Competition density (low is good)": 3,
+        "Why now (rules & rails)": 3,
+        "Regulatory friction (low is good)": 1
+      },
+      "shortlisted": false,
+      "reason": "Killed (kill criterion: only buyer is government and the route is a long tender with no pilot path).",
+      "signals": [],
+      "rank": 19
+    }
+  ],
+  "shortlist": [
+    "CA & tax practices (AI for multi-client GST, IMS and e-invoice work)",
+    "Cross-industry: MSME credit & receivables AI on AA, ULI, GST and TReDS data (sold to lenders)",
+    "Tier-2 hospitals & diagnostics (insurance and Ayushman claims)"
+  ]
+}

@@ -1,0 +1,730 @@
+{
+  "level": "industry",
+  "method": "blind recheck",
+  "summary": "Two candidates clearly lead: CA & tax practices (77), driven by the IMS rule that became statutory in Oct 2025 across ~1 lakh digital, reachable firms, and MSME credit & receivables AI sold to lenders (76), with the biggest rupee pool and live new rails (ULI, AA). Tier-2 hospital claims (64) is a distant third with a different buyer type. Horizontal WhatsApp agents and direct-to-MSME GST tools hit the 'incumbent bundles it free' kill criterion (Meta Business AI, May 2026; TallyPrime AI reconciliation).",
+  "rubric": [
+    {
+      "criterion": "Pain & money at stake",
+      "weight": 20
+    },
+    {
+      "criterion": "Digital readiness",
+      "weight": 15
+    },
+    {
+      "criterion": "Buyer reachability & sales cycle",
+      "weight": 15
+    },
+    {
+      "criterion": "Willingness to pay for software",
+      "weight": 15
+    },
+    {
+      "criterion": "Competition density (low is good)",
+      "weight": 15
+    },
+    {
+      "criterion": "Why now (rules & rails)",
+      "weight": 10
+    },
+    {
+      "criterion": "Regulatory friction (low is good)",
+      "weight": 10
+    }
+  ],
+  "candidates": [
+    {
+      "name": "CA & tax practices (AI for multi-client GST, IMS and e-invoice work)",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 4,
+        "digital_readiness": 5,
+        "buyer_reachability": 5,
+        "wtp": 3,
+        "competition": 2,
+        "why_now": 5,
+        "regulatory": 3
+      },
+      "score": 77,
+      "rank": 1,
+      "reason": "A new statutory monthly per-client chore (IMS accept/reject, deemed acceptance since Oct 2025) lands on ~1 lakh CA firms that are fully digital and reachable through ICAI. CA firms are a channel to many MSMEs. Risks: low software price points and a crowding field (Vyapar-Suvit, Clear, Tally AI recon).",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "why_now",
+          "fact": "IMS became statutory from 1 Oct 2025 (amended CGST s.38); no action on a supplier invoice = deemed acceptance into GSTR-2B/3B",
+          "url": "https://www.glomiq.com/blog/gst-invoice-management-system-ims-guide-2026",
+          "date": "2026-06"
+        },
+        {
+          "criterion": "buyer_reachability",
+          "fact": "ICAI data: 1,00,138 registered CA firms employing 1,83,642 people; 72% are solo practices",
+          "url": "https://thefinancestory.com/mid-sized-indian-ca-firms-employing-20-percent-audit-workforce",
+          "date": "2025-10"
+        },
+        {
+          "criterion": "digital_readiness",
+          "fact": "Suvit (AI GST/accounting automation) served 30,000+ accountants across 10,000+ firms before Vyapar acquired it in Nov 2025",
+          "url": "https://razorpay.com/rize/startup-directory/suvit/",
+          "date": "2025-11"
+        },
+        {
+          "criterion": "pain_money",
+          "fact": "Manual GSTR-2B/IMS ingestion and matching estimated at ~2-4 hours per client per cycle",
+          "url": "https://aayekar.com/resources/the-ultimate-guide-to-gstr-2b-reconciliation-and-the-invoice-management-system-ims",
+          "date": "2026-08"
+        },
+        {
+          "criterion": "wtp",
+          "fact": "CA practice-management software priced at Rs 1,000-27,000 a year, a sign of low price points (caps WTP at 3)",
+          "url": "https://www.arthapractice.in/pricing",
+          "date": "2026"
+        }
+      ]
+    },
+    {
+      "name": "Cross-industry: MSME credit & receivables AI on AA, ULI, GST and TReDS data (sold to lenders)",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 5,
+        "digital_readiness": 5,
+        "buyer_reachability": 3,
+        "wtp": 4,
+        "competition": 2,
+        "why_now": 5,
+        "regulatory": 2
+      },
+      "score": 76,
+      "rank": 2,
+      "reason": "Biggest rupee pool (Rs 30 lakh crore credit gap) and the clearest new rails (ULI 64 lenders, AA 2.2 bn accounts). Buyers are digital and pay for data and underwriting. Drawbacks: lender sales cycles, RBI outsourcing/DPDP diligence and crowded incumbents (Perfios, FinBox, CRIF and others).",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "pain_money",
+          "fact": "SIDBI/Crisil May 2025: addressable MSME credit gap ~Rs 30 lakh crore",
+          "url": "https://www.sidbi.in/blog/the-msme-credit-gap-in-india-what-does-the-data-say",
+          "date": "2025-05"
+        },
+        {
+          "criterion": "pain_money",
+          "fact": "MSME Samadhaan: 2,56,892 delayed-payment cases worth Rs 55,244 cr; Rs 22,097 cr still outstanding (Dec 2025)",
+          "url": "https://www.sansad.in/getFile/annex/270/AU2660_oijwWV.pdf?source=pqars",
+          "date": "2026-03"
+        },
+        {
+          "criterion": "why_now",
+          "fact": "ULI: 64 lenders (41 banks, 23 NBFCs) using 136+ data services, up from 36 a year earlier (Dec 2025)",
+          "url": "https://www.business-standard.com/finance/news/lenders-onboarded-on-uli-rises-to-64-from-36-last-year-125122900906_1.html",
+          "date": "2025-12"
+        },
+        {
+          "criterion": "digital_readiness",
+          "fact": "AA: 2.2 bn accounts enabled, 112 mn users linked, 410 FIU-only institutions live",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2162953&reg=3&lang=2",
+          "date": "2025-09"
+        },
+        {
+          "criterion": "wtp",
+          "fact": "Lending FIUs drive ~65% of AA consents; NBFCs alone ~60%, i.e. lenders already pay for consented data pulls",
+          "url": "https://sahamati.org.in/wp-content/uploads/2025/10/Credit-Reimagined-H2-FY25-Abridged-1.pdf",
+          "date": "2025-07"
+        }
+      ]
+    },
+    {
+      "name": "Tier-2 hospitals & diagnostics (insurance and Ayushman claims)",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 4,
+        "digital_readiness": 3,
+        "buyer_reachability": 3,
+        "wtp": 3,
+        "competition": 3,
+        "why_now": 4,
+        "regulatory": 2
+      },
+      "score": 64,
+      "rank": 3,
+      "reason": "Claims denial and delay is a clear rupee leak (8% of 3.26 cr health claims repudiated) and the 100% cashless and NHCX push is new. Small hospitals have weak IT and health-data rules add friction.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "pain_money",
+          "fact": "FY25: 3.26 cr health claims, ~Rs 94,247 cr paid, ~8% repudiated, ~5% pending",
+          "url": "https://newedgepolicy.com/news/126/",
+          "date": "2026-11"
+        },
+        {
+          "criterion": "why_now",
+          "fact": "IRDAI mandated a 100% cashless push: pre-auth within 1 hour, discharge approval within 3 hours",
+          "url": "https://economictimes.indiatimes.com/industry/banking/finance/insure/record-health-insurance-claims-settled-in-fy25-average-payout-per-claim-declines/articleshow/126339512.cms",
+          "date": "2026-01"
+        },
+        {
+          "criterion": "why_now",
+          "fact": "NHCX: only ~450 hospitals onboarded by Mar 2025; smaller hospitals cite integration cost and staff gaps",
+          "url": "https://www.moneycontrol.com/banking/limited-uptake-hobbles-ambition-for-india-s-national-health-claims-exchange-article-13689719.html",
+          "date": "2025-11"
+        }
+      ]
+    },
+    {
+      "name": "Cross-industry: MSME back-office & compliance sold direct (GST, e-invoicing, Tally)",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 4,
+        "digital_readiness": 4,
+        "buyer_reachability": 3,
+        "wtp": 3,
+        "competition": 1,
+        "why_now": 4,
+        "regulatory": 3
+      },
+      "score": 63,
+      "rank": 4,
+      "reason": "The jobs are real (e-invoicing at Rs 5 cr+, IMS), but selling direct to MSMEs is expensive and Tally, Zoho, Clear and Vyapar already bundle GST reconciliation, increasingly with AI features.",
+      "kill_hit": "Large incumbent bundles it near-free: TallyPrime (already on most MSME desktops) ships auto GSTR-2A/2B reconciliation and AI-assisted mismatch detection",
+      "signals": [
+        {
+          "criterion": "pain_money",
+          "fact": "Manual GSTR-2B/IMS matching takes ~2-4 hours per GSTIN per cycle; unactioned invoices are deemed accepted",
+          "url": "https://aayekar.com/resources/the-ultimate-guide-to-gstr-2b-reconciliation-and-the-invoice-management-system-ims",
+          "date": "2026-08"
+        },
+        {
+          "criterion": "digital_readiness",
+          "fact": "E-invoicing mandatory for all businesses above Rs 5 crore turnover",
+          "url": "https://tallysolutions.com/gst/e-invoicing-limit-india/",
+          "date": "2025-12"
+        },
+        {
+          "criterion": "why_now",
+          "fact": "IMS statutory from Oct 2025",
+          "url": "https://www.glomiq.com/blog/gst-invoice-management-system-ims-guide-2026",
+          "date": "2026-06"
+        },
+        {
+          "criterion": "competition",
+          "fact": "TallyPrime 2025: auto GSTR-2A/2B reconciliation, AI-based mismatch spotting",
+          "url": "https://www.tallyatcloud.com/articles/ai-ready-tallyprime-2025-10-features-that-transform-accounting-operations-for-modern-businesses",
+          "date": "2025-12"
+        }
+      ]
+    },
+    {
+      "name": "Jewellery retail & manufacturing",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 3,
+        "digital_readiness": 3,
+        "buyer_reachability": 4,
+        "wtp": 3,
+        "competition": 3,
+        "why_now": 3,
+        "regulatory": 3
+      },
+      "score": 63,
+      "rank": 5,
+      "reason": "2.37 lakh BIS-registered jewellers are traceable and organised, and HUID rules keep expanding. But pain beyond inventory and karigar tracking is moderate and still unproven.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "buyer_reachability",
+          "fact": "BIS-registered operative jewellers rose from 43,153 to 2,36,624; 65 cr+ articles HUID-hallmarked (Oct 2026)",
+          "url": "https://pib.gov.in/PressNoteDetails.aspx?id=160709&NoteId=160709&ModuleId=3&reg=48&lang=2",
+          "date": "2026-11"
+        },
+        {
+          "criterion": "why_now",
+          "fact": "HUID transfer between jewellers (Phase 1, June 2026); HUID mandatory on hallmarked silver from Sept 2025",
+          "url": "https://pib.gov.in/PressNoteDetails.aspx?id=160709&NoteId=160709&ModuleId=3&reg=48&lang=2",
+          "date": "2026-11"
+        }
+      ]
+    },
+    {
+      "name": "Textiles & garments",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 3,
+        "digital_readiness": 3,
+        "buyer_reachability": 4,
+        "wtp": 3,
+        "competition": 3,
+        "why_now": 3,
+        "regulatory": 3
+      },
+      "score": 63,
+      "rank": 6,
+      "reason": "Dense, association-led clusters (Tiruppur, Surat) make buyers easy to reach, but published AI use is mostly shop-floor and the buyers are margin-squeezed.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "buyer_reachability",
+          "fact": "Tiruppur Exporters' Association: Tiruppur is 55% of India's knitwear exports, Rs 40,000 cr+ in FY25",
+          "url": "https://www.ibef.org/news/textile-industry-knits-business-with-artificial-intelligence-ai-as-companies-adopt-technology",
+          "date": "2025-06"
+        }
+      ]
+    },
+    {
+      "name": "Cross-industry: vernacular voice & WhatsApp AI agents for MSME sales and support",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 3,
+        "digital_readiness": 5,
+        "buyer_reachability": 4,
+        "wtp": 2,
+        "competition": 1,
+        "why_now": 4,
+        "regulatory": 3
+      },
+      "score": 62,
+      "rank": 7,
+      "reason": "Perfect digital readiness, but Meta now gives MSMEs a free WhatsApp Business AI agent in all Indian languages, with UPI checkout coming. A standalone horizontal product loses its reason to exist.",
+      "kill_hit": "Large incumbent bundles it free: Meta Business AI on WhatsApp (May 2026), free with no immediate plans to monetise",
+      "signals": [
+        {
+          "criterion": "competition",
+          "fact": "Meta launched Business AI in the WhatsApp Business app in India, all native languages, no coding; UPI payments in chat coming",
+          "url": "https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/",
+          "date": "2026-05"
+        },
+        {
+          "criterion": "wtp",
+          "fact": "Meta: service currently free with no immediate plans to monetise",
+          "url": "https://economictimes.indiatimes.com/tech/technology/meta-launches-business-ai-on-whatsapp/articleshow/130905039.cms",
+          "date": "2026-05"
+        },
+        {
+          "criterion": "digital_readiness",
+          "fact": "Available to all eligible WhatsApp Business app users in coming weeks",
+          "url": "https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/",
+          "date": "2026-05"
+        },
+        {
+          "criterion": "why_now",
+          "fact": "Meta launched free Business AI on WhatsApp in India in May 2026, in all Indian languages",
+          "url": "https://economictimes.indiatimes.com/tech/technology/meta-launches-business-ai-on-whatsapp/articleshow/130905039.cms",
+          "date": "2026-05"
+        },
+        {
+          "criterion": "buyer_reachability",
+          "fact": "Self-serve setup inside the WhatsApp Business app: owner uploads catalogue/docs, no coding or third-party tools",
+          "url": "https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/",
+          "date": "2026-05"
+        }
+      ]
+    },
+    {
+      "name": "MSME exporters (trade documentation & export compliance)",
+      "added_by_recheck": true,
+      "scores": {
+        "pain_money": 3,
+        "digital_readiness": 3,
+        "buyer_reachability": 3,
+        "wtp": 3,
+        "competition": 3,
+        "why_now": 4,
+        "regulatory": 3
+      },
+      "score": 62,
+      "rank": 8,
+      "reason": "Paperwork-heavy and newly funded (the Rs 25,060 cr Export Promotion Mission). The base is smaller and harder to pinpoint than GST-registered MSMEs, and it overlaps with CHAs and forwarders.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "why_now",
+          "fact": "Cabinet approved Export Promotion Mission, Rs 25,060 cr FY26-FY31, focused on MSME exporters (Niryat Protsahan/Disha)",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2189383&lang=1&reg=3",
+          "date": "2025-11"
+        }
+      ]
+    },
+    {
+      "name": "Pharma distribution & chemists",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 3,
+        "digital_readiness": 4,
+        "buyer_reachability": 4,
+        "wtp": 4,
+        "competition": 2,
+        "why_now": 2,
+        "regulatory": 2
+      },
+      "score": 62,
+      "rank": 9,
+      "reason": "Digital and paying (about half the trade runs Marg ERP), but Marg is itself adding AI ordering with Rs 400 cr+ fresh PE money. Drug-law friction is real.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "digital_readiness",
+          "fact": "~Half of India's pharma distribution & retail businesses use Marg ERP; 5 lakh+ subscribers",
+          "url": "https://india.entrepreneur.com/news-and-trends/jashvik-capital-commits-over-inr-400-cr-to-marg-erp-for/495344",
+          "date": "2025-08"
+        },
+        {
+          "criterion": "buyer_reachability",
+          "fact": "Marg reaches buyers via 850+ channel partners in 650+ cities",
+          "url": "https://india.entrepreneur.com/news-and-trends/jashvik-capital-commits-over-inr-400-cr-to-marg-erp-for/495344",
+          "date": "2025-08"
+        },
+        {
+          "criterion": "wtp",
+          "fact": "Marg ERP subscription base 5 lakh+; Jashvik committed Rs 400 cr+ citing AI-enabled ordering and payments",
+          "url": "https://india.entrepreneur.com/news-and-trends/jashvik-capital-commits-over-inr-400-cr-to-marg-erp-for/495344",
+          "date": "2025-08"
+        }
+      ]
+    },
+    {
+      "name": "MSME manufacturing clusters (engineering & auto components)",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 3,
+        "digital_readiness": 3,
+        "buyer_reachability": 3,
+        "wtp": 3,
+        "competition": 3,
+        "why_now": 3,
+        "regulatory": 3
+      },
+      "score": 60,
+      "rank": 10,
+      "reason": "Plausible everywhere and strong nowhere: a 68% vs 34% intent-to-adoption gap, and buyers need custom shop-floor integration. I found no sharp new rule or rail.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "digital_readiness",
+          "fact": "Study: 68% of Indian manufacturing SMEs see AI as strategic, only 34% have implemented it",
+          "url": "https://link.springer.com/article/10.1007/s43069-026-00700-8",
+          "date": "2026-10"
+        }
+      ]
+    },
+    {
+      "name": "Construction & contractors",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 4,
+        "digital_readiness": 3,
+        "buyer_reachability": 2,
+        "wtp": 3,
+        "competition": 3,
+        "why_now": 2,
+        "regulatory": 3
+      },
+      "score": 59,
+      "rank": 11,
+      "reason": "Big overrun and cash-cycle pain, but contractors are fragmented and slow to buy. The best-known AI player (Powerplay) took a 57% valuation markdown, a warning on monetisation.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "pain_money",
+          "fact": "1,392 central infra projects show Rs 5.42 lakh crore cumulative cost overrun (Dec 2025)",
+          "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/infra-projects-see-cost-overrun-of-rs-5-42-lakh-cr-in-december/articleshow/127780555.cms",
+          "date": "2026-01"
+        },
+        {
+          "criterion": "competition",
+          "fact": "Powerplay: ~40,000 businesses monthly; FY24 revenue Rs 4.39 cr vs Rs 31.9 cr loss; valuation down 57% in 2025",
+          "url": "https://www.indianstartuptimes.com/startup-deep-dive/powerplay-deep-dive/",
+          "date": "2026-09"
+        }
+      ]
+    },
+    {
+      "name": "Kirana & FMCG distributors (general trade)",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 4,
+        "digital_readiness": 4,
+        "buyer_reachability": 3,
+        "wtp": 3,
+        "competition": 1,
+        "why_now": 2,
+        "regulatory": 3
+      },
+      "score": 59,
+      "rank": 12,
+      "reason": "Large pain across 4 lakh+ distributors, but the space is saturated: Bizom and FieldAssist run DMS for brands, Jumbotail and udaan are consolidating B2B, and Meta's free WhatsApp AI covers ordering chat.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "pain_money",
+          "fact": "12 mn kiranas ~80% of FMCG sales, served by 4 lakh+ distributors; AI auto-replenishment cuts stockouts up to 30%",
+          "url": "https://www.dsstream.com/post/ai-distributor-management-india-fmcg",
+          "date": "2026-10"
+        },
+        {
+          "criterion": "digital_readiness",
+          "fact": "FieldAssist tracks ~8.9 mn outlets and 75,000 distributors; Bizom ~8 mn outlets",
+          "url": "https://www.dsstream.com/post/ai-distributor-management-india-fmcg",
+          "date": "2026-10"
+        },
+        {
+          "criterion": "competition",
+          "fact": "Jumbotail unicorn ($120M Series D 2025), 500K+ active kiranas",
+          "url": "https://valueforstartups.in/jumbotail",
+          "date": "2026"
+        }
+      ]
+    },
+    {
+      "name": "Hotels & restaurants",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 3,
+        "digital_readiness": 4,
+        "buyer_reachability": 3,
+        "wtp": 4,
+        "competition": 1,
+        "why_now": 2,
+        "regulatory": 3
+      },
+      "score": 58,
+      "rank": 13,
+      "reason": "Already pays for POS software, but Petpooja (1 lakh+ outlets, fresh AI-focused raise) and Meta's free WhatsApp AI for bookings and FAQs leave little room.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "digital_readiness",
+          "fact": "Petpooja: 1,00,000+ restaurants, 7 mn orders/day",
+          "url": "https://imp.news/business/restaurant-saas-leader-petpooja-raises-15-4-mn-to-expand-ai-product-suite-65463/",
+          "date": "2025-09"
+        },
+        {
+          "criterion": "wtp",
+          "fact": "Petpooja raised Rs 137 cr (Sept 2025) to expand an AI product suite for paying restaurant subscribers",
+          "url": "https://imp.news/business/restaurant-saas-leader-petpooja-raises-15-4-mn-to-expand-ai-product-suite-65463/",
+          "date": "2025-09"
+        }
+      ]
+    },
+    {
+      "name": "Dairy cooperatives & private dairies",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 3,
+        "digital_readiness": 3,
+        "buyer_reachability": 3,
+        "wtp": 3,
+        "competition": 2,
+        "why_now": 3,
+        "regulatory": 3
+      },
+      "score": 57,
+      "rank": 14,
+      "reason": "Concentrated, digitising buyers, but Stellapps already sits under ~500 processors including Amul, Nandini and Sudha, which leaves little white space.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "competition",
+          "fact": "Stellapps licensed to 500+ dairy processors incl. Amul, Saras, Nandini, Sudha; ~16 mn litres/day, 3.5 mn farmers",
+          "url": "https://frontiertech.niti.gov.in/story/measure-the-milk-fix-the-chain-how-digital-traceability-is-lifting-indias-small-farmers/",
+          "date": "2026-10"
+        }
+      ]
+    },
+    {
+      "name": "Schools & coaching centres",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 2,
+        "digital_readiness": 3,
+        "buyer_reachability": 3,
+        "wtp": 4,
+        "competition": 2,
+        "why_now": 2,
+        "regulatory": 3
+      },
+      "score": 54,
+      "rank": 15,
+      "reason": "Schools do pay (Teachmint revenue Rs 205 cr FY26), but mostly for hardware-led smart classrooms. Admin pain is modest and the field is crowded.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "wtp",
+          "fact": "Teachmint operating revenue Rs 205.3 cr FY26 (from Rs 74.2 cr), driven by AI classroom devices",
+          "url": "https://edtechpulse.com/blog/teachmint-fy26-revenue-growth-ai-classrooms",
+          "date": "2026-10"
+        }
+      ]
+    },
+    {
+      "name": "Freight trucking (small fleet operators)",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 4,
+        "digital_readiness": 3,
+        "buyer_reachability": 2,
+        "wtp": 2,
+        "competition": 2,
+        "why_now": 2,
+        "regulatory": 3
+      },
+      "score": 53,
+      "rank": 16,
+      "reason": "Cash-cycle pain is real, but the buyers are highly fragmented with low WTP, and freight marketplaces (BlackBuck, Vahak) have already tried this ground.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "pain_money",
+          "fact": "Logistics/fleet median DSO ~82 days; bottom quartile 115+ days",
+          "url": "https://claroflow.in/benchmarks/logistics-freight-fleet",
+          "date": "2026"
+        },
+        {
+          "criterion": "buyer_reachability",
+          "fact": "6 mn+ M&HCVs; >70% of fleet ownership with operators owning <5 trucks",
+          "url": "https://community.nasscom.in/communities/digital-transformation/small-fleet-operators-carry-indias-freight-what-software-should",
+          "date": "2026-11"
+        }
+      ]
+    },
+    {
+      "name": "Insurance agents & POSPs",
+      "added_by_recheck": true,
+      "scores": {
+        "pain_money": 3,
+        "digital_readiness": 3,
+        "buyer_reachability": 4,
+        "wtp": 2,
+        "competition": 2,
+        "why_now": 2,
+        "regulatory": 2
+      },
+      "score": 53,
+      "rank": 17,
+      "reason": "Huge base (54 lakh agents plus 27 lakh POSPs) reachable via insurers. But agents expect insurer-funded tools, and IRDAI rules and insurtechs (PolicyBazaar, Turtlemint) crowd the space.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "buyer_reachability",
+          "fact": "54.45 lakh insurance agents (Mar 2025) plus ~27.2 lakh POSPs per IRDAI annual report",
+          "url": "https://bfsi.economictimes.indiatimes.com/articles/insurance-agent-base-in-india-grows-to-544-lakh-in-fy25-irdai-report/131630711",
+          "date": "2026-06"
+        }
+      ]
+    },
+    {
+      "name": "Cross-industry: ONDC seller-side AI (catalog, listing, order handling)",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 2,
+        "digital_readiness": 3,
+        "buyer_reachability": 3,
+        "wtp": 2,
+        "competition": 3,
+        "why_now": 3,
+        "regulatory": 3
+      },
+      "score": 53,
+      "rank": 18,
+      "reason": "About 2 lakh active retail merchants, but retail orders fell once incentives were cut. That makes ONDC a thin demand base to bet a company on.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "why_now",
+          "fact": "~2 lakh+ active retail merchants on ONDC as of July 2026; 500 mn cumulative orders",
+          "url": "https://www.sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2594_yXlrVE.pdf?source=lsapps",
+          "date": "2026-08"
+        },
+        {
+          "criterion": "pain_money",
+          "fact": "ONDC retail orders fell from 6.5 mn (Oct 2024) to 4.6 mn (Feb 2025) as incentives were cut",
+          "url": "https://economictimes.indiatimes.com/tech/technology/ondc-retail-order-numbers-decline-as-financial-incentives-fade/articleshow/119550959.cms",
+          "date": "2025-03"
+        }
+      ]
+    },
+    {
+      "name": "Real estate brokerage",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 3,
+        "digital_readiness": 3,
+        "buyer_reachability": 3,
+        "wtp": 2,
+        "competition": 2,
+        "why_now": 2,
+        "regulatory": 3
+      },
+      "score": 52,
+      "rank": 19,
+      "reason": "Only 12-20% of the 5-9 lakh brokers are RERA-registered. The trade is informal, commission-driven and served by listing portals, so SaaS WTP is weak.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "buyer_reachability",
+          "fact": "105,712 RERA agents in 2025 vs an estimated 5-9 lakh active brokers",
+          "url": "https://www.ghar.tv/intelligence/india-real-estate-broker-channel-partner-industry-report-2026/artgi414",
+          "date": "2026-07"
+        }
+      ]
+    },
+    {
+      "name": "Agriculture & FPOs",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 3,
+        "digital_readiness": 2,
+        "buyer_reachability": 3,
+        "wtp": 1,
+        "competition": 3,
+        "why_now": 3,
+        "regulatory": 3
+      },
+      "score": 51,
+      "rank": 20,
+      "reason": "Real pain but most FPOs are tiny (6,964 of ~9,000 audited scheme FPOs under Rs 50 lakh turnover) and live on scheme grants, so willingness to pay for software is very weak.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "wtp",
+          "fact": "From FY25 audited statements, 6,964 scheme FPOs had turnover up to Rs 50 lakh; only 1,135 above Rs 1 crore",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2294442",
+          "date": "2026-08"
+        },
+        {
+          "criterion": "buyer_reachability",
+          "fact": "10,000 FPOs formed under the central scheme with Rs 18 lakh management-cost grants",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2294442",
+          "date": "2026-08"
+        }
+      ]
+    },
+    {
+      "name": "State & municipal departments",
+      "added_by_recheck": false,
+      "scores": {
+        "pain_money": 3,
+        "digital_readiness": 3,
+        "buyer_reachability": 1,
+        "wtp": 2,
+        "competition": 3,
+        "why_now": 3,
+        "regulatory": 1
+      },
+      "score": 47,
+      "rank": 21,
+      "reason": "Large but tender-led, with slow and politically exposed buying. GeM speeds procurement, but pilots rarely convert, and that clashes with a 4-week test.",
+      "kill_hit": null,
+      "signals": [
+        {
+          "criterion": "buyer_reachability",
+          "fact": "GeM handled ~$65 bn of FY25 public procurement and runs its own GenAI chatbot (GeMAI)",
+          "url": "https://analyticsindiamag.com/ai-features/inside-gems-drive-for-transparent-ai-first-public-procurement",
+          "date": "2025-05"
+        }
+      ]
+    }
+  ],
+  "shortlist": [
+    "CA & tax practices (AI for multi-client GST, IMS and e-invoice work)",
+    "Cross-industry: MSME credit & receivables AI on AA, ULI, GST and TReDS data (sold to lenders)",
+    "Tier-2 hospitals & diagnostics (insurance and Ayushman claims)"
+  ],
+  "confidence_note": "Weakest areas: (1) the WTP and competition scores for CA practices rest on a few list prices and one acquisition, and the low price points (Rs 1k-27k/yr) may cap the business at mid-size unless CAs are used as a channel to MSMEs. (2) Lender reachability (3) and regulatory friction (2) for MSME credit are judgement calls, with no data on vendor onboarding times. (3) The middle of the table (57-64) is within scoring noise; with more research, jewellery, textiles, pharma and exporters could reorder. (4) Hospital pain uses the industry-wide repudiation rate, not Tier-2 or Ayushman-specific data. Regulatory scores of 3 are mostly defaults, since low friction rarely leaves a citable signal."
+}

@@ -1,0 +1,412 @@
+{
+  "industry": "MSME exporters (trade documentation & export compliance)",
+  "sources": [
+    {
+      "id": "S132",
+      "name": "PIB Backgrounder: Export Promotion Mission (6 Dec 2025)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2199733",
+      "type": "government/regulatory",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q5",
+        "Q6",
+        "Q7",
+        "Q12",
+        "Q13"
+      ],
+      "why": "Official design of Rs 25,060 cr EPM: sub-schemes, DGFT digital platform, CGSE",
+      "credibility": 5,
+      "recency": "2025-12",
+      "bias": "Government promotional framing",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S133",
+      "name": "PIB: Department of Commerce first-100-days (eBRC, Trade Connect)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2057038",
+      "type": "government/regulatory",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q1",
+        "Q2",
+        "Q7",
+        "Q12"
+      ],
+      "why": "Pre-reform eBRC cost per certificate; IEC holders on Trade Connect",
+      "credibility": 5,
+      "recency": "2024-09",
+      "bias": "Government self-reporting of savings",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S134",
+      "name": "PIB: MSME exports and number of exporting MSMEs",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2087361",
+      "type": "government/data",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q2",
+        "Q6"
+      ],
+      "why": "Count of exporting MSMEs and export value 2020-21 to 2024-25",
+      "credibility": 5,
+      "recency": "2025",
+      "bias": "Government data; Udyam-linked count likely undercounts unregistered exporters",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S135",
+      "name": "ETManufacturing: MSME share in merchandise exports 48.55% (2024-25)",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/msme-share-in-indias-merchandise-exports-rises-to-48-55-in-2024-25-govt/129902979",
+      "type": "news (citing government)",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q2",
+        "Q6"
+      ],
+      "why": "MSME share of merchandise exports trend",
+      "credibility": 4,
+      "recency": "2026-03",
+      "bias": "Relays government reply",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S136",
+      "name": "DGFT Monthly MIS Report on Export Promotion Schemes (April 2026 edition, FY2025-26 data)",
+      "url": "https://content.dgft.gov.in/Website/dgftprod/d7fcfaa2-4fa2-450d-90f6-da9a0be197f4/Monthly%20MIS%20Report%20for%20the%20Month%20of%20April-2026.pdf",
+      "type": "government/data",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q2",
+        "Q6"
+      ],
+      "why": "New IEC issuance per year: flow of new exporters (demand signal)",
+      "credibility": 5,
+      "recency": "2026-04",
+      "bias": "None; official statistics",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S137",
+      "name": "DGFT Trade Notice 12/2024-25: API integration and bulk upload for eBRC self-certification",
+      "url": "https://content.dgft.gov.in/Website/dgftprod/8ad44712-e64d-4e0f-8ae7-47d6d86588fb/API%20Integration%20and%20Bulk%20Upload%20Facility%20for%20Self-Certification%20of%20eBRC%20Signed.pdf",
+      "type": "government/regulatory (public rail)",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q5",
+        "Q7",
+        "Q12"
+      ],
+      "why": "Shows eBRC is now an API rail software can plug into",
+      "credibility": 5,
+      "recency": "2024-08",
+      "bias": "None",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S138",
+      "name": "PIB: DGFT eCoO 2.0 launch (Certificate of Origin)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2096786",
+      "type": "government/regulatory (public rail)",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q5",
+        "Q7",
+        "Q12",
+        "Q2"
+      ],
+      "why": "Mandatory electronic CoO; daily volumes and issuing agencies",
+      "credibility": 5,
+      "recency": "2025-01",
+      "bias": "Government framing",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S139",
+      "name": "GTRI: Product & sectoral impact of US tariffs (Nov 2025)",
+      "url": "https://www.gtri.co.in/upload/flagshipreport/1768537926.pdf",
+      "type": "think tank",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q6",
+        "Q7"
+      ],
+      "why": "Quantifies drop in exports to US after 50% tariffs",
+      "credibility": 4,
+      "recency": "2025-11",
+      "bias": "Independent think tank, critical of policy",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S140",
+      "name": "GTRI: EU plans to tax 180 more products under CBAM from Jan 2028",
+      "url": "https://www.gtri.co.in/upload/flagshipreport/1778050699.pdf",
+      "type": "think tank",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q5",
+        "Q6",
+        "Q7"
+      ],
+      "why": "CBAM scope expanding to engineering goods: new compliance data work",
+      "credibility": 4,
+      "recency": "2026-04",
+      "bias": "Independent; based on draft EU report not final law",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S141",
+      "name": "Times of India: Tirupur MSMEs face crisis from 50% US tariff",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/impact-of-50-us-tariff-on-indian-textile-exports-tirupur-msmes-face-crisis/articleshow/124238360.cms",
+      "type": "news / customer voice (cluster)",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q6",
+        "Q13"
+      ],
+      "why": "Cluster-level voice from Tirupur Exporters' Association",
+      "credibility": 4,
+      "recency": "2025-09",
+      "bias": "Journalistic; focuses on distress",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S142",
+      "name": "SoftwareSuggest: ExportEase pricing (post-shipment compliance SaaS)",
+      "url": "https://www.softwaresuggest.com/exportease",
+      "type": "competitor pricing",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q3",
+        "Q4",
+        "Q9"
+      ],
+      "why": "Public INR price points for exporter compliance SaaS incl. eBRC filing",
+      "credibility": 4,
+      "recency": "2026-10",
+      "bias": "Vendor-supplied listing",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S143",
+      "name": "Eximly: Best export documentation software India 2026 buyer's guide",
+      "url": "https://www.eximly.in/blog/best-export-documentation-software-india",
+      "type": "competitor / market map",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q1",
+        "Q3",
+        "Q8",
+        "Q11"
+      ],
+      "why": "Category map of incumbents and their limits, from a vendor",
+      "credibility": 3,
+      "recency": "2026-08",
+      "bias": "Vendor-authored (Eximly sells a trade ERP)",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S144",
+      "name": "Liquidmind AI homepage (TradeGuard, TariffIQ, Patram)",
+      "url": "https://www.liquidmind.ai/",
+      "type": "competitor (AI-native)",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q3",
+        "Q9",
+        "Q10",
+        "Q13"
+      ],
+      "why": "AI-native export compliance suite launched Nov 2026; channel notes (CHAs, CAIT)",
+      "credibility": 3,
+      "recency": "2026-11",
+      "bias": "Vendor marketing; stats unverified",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S145",
+      "name": "Asia Business Outlook: Skydo raises $10M Series A",
+      "url": "https://www.asiabusinessoutlook.com/news/skydo-raises-10m-to-boost-indias-crossborder-payments-nwid-10842.html",
+      "type": "funding news",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q9",
+        "Q11",
+        "Q1"
+      ],
+      "why": "Exporter fintech scale and its compliance-doc bundling",
+      "credibility": 3,
+      "recency": "2025-12",
+      "bias": "Press-release driven",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S146",
+      "name": "AmbitionBox: Executive Export Documentation salary",
+      "url": "https://www.ambitionbox.com/profile/executive-export-documentation-salary",
+      "type": "demand signal / labour cost",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q4",
+        "Q1"
+      ],
+      "why": "Cost of the in-house documentation clerk the product would augment",
+      "credibility": 3,
+      "recency": "2025-2026",
+      "bias": "Self-reported salaries; skews to shipping lines",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S147",
+      "name": "ShiftMyCargo: CHA agent in Mumbai fees (2026)",
+      "url": "https://www.shiftmycargo.com/blog/cha-agent-in-mumbai-fees-documents-how-to-choose",
+      "type": "outsourced service pricing",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q4",
+        "Q13"
+      ],
+      "why": "Per-shipment fees exporters pay CHAs for shipping bill and CoO",
+      "credibility": 3,
+      "recency": "2026-11",
+      "bias": "Written by a CHA/forwarder selling the service",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S148",
+      "name": "Stavyx guide: Export refund stuck (SB005, EGM, IGST, drawback, RoDTEP)",
+      "url": "https://www.stavyx.com/guides/export-refund-stuck-sb005-igst-drawback-rodtep",
+      "type": "customer voice / practitioner guide",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q1",
+        "Q8",
+        "Q12"
+      ],
+      "why": "Concrete error codes and mismatch failure modes exporters face",
+      "credibility": 3,
+      "recency": "2026-10",
+      "bias": "Vendor content marketing",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S149",
+      "name": "Scriphouse: Forgot to claim RoDTEP? Amend the shipping bill",
+      "url": "https://scriphouse.com/resources/forgot-to-claim-rodtep-shipping-bill-amendment",
+      "type": "customer voice / practitioner guide",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q1",
+        "Q5",
+        "Q8",
+        "Q13"
+      ],
+      "why": "How CHA keying errors lose RoDTEP; one-year post-export window",
+      "credibility": 3,
+      "recency": "2026-10",
+      "bias": "Vendor content marketing (sells to CHAs)",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S150",
+      "name": "RightToInformation.wiki: AD code stuck at port/ICEGATE (Tirupur case)",
+      "url": "https://righttoinformation.wiki/practical-guides/ad-code-registration-port-icegate-stuck-exporter-checklist",
+      "type": "customer voice / case",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q1",
+        "Q8"
+      ],
+      "why": "Worked case of a first-time MSME exporter losing a sailing over one document field",
+      "credibility": 2,
+      "recency": "2026-07",
+      "bias": "Illustrative case, not verified",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S151",
+      "name": "YouTube: iiiEM Export Import Business Development Center (regional-language channels)",
+      "url": "https://www.youtube.com/@iiiemeximinstitute",
+      "type": "customer voice / local language",
+      "industries": [
+        "MSME exporters"
+      ],
+      "questions": [
+        "Q14",
+        "Q13"
+      ],
+      "why": "Export training run in Bengali, Marathi, Tamil, Telugu: signal on working languages",
+      "credibility": 2,
+      "recency": "2026-11",
+      "bias": "Training business; small audience",
+      "access": "free",
+      "india_relevance": "medium"
+    }
+  ],
+  "gaps": [
+    "Q14 language: only weak signal (regional-language training channels); no survey of languages used by documentation staff in clusters (Tirupur, Moradabad, Morbi, Ludhiana).",
+    "Q4 WTP: no MSME survey on software spend; only vendor list prices and CHA fees.",
+    "Q8 white space: no review-site (G2/Play Store/Reddit) complaints about ExportEase/Export EMS etc. were found; customer voice is via vendor guides.",
+    "EUDR: sources found (coolx.earth, carbonbhoomi.com) but not logged for ID budget; EU-side cost figures not India-specific.",
+    "GTRI 'EU carbon tax is here' report (https://www.gtri.co.in/upload/flagshipreport/1768538813.pdf) is an image PDF; could not extract MSME-burden text.",
+    "Pre-shipment LUT/IGST-refund volumes and ICEGATE API access terms for third-party software not sourced.",
+    "Funding data for export-doc SaaS (Eximly, ExportEase, Liquidmind, Trezix) not found; only fintech (Skydo, Xflow) rounds."
+  ]
+}

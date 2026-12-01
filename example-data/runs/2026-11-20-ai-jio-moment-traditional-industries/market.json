@@ -1,0 +1,84 @@
+{
+  "summary": "Three shortlisted buyers that sit between a new public rail and many small Indian businesses: practising CA firms doing multi-client GST/IMS/e-invoice work, banks and NBFCs underwriting and collecting on MSME loans with AA, ULI, GST and TReDS data, and owner-run Tier-2/3 hospitals assembling insurance and Ayushman claims. Each is a possible 'Pine Labs through banks' route: sell to one intermediary, reach many MSMEs or patients.",
+  "buyer": "CA & tax practices: the CA partner/proprietor (firm budget). MSME credit (lenders): head of MSME/business lending, credit or product head at a bank or NBFC (tech/vendor budget, often per-call). Tier-2 hospitals: hospital owner-doctor or administrator/CFO, with the billing/TPA head as champion.",
+  "user": "Article assistants and accountants at CA firms; credit officers, underwriters and collections agents at lenders (and the MSME borrower giving consent); TPA-desk executives, billing staff and Ayushman Mitras at hospitals. Many work in Hindi or a regional language on phones and desktops.",
+  "geography": "India. Start with Hindi-belt and western states where all three overlap: Gujarat, Maharashtra, Rajasthan, Madhya Pradesh, Uttar Pradesh, Haryana; Tier-2/3 cities for hospitals; CA clusters in Ahmedabad, Surat, Jaipur, Indore, Pune.",
+  "stage": "Growing, being reshaped by rails: CA software is mature (Tally) but the AI multi-client layer is nascent; MSME lending tech is growing and crowded (Perfios, FinBox) on fast-growing AA/ULI rails; hospital claims tech is nascent with NHCX onboarding still slow.",
+  "notes": "Short names used in segments and source_plan: 'CA & tax practices' = 'CA & tax practices (AI for multi-client GST, IMS and e-invoice work)'; 'MSME credit (lenders)' = 'Cross-industry: MSME credit & receivables AI on AA, ULI, GST and TReDS data (sold to lenders)'; 'Tier-2 hospitals' = 'Tier-2 hospitals & diagnostics (insurance and Ayushman claims)'. Assumptions: (1) 'Tier-2 hospitals' means private, owner-run 30-200 bed hospitals and diagnostics empanelled for PM-JAY and/or private insurance, excluding corporate chains; (2) for lenders the buyer is the lender, not the MSME borrower; (3) CA firms are sold to directly, not via ICAI, because ICAI rules limit endorsement. All size hints are estimates until the researcher sources them; numbers quoted come from the industry scan's signals and must be re-verified.",
+  "segments": [
+    {
+      "name": "Small and mid CA practices (2-20 staff) filing GST for 50-500 MSME clients",
+      "industry": "CA & tax practices",
+      "size_hint": "Sourced: 1,54,552 ICAI members in full-time practice + 7,013 part-time (E42); serving 1.67 crore active GST taxpayers, 1.49 crore normal filers (E39). Split by firm size (2-20 staff) still unsourced. Price anchors Rs 7,000-35,000/firm/year (E45, E53).",
+      "description": "Partners buy; article assistants and accountants key invoices into Tally, match GSTR-2B/IMS and chase clients on WhatsApp every month.",
+      "evidence": [
+        "E42",
+        "E43",
+        "E39",
+        "E40",
+        "E45",
+        "E53",
+        "E56",
+        "E32"
+      ]
+    },
+    {
+      "name": "Tax practitioners and accountants (non-CA) serving micro businesses",
+      "industry": "CA & tax practices",
+      "size_hint": "Sourced demand side only: 1.67 crore active GST taxpayers incl. 13.55 lakh composition (E39); non-CA GST practitioner count not found (unsourced).",
+      "description": "Cheaper alternative to CAs for micro clients; more price-sensitive, more Hindi/regional-language use.",
+      "evidence": [
+        "E39",
+        "E40",
+        "E46",
+        "E56",
+        "E57"
+      ]
+    },
+    {
+      "name": "NBFCs and small-finance banks lending to MSMEs (ticket under Rs 1 crore)",
+      "industry": "MSME credit (lenders)",
+      "size_hint": "Sourced: 64 lenders (41 banks, 23 NBFCs) live on ULI, Dec 2025 (E69); MSME commercial credit Rs 35.2 lakh crore, Mar 2025 (E83); NBFCs 21% of originations by value, 18% by volume, Jan-Mar 2025 (E84); only 27% of 171 surveyed NBFCs use AI (E87); AA-enabled lending Rs 3.82 lakh crore in FY26 (E71).",
+      "description": "Underwriting from bank statements, GST and AA data; credit officers write notes by hand; buy per API call or per file.",
+      "evidence": [
+        "E69",
+        "E83",
+        "E84",
+        "E87",
+        "E71",
+        "E72",
+        "E73",
+        "E76"
+      ]
+    },
+    {
+      "name": "Receivables financiers on TReDS and invoice-discounting platforms",
+      "industry": "MSME credit (lenders)",
+      "size_hint": "Sourced: RXIL alone Rs 80,500 crore financed in FY25, Rs 2 lakh crore cumulative, 44,000+ MSMEs (E80); companies over Rs 250 crore turnover and CPSEs must onboard TReDS (E79); Rs 22,097 crore of MSE delayed payments outstanding on Samadhaan, Dec 2025 (E81). Platform count still unsourced.",
+      "description": "Verify invoices and buyer acceptance; the TReDS mandate for Rs 250 crore+ buyers adds volume.",
+      "evidence": [
+        "E80",
+        "E79",
+        "E81",
+        "E82"
+      ]
+    },
+    {
+      "name": "Private owner-run 30-200 bed hospitals empanelled under PM-JAY and insurers",
+      "industry": "Tier-2 hospitals",
+      "size_hint": "Sourced: 15,733 private hospitals empanelled under AB-PMJAY of 33,270+, 31 Dec 2025 (E93); NHCX had only ~450 hospitals onboarded by Mar 2025 (E94). Share that are 30-200 beds in Tier-2 is unsourced; the earlier '~6,000 on NHCX' figure is unverified and contradicted by E94.",
+      "description": "TPA desk assembles pre-auth and claim files per insurer portal; owners wait weeks for payment and lose money to deductions.",
+      "evidence": [
+        "E93",
+        "E94"
+      ]
+    },
+    {
+      "name": "Standalone diagnostic centres and day-care clinics in Tier-2/3 towns",
+      "industry": "Tier-2 hospitals",
+      "size_hint": "Estimate: large count, low claim volume each; still unsourced (research stopped before hospital/diagnostic sources).",
+      "description": "Smaller claim flows and lower WTP; possible later expansion rather than the first segment.",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "items": [
+    {
+      "id": "E112",
+      "claim": "Tiruppur knitwear exports were Rs 40,000 crore in FY25, up 20% from Rs 33,400 crore.",
+      "source_id": "S92",
+      "url": "https://textileinsights.in/tiruppur-knitwear-exports-surge-20-to-rs-40000-cr-in-fy25/",
+      "accessed": "2026-11-22",
+      "quote": "clocking exports worth Rs 40,000 crore, a 20% increase over the Rs 33,400 crore achieved in FY 2023-24",
+      "confidence": "high",
+      "questions": [
+        "Q2"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "TEA figure"
+    },
+    {
+      "id": "E113",
+      "claim": "India's RMG exports were USD 16 billion in FY25, knitwear 49%.",
+      "source_id": "S92",
+      "url": "https://textileinsights.in/tiruppur-knitwear-exports-surge-20-to-rs-40000-cr-in-fy25/",
+      "accessed": "2026-11-22",
+      "quote": "India's overall readymade garment (RMG) exports reached USD 16 billion in FY 2024-25, with knitwear accounting for 49%",
+      "confidence": "medium",
+      "questions": [
+        "Q2"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "AEPC vice-chairman quote"
+    },
+    {
+      "id": "E114",
+      "claim": "Indian exporters get orders after Bangladesh/Vietnam fill up; price competitiveness is the weak point.",
+      "source_id": "S92",
+      "url": "https://textileinsights.in/tiruppur-knitwear-exports-surge-20-to-rs-40000-cr-in-fy25/",
+      "accessed": "2026-11-22",
+      "quote": "we receive orders only after them, largely due to higher raw material costs",
+      "confidence": "medium",
+      "questions": [
+        "Q1",
+        "Q6"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Single exporter quote"
+    },
+    {
+      "id": "E115",
+      "claim": "EU will require a Digital Product Passport for textile apparel, incl. fibre composition, origin and operator ID; delegated act planned Q4 2027.",
+      "source_id": "S93",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+      "accessed": "2026-11-22",
+      "quote": "Q4 2027: Planned adoption of the ESPR Delegated Act for textiles ... Origin information; Identification of relevant economic operators",
+      "confidence": "high",
+      "questions": [
+        "Q5",
+        "Q7"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Not yet live: date of obligation follows adoption; kill-criterion caution"
+    },
+    {
+      "id": "E116",
+      "claim": "Suppliers in the chain may be required to provide DPP data to EU placers.",
+      "source_id": "S93",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+      "accessed": "2026-11-22",
+      "quote": "Some supply chain actors, notably suppliers of products or service providers, may be subject to specific requirements to provide relevant information that is available to them.",
+      "confidence": "high",
+      "questions": [
+        "Q5",
+        "Q12"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Pull from EU brands to Indian exporters"
+    },
+    {
+      "id": "E117",
+      "claim": "Fibre verification in Indian textile chain is still burn tests and visual checks.",
+      "source_id": "S94",
+      "url": "https://yourstory.com/2025/12/this-startup-is-bringing-clarity-to-indias-textile-supply-chain",
+      "accessed": "2026-11-22",
+      "quote": "Outdated verification practices such as burn tests and visual checks are often imprecise, leading to mislabelled fabrics entering export channels",
+      "confidence": "medium",
+      "questions": [
+        "Q1",
+        "Q8"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Founder-sourced"
+    },
+    {
+      "id": "E118",
+      "claim": "Kosha.ai (traceability + NIR fibre scanner) has raised only about Rs 2.5 crore; buyers decided on price and material certainty, not QR stories.",
+      "source_id": "S94",
+      "url": "https://yourstory.com/2025/12/this-startup-is-bringing-clarity-to-indias-textile-supply-chain",
+      "accessed": "2026-11-22",
+      "quote": "People enjoyed the stories, but decisions still came down to price and material certainty. Transparency without measurement doesn't change behaviour ... With support from IIMA Ventures, the total funding now stands at around Rs 2.5 crore.",
+      "confidence": "medium",
+      "questions": [
+        "Q3",
+        "Q9",
+        "Q8"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Both quotes read on page; ~8 devices sold in latest cycle - slow hardware-led traction"
+    },
+    {
+      "id": "E119",
+      "claim": "Under 43B(h) a buyer paying a micro/small supplier after 15 days (or agreed period capped at 45) loses the deduction for that year; rule carried into section 37(2)(g) of the 2025 Act.",
+      "source_id": "S95",
+      "url": "https://getapril.in/blog/section-43b-h-msme-payment-45-days",
+      "accessed": "2026-11-22",
+      "quote": "Late means after 15 days, or after a written credit period capped at 45 days. FY 2025-26 follows the 1961 Act; from tax year 2026-27 the rule is section 37(2)(g) of the 2025 Act.",
+      "confidence": "high",
+      "questions": [
+        "Q5",
+        "Q7"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "E120",
+      "claim": "Small suppliers commonly wait 90-120 days for payment from big buyers.",
+      "source_id": "S95",
+      "url": "https://getapril.in/blog/section-43b-h-msme-payment-45-days",
+      "accessed": "2026-11-22",
+      "quote": "Small suppliers often wait 90 or 120 days for money that big buyers owe them.",
+      "confidence": "medium",
+      "questions": [
+        "Q1"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Generic MSME, not textile-specific"
+    },
+    {
+      "id": "E121",
+      "claim": "Textile ERP priced at Rs 12,000/month flat + Rs 50,000 setup (includes QC 4-point inspection, GST billing).",
+      "source_id": "S96",
+      "url": "https://vastraerp.com/pricing",
+      "accessed": "2026-11-22",
+      "quote": "₹12,000/month + ₹50,000 one-time setup fee ... Flat rate — not charged per user",
+      "confidence": "high",
+      "questions": [
+        "Q4",
+        "Q3"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Upper-end SME price point"
+    },
+    {
+      "id": "E122",
+      "claim": "Textile software in India sells at Rs 500-2,000 per user per month, or from Rs 49,999 one-time.",
+      "source_id": "S97",
+      "url": "https://wizix.in/blog/textile-erp-software-price-india/",
+      "accessed": "2026-11-22",
+      "quote": "Cloud subscription | ₹500–₹2,000 / user / month ... One-time owned (Wizix) | From ₹49,999 one-time",
+      "confidence": "medium",
+      "questions": [
+        "Q4"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Vendor's own market framing"
+    },
+    {
+      "id": "E123",
+      "claim": "Modules that drive textile ERP price include grey-to-finished, job work and ledgers; data often migrates from registers.",
+      "source_id": "S97",
+      "url": "https://wizix.in/blog/textile-erp-software-price-india/",
+      "accessed": "2026-11-22",
+      "quote": "Number of modules — billing only vs full grey-to-finished, job work and ledgers ... Data migration from your existing software or registers",
+      "confidence": "medium",
+      "questions": [
+        "Q1"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Registers still in use"
+    },
+    {
+      "id": "E124",
+      "claim": "UFLPA presumes goods made wholly or partly in Xinjiang are made with forced labour and barred from US entry.",
+      "source_id": "S98",
+      "url": "https://www.cbp.gov/newsroom/stats/trade/uyghur-forced-labor-prevention-act-enforcement-statistics",
+      "accessed": "2026-11-22",
+      "quote": "establishes a rebuttable presumption that all goods ... produced, or manufactured, wholly or in part, in the Xinjiang Uyghur Autonomous Region ... are made with forced labor and are prohibited",
+      "confidence": "high",
+      "questions": [
+        "Q5"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Cotton traceability proof falls on importer -> pushed to Indian exporter"
+    },
+    {
+      "id": "E125",
+      "claim": "Job-work principals must reconcile Rule 55 challans vs ITC-04 at challan-serial level; unreturned goods after 1 year become deemed supply.",
+      "source_id": "S99",
+      "url": "https://www.terra-insight.com/insights/itc-04-quarterly-return-textile-job-work-reconciliation/",
+      "accessed": "2026-11-22",
+      "quote": "ITC-04 demands line-by-line reconciliation of goods sent versus goods received back at delivery-challan-serial-number granularity ... surface as unreconcilable positions on the 25th filing day",
+      "confidence": "medium",
+      "questions": [
+        "Q1",
+        "Q5",
+        "Q12"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Vendor content; legal points consistent with CGST s.143"
+    },
+    {
+      "id": "E126",
+      "claim": "ITC-04 frequency: quarterly above Rs 5 crore turnover, half-yearly at or below.",
+      "source_id": "S99",
+      "url": "https://www.terra-insight.com/insights/itc-04-quarterly-return-textile-job-work-reconciliation/",
+      "accessed": "2026-11-22",
+      "quote": "ITC-04 filing frequency flag (quarterly if turnover greater than ₹5 crore, half-yearly if ₹5 crore or lower)",
+      "confidence": "medium",
+      "questions": [
+        "Q5"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "E127",
+      "claim": "Groyyo raised $9.3M (total $54M), Rs 500 crore revenue run-rate FY26, 470 manufacturers and 45 brands; sells sourcing + factory management software.",
+      "source_id": "S100",
+      "url": "https://economictimes.indiatimes.com/tech/funding/manufacturing-automation-platform-groyyo-raises-9-3-million-led-by-cornerstone-ventures/articleshow/132443199.cms",
+      "accessed": "2026-11-22",
+      "quote": "the company has achieved a revenue run rate of Rs 500 crore in FY26 ... with 470 manufacturers and 45 international brands",
+      "confidence": "high",
+      "questions": [
+        "Q9",
+        "Q3",
+        "Q11"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Value captured as marketplace/managed manufacturing, not SaaS"
+    },
+    {
+      "id": "E128",
+      "claim": "Investor view: fashion supply chains are largely untouched by technology.",
+      "source_id": "S100",
+      "url": "https://economictimes.indiatimes.com/tech/funding/manufacturing-automation-platform-groyyo-raises-9-3-million-led-by-cornerstone-ventures/articleshow/132443199.cms",
+      "accessed": "2026-11-22",
+      "quote": "Fashion supply chains are one of the largest, most fragmented markets that technology hasn't fully touched",
+      "confidence": "medium",
+      "questions": [
+        "Q8",
+        "Q6"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Investor talking up book"
+    },
+    {
+      "id": "E129",
+      "claim": "Tiruppur garment workforce includes inter-state migrants from Jharkhand, Odisha, Bihar, Assam.",
+      "source_id": "S101",
+      "url": "https://repository.unescap.org/items/2afa26c3-33d7-4cb1-bf0f-85229b23bb84",
+      "accessed": "2026-11-22",
+      "quote": "The survey covered women migrants from Jharkhand, Odisha, Bihar, Assam, and six other states, including Tamil Nadu.",
+      "confidence": "high",
+      "questions": [
+        "Q14"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Floor = Hindi/Odia/Bengali/Tamil mix; owners/supervisors Tamil"
+    },
+    {
+      "id": "E130",
+      "claim": "Bhashini offers voice-to-text, text-to-text and TTS in 22 languages and handles ~20M requests/day.",
+      "source_id": "S102",
+      "url": "https://www.thehindubusinessline.com/news/bhashini-eyes-100-language-translation-accuracy-expand-languages-list/article70098988.ece",
+      "accessed": "2026-11-22",
+      "quote": "Bhashini today gets around 20 million translation requests each day ... We do voice to text (translation), text to text and text to speech",
+      "confidence": "high",
+      "questions": [
+        "Q10",
+        "Q12",
+        "Q14"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "E131",
+      "claim": "Typical factory faces 3-5 social audits a year; 76% say at least one brand insists on its own audit.",
+      "source_id": "S103",
+      "url": "https://www.apparel-merchandising.com/2026/07/the-spider-net-of-certifications-and.html",
+      "accessed": "2026-11-22",
+      "quote": "the typical factory undergoes 3–5 social audits per year, the typical audit takes around two days, and 76% of surveyed factories said at least one brand still insisted on its own proprietary audit",
+      "confidence": "medium",
+      "questions": [
+        "Q1",
+        "Q8"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Secondary citation of WRAP 2023 survey"
+    },
+    {
+      "id": "E132",
+      "claim": "Estimated all-in cost per audit USD 4,000-16,000+ (staff prep, documents, CAPs); same documents prepared again and again.",
+      "source_id": "S103",
+      "url": "https://www.apparel-merchandising.com/2026/07/the-spider-net-of-certifications-and.html",
+      "accessed": "2026-11-22",
+      "quote": "factories must prepare the same documents again and again for different buyers and platforms ... Estimated total per audit | USD 4,000–16,000+",
+      "confidence": "low",
+      "questions": [
+        "Q1",
+        "Q4"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Author's estimate"
+    },
+    {
+      "id": "E133",
+      "claim": "Outsourced factory audits in India priced USD 650-1,400 per audit; social audits renewed every 12 months.",
+      "source_id": "S104",
+      "url": "https://asiasourcing.co.in/services/factory-audit-india",
+      "accessed": "2026-11-22",
+      "quote": "Cost $650-1,400 per audit",
+      "confidence": "high",
+      "questions": [
+        "Q4"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "WTP anchor for compliance services"
+    },
+    {
+      "id": "E134",
+      "claim": "Tiruppur lost ~Rs 15,000 crore of orders after 50% US tariff; AEPC says exporters absorbing 15-18% of FOB.",
+      "source_id": "S105",
+      "url": "https://www.thehindubusinessline.com/companies/punitive-us-tariffs-choke-orders-squeeze-margins-and-force-production-cuts-for-indian-textile-exporters/article70402455.ece",
+      "accessed": "2026-11-22",
+      "quote": "exporters in Tiruppur lost orders worth nearly ₹Rs 15,000 crore since the new US tariffs took effect on August 27 ... This could range from 15-18 per cent of the total FOB",
+      "confidence": "high",
+      "questions": [
+        "Q1",
+        "Q6"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Margin squeeze: cost-cutting tools sell, premium SaaS harder"
+    },
+    {
+      "id": "E135",
+      "claim": "India-EU FTA gives zero-duty apparel access from entry into force; Tiruppur exports ~USD 1.74bn to EU.",
+      "source_id": "S106",
+      "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Jan/26/india-eu-fta-to-expand-market-for-textile-and-apparel-exporters",
+      "accessed": "2026-11-22",
+      "quote": "India will secure zero-duty market access for apparel products from the date the FTA comes into force ... approximately USD 1.74 billion to the European Union",
+      "confidence": "high",
+      "questions": [
+        "Q6",
+        "Q7"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Shift toward EU raises DPP/traceability exposure"
+    },
+    {
+      "id": "E136",
+      "claim": "FOSTTA represents 50,000+ traders across 240 markets and ~1.5 lakh shops in Surat.",
+      "source_id": "S107",
+      "url": "https://timesofindia.indiatimes.com/city/surat/fostta-polls-on-june-20-to-decide-leadership-of-surat-textile-traders/articleshow/131428302.cms",
+      "accessed": "2026-11-22",
+      "quote": "representing more than 50,000 textile traders ... members from 240 textile markets, covering nearly 1.5 lakh shops",
+      "confidence": "high",
+      "questions": [
+        "Q2",
+        "Q13"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Single association = dense channel"
+    },
+    {
+      "id": "E137",
+      "claim": "GST IMS: recipients accept/reject/keep pending each invoice; no action = deemed accepted; GST Council (8 Oct 2026) recommended putting IMS in CGST Rules.",
+      "source_id": "S108",
+      "url": "https://www.rabiagrawalassociates.com/blog/gst-invoice-management-system-ims-accept-reject-pending-credit-notes",
+      "accessed": "2026-11-22",
+      "quote": "If you do nothing, IMS assumes you agree with every record. ... At its 57th meeting on 8 October 2026, the GST Council recommended putting IMS formally into the CGST Rules.",
+      "confidence": "high",
+      "questions": [
+        "Q7",
+        "Q12"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Live rail; invoice-level data per counterparty"
+    },
+    {
+      "id": "E138",
+      "claim": "Tiruppur job-work firms (knitting, dyeing, printing, embroidery etc.) wait 30/60/90 days for payment despite 45-day rule; lakhs of rupees pending per firm.",
+      "source_id": "S109",
+      "url": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/job-firms-expect-to-clear-dues-before-diwali/4353452",
+      "accessed": "2026-11-22",
+      "quote": "இதனால், 30, 60, 90 நாட்கள் என நீண்ட காலம் காத்திருக்க வேண்டிய நிலை உள்ளது. வருமான வரிச் சட்டத் திருத்தத்தின்படி, 45 நாட்களுக்குள் கட்டணம் வழங்கப்பட வேண்டும் என்ற விதி இருந்தும், நடைமுறையில் நிலைமை மாறவில்லை",
+      "confidence": "high",
+      "questions": [
+        "Q1",
+        "Q5",
+        "Q8",
+        "Q14"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Translation: 'they must wait 30, 60, 90 days... despite the 45-day rule under the IT Act amendment, nothing changed in practice'"
+    },
+    {
+      "id": "E139",
+      "claim": "Job workers are paid only after the garment maker is paid by its buyer - payment cascades down the chain.",
+      "source_id": "S109",
+      "url": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/job-firms-expect-to-clear-dues-before-diwali/4353452",
+      "accessed": "2026-11-22",
+      "quote": "வெளிநாட்டு வர்த்தகர்களிடமிருந்து ஆடை உற்பத்தி நிறுவனங்கள் பெற்ற பிறகே, ஜாப் ஒர்க் நிறுவனங்களுக்குக் கட்டணம் வழங்கப்படுகிறது",
+      "confidence": "high",
+      "questions": [
+        "Q1",
+        "Q11"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Translation: 'job-work firms are paid only after garment makers receive money from out-of-state/foreign buyers'"
+    },
+    {
+      "id": "E140",
+      "claim": "TrusTrace (Coimbatore-origin, Stockholm HQ, 100+ staff) sells AI traceability to brands; brands invite suppliers to upload primary data.",
+      "source_id": "S110",
+      "url": "https://trustrace.com/about-us",
+      "accessed": "2026-11-22",
+      "quote": "Invite suppliers to send primary data direct from the value chain to monitor supply chain and compliance adherence and stay audit-ready.",
+      "confidence": "high",
+      "questions": [
+        "Q3",
+        "Q11"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Brand-paid; supplier-side data prep in India remains manual -> white space"
+    },
+    {
+      "id": "E141",
+      "claim": "Tally, Busy and Vyapar are default textile billing tools; reviewers flag weak job-work chaining and reconciliation.",
+      "source_id": "S111",
+      "url": "https://zipdo.co/best/textile-billing-software/",
+      "accessed": "2026-11-22",
+      "quote": "Advanced job chaining and reconciliation across work orders is limited ... Complex subcontracting chains may require manual tracking outside the system.",
+      "confidence": "low",
+      "questions": [
+        "Q3",
+        "Q8"
+      ],
+      "industries": [
+        "Textiles"
+      ],
+      "notes": "Low-credibility listicle; corroborates S99"
+    }
+  ],
+  "dry_sources": [],
+  "idea_seeds": [
+    {
+      "idea": "AI receivables + 45-day MSME claim agent on WhatsApp (Tamil/Gujarati voice) for job workers and weavers: reads challans/invoices, tracks the 43B(h) clock against each buyer, sends polite reminders, and nudges buyers' accountants with the deduction-loss amount; later routes to TReDS/invoice finance. Job workers pay ~Rs 500-1,000/month or a % of recovered dues; lenders pay per lead.",
+      "why": "Payment delays of 30-90 days despite 45-day rule; buyer loses tax deduction - makes the buyer's CA chase it; IMS gives invoice-level data.",
+      "evidence": [
+        "E138",
+        "E139",
+        "E119",
+        "E120",
+        "E137",
+        "E136"
+      ]
+    },
+    {
+      "idea": "Job-work challan-to-ITC-04 copilot for Tiruppur/Surat principals: photo/WhatsApp capture of Rule 55 challans, auto-match returns across multi-hop chains, ageing vs 1-year deemed-supply clock, file-ready ITC-04. Sold via TEA/FOSTTA and CAs at Rs 2-5k/month - under Vastra/Tally-add-on pricing.",
+      "why": "Manual reconciliation at challan-serial level; billing tools weak on job chaining; buyers already pay Rs 500-12,000/month for textile software.",
+      "evidence": [
+        "E125",
+        "E126",
+        "E141",
+        "E121",
+        "E122",
+        "E123"
+      ]
+    },
+    {
+      "idea": "Supplier-side 'audit & passport pack' for exporters: AI assembles one reusable evidence vault (wages, hours, fire safety, fibre/origin docs) and auto-fills each brand's audit questionnaire, UFLPA cotton chain-of-custody and future EU DPP fields; exporter pays per audit pack (~USD 300-1,000, below the USD 650-1,400 audit fee) or brands pay via TrusTrace-like integrations.",
+      "why": "3-5 audits/yr, same documents re-prepared; UFLPA presumption and EU DPP push proof onto suppliers; EU FTA shifts exports toward EU.",
+      "evidence": [
+        "E131",
+        "E132",
+        "E133",
+        "E124",
+        "E115",
+        "E116",
+        "E135",
+        "E140"
+      ]
+    }
+  ]
+}

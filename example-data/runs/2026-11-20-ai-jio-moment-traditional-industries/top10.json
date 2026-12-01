@@ -1,0 +1,880 @@
+{
+ "playbook": "india-traditional-ai",
+ "secondary_playbook": "b2b-saas",
+ "notes": "v2: re-scored from scratch on all 226 evidence items across 7 industries (v1 used only CA, lenders and hospitals). Rubric is the primary playbook's 8 criteria; b2b-saas points (ACV, switching cost) appear in risks. Where a criterion has no evidence it is scored 2 at most. Industries are listed in the order of industry_rank.json. The top idea is in pharma distribution, the second-ranked industry: CA practices is the broadest and easiest market, but the single sharpest job is pharma claim matching, where the rupee loss is documented by a manufacturer (E208, E209). Tier-2 hospitals has only 19 evidence items, many low-confidence, so its scores are conservative. On the key questions: the 'Jio moment' is the collapse in inference and Indian-language AI costs (E01-E03, E05, E25); in UPI the rail stayed free and money went to the layers above it, especially lending distribution (E09, E13, E21-E22); the rails an AI product can build on here are GSTN IMS (incl. credit notes), e-invoice, AA, ULI, DGFT eBRC/eCoO, drug QR codes and Bhashini (E36, E69, E71, E180, E181, E216, E229, E25).",
+ "rubric": [
+  {
+   "criterion": "Pain & money at stake",
+   "weight": 20
+  },
+  {
+   "criterion": "Who buys & willingness to pay",
+   "weight": 15
+  },
+  {
+   "criterion": "Sales cycle",
+   "weight": 10
+  },
+  {
+   "criterion": "Integration effort",
+   "weight": 10
+  },
+  {
+   "criterion": "Competition & white space",
+   "weight": 15
+  },
+  {
+   "criterion": "Why now (incl. public rails)",
+   "weight": 15
+  },
+  {
+   "criterion": "Newcomer success",
+   "weight": 5
+  },
+  {
+   "criterion": "Need for change",
+   "weight": 10
+  }
+ ],
+ "industries": [
+  "CA & tax practices",
+  "Pharma distribution",
+  "MSME exporters",
+  "MSME credit (lenders)",
+  "Textiles",
+  "Jewellery",
+  "Tier-2 hospitals",
+  "Cross-industry"
+ ],
+ "ideas": [
+  {
+   "rank": 1,
+   "id": "I01",
+   "industry": "Pharma distribution",
+   "name": "Expiry and returns claim agent",
+   "one_liner": "For pharma distributors: reads chemists' return lists (photos, WhatsApp), matches each strip to its original invoice and batch, prices near-expiry claims at the trade rule (MRP minus 25%), files them with each manufacturer and chases the credit note through GST IMS.",
+   "score": 85,
+   "scores": {
+    "Pain & money at stake": 5,
+    "Who buys & willingness to pay": 4,
+    "Sales cycle": 4,
+    "Integration effort": 3,
+    "Competition & white space": 4,
+    "Why now (incl. public rails)": 5,
+    "Newcomer success": 4,
+    "Need for change": 4
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E206",
+     "E208",
+     "E209",
+     "E210"
+    ],
+    "Who buys & willingness to pay": [
+     "E203",
+     "E215"
+    ],
+    "Sales cycle": [
+     "E202",
+     "E203"
+    ],
+    "Integration effort": [
+     "E217",
+     "E230"
+    ],
+    "Competition & white space": [
+     "E213",
+     "E214"
+    ],
+    "Why now (incl. public rails)": [
+     "E206",
+     "E207",
+     "E216",
+     "E229"
+    ],
+    "Newcomer success": [
+     "E225",
+     "E226"
+    ],
+    "Need for change": [
+     "E206",
+     "E209",
+     "E211"
+    ]
+   },
+   "why": "Matching returns to purchases is where money leaks: Abbott issued zero-value credit notes on 8% of return claims because it could not find purchase references, and needs two months to fix them by hand (E208, E209). AIOCD has fixed the claim rule at MRP minus 25% to stop arbitrary deductions (E206), QR codes carry batch and expiry (E216, E217), and IMS now handles credit notes (E229), so the job is rule-bound and newly machine-readable. Marg, used by about half the trade, sells ordering, payments and expiry alerts but not claim recovery (E203, E213, E214).",
+   "risks": [
+    "Marg is on-premise with no public API (E230), so data comes from exports, photos and PDFs at first",
+    "QR coverage on packs is partial until the 2027-2028 deadlines (E216)",
+    "Marg could add a claims module; Jashvik's Rs 400 crore investment backs its AI push (E204). b2b-saas: a take-rate on recovered claims keeps price tied to value"
+   ],
+   "evidence": [
+    "E202",
+    "E203",
+    "E204",
+    "E206",
+    "E207",
+    "E208",
+    "E209",
+    "E210",
+    "E211",
+    "E213",
+    "E214",
+    "E215",
+    "E216",
+    "E217",
+    "E225",
+    "E226",
+    "E229",
+    "E230"
+   ]
+  },
+  {
+   "rank": 2,
+   "id": "I02",
+   "industry": "CA & tax practices",
+   "name": "IMS and ITC copilot for CAs",
+   "one_liner": "For CA firms filing GST for many clients: suggests accept, reject or pending for each supplier invoice in IMS, flags ITC that is ineligible or at risk, and chases clients on WhatsApp for missing bills.",
+   "score": 82,
+   "scores": {
+    "Pain & money at stake": 5,
+    "Who buys & willingness to pay": 4,
+    "Sales cycle": 4,
+    "Integration effort": 3,
+    "Competition & white space": 3,
+    "Why now (incl. public rails)": 5,
+    "Newcomer success": 4,
+    "Need for change": 4
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E34",
+     "E37",
+     "E62"
+    ],
+    "Who buys & willingness to pay": [
+     "E45",
+     "E53"
+    ],
+    "Sales cycle": [
+     "E45",
+     "E46"
+    ],
+    "Integration effort": [
+     "E60",
+     "E61"
+    ],
+    "Competition & white space": [
+     "E35",
+     "E45",
+     "E52",
+     "E53"
+    ],
+    "Why now (incl. public rails)": [
+     "E31",
+     "E36",
+     "E62",
+     "E229"
+    ],
+    "Newcomer success": [
+     "E46",
+     "E47"
+    ],
+    "Need for change": [
+     "E44",
+     "E56",
+     "E58"
+    ]
+   },
+   "why": "Since April 2026 ITC is legally tied to invoices accepted in IMS, so CA staff must act on every supplier invoice for every client every month (E36); one trading client had 25 mismatched bills carrying Rs 3.4 lakh ITC (E34), and mismatches trigger notices and 18% interest (E37). Tally leaves the ITC judgement to humans (E35), and about 1.55 lakh practising CAs serve 1.49 crore regular filers (E39, E42), so one sale reaches many businesses.",
+   "risks": [
+    "Low price per firm: CA GST tools sell for Rs 7,000-35,000 a year (E45, E53), so scale needs tens of thousands of firms (b2b-saas: low ACV)",
+    "Vyapar TaxOne, Clear, Masters India and Zoho already do GST matching (E45, E52, E53); the edge must be the eligibility judgement",
+    "Pulling GST data at scale needs a GSP/ASP partner (E60, E61)"
+   ],
+   "evidence": [
+    "E31",
+    "E34",
+    "E35",
+    "E36",
+    "E37",
+    "E39",
+    "E42",
+    "E44",
+    "E45",
+    "E46",
+    "E47",
+    "E52",
+    "E53",
+    "E56",
+    "E58",
+    "E60",
+    "E61",
+    "E62",
+    "E229"
+   ]
+  },
+  {
+   "rank": 3,
+   "id": "I03",
+   "industry": "CA & tax practices",
+   "name": "Vernacular bill-to-voucher for CAs",
+   "one_liner": "For CA offices: reads Hindi, Gujarati and handwritten purchase bills and bank statements that clients send as WhatsApp photos, and turns them into Tally vouchers.",
+   "score": 77,
+   "scores": {
+    "Pain & money at stake": 4,
+    "Who buys & willingness to pay": 4,
+    "Sales cycle": 4,
+    "Integration effort": 4,
+    "Competition & white space": 3,
+    "Why now (incl. public rails)": 4,
+    "Newcomer success": 4,
+    "Need for change": 4
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E32",
+     "E33"
+    ],
+    "Who buys & willingness to pay": [
+     "E45",
+     "E53"
+    ],
+    "Sales cycle": [
+     "E45",
+     "E46"
+    ],
+    "Integration effort": [
+     "E33"
+    ],
+    "Competition & white space": [
+     "E49",
+     "E50"
+    ],
+    "Why now (incl. public rails)": [
+     "E01",
+     "E05",
+     "E25"
+    ],
+    "Newcomer success": [
+     "E46",
+     "E47"
+    ],
+    "Need for change": [
+     "E33",
+     "E57"
+    ]
+   },
+   "why": "Clients send bills in pieces as WhatsApp photos and CA staff key them in (E33); an illustrative 80-client practice spends about 200 staff hours per GST cycle (E32). Tally's new invoice reader is English-only and skips handwriting and bank statements (E49, E50), while Indian-language AI has become cheap (E01, E05, E25).",
+   "risks": [
+    "Tally could add Indian languages and handwriting to Docs by Ira (E49)",
+    "Accuracy on handwritten bills is unproven in the evidence",
+    "Low price per firm (E45), but high switching cost once it feeds Tally (b2b-saas)"
+   ],
+   "evidence": [
+    "E01",
+    "E05",
+    "E25",
+    "E32",
+    "E33",
+    "E45",
+    "E46",
+    "E47",
+    "E49",
+    "E50",
+    "E53",
+    "E57",
+    "E63",
+    "E65"
+   ]
+  },
+  {
+   "rank": 4,
+   "id": "I04",
+   "industry": "MSME exporters",
+   "name": "Export document cross-check copilot",
+   "one_liner": "For MSME exporters and their CHAs: the exporter forwards the PO or proforma on WhatsApp; AI drafts the invoice, packing list and eCoO data and checks invoice number, HSN, GSTIN and port fields against GST data before the shipping bill is filed.",
+   "score": 76,
+   "scores": {
+    "Pain & money at stake": 4,
+    "Who buys & willingness to pay": 4,
+    "Sales cycle": 3,
+    "Integration effort": 3,
+    "Competition & white space": 3,
+    "Why now (incl. public rails)": 5,
+    "Newcomer success": 4,
+    "Need for change": 4
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E187",
+     "E193",
+     "E195"
+    ],
+    "Who buys & willingness to pay": [
+     "E185",
+     "E191",
+     "E192"
+    ],
+    "Sales cycle": [
+     "E184",
+     "E188"
+    ],
+    "Integration effort": [
+     "E180",
+     "E187"
+    ],
+    "Competition & white space": [
+     "E186",
+     "E188"
+    ],
+    "Why now (incl. public rails)": [
+     "E172",
+     "E180",
+     "E181"
+    ],
+    "Newcomer success": [
+     "E189"
+    ],
+    "Need for change": [
+     "E187",
+     "E196"
+    ]
+   },
+   "why": "Exporters on Tally keep a parallel Excel stack and re-key figures, which causes LC discrepancies (E187); refunds stall on mismatches as small as INV/2026/148 vs INV-2026-148 (E193), and one wrong port on a bank letter cost a first-time exporter a vessel (E195). Exporters already pay Rs 3,000-8,000 per shipment to CHAs or Rs 3.5 lakh a year for a documentation clerk (E191, E192), and exporting MSMEs tripled to 1.73 lakh (E177).",
+   "risks": [
+    "Liquidmind launched an AI cross-check of 40+ fields in Nov 2026 and is courting CHAs (E188)",
+    "Exporters are spread out; reach depends on CHAs or associations (E184, E188)",
+    "Payments players like Skydo bundle compliance documents (E189), so a document tool may get pulled into payments"
+   ],
+   "evidence": [
+    "E172",
+    "E177",
+    "E180",
+    "E181",
+    "E184",
+    "E185",
+    "E186",
+    "E187",
+    "E188",
+    "E189",
+    "E191",
+    "E192",
+    "E193",
+    "E195",
+    "E196"
+   ]
+  },
+  {
+   "rank": 5,
+   "id": "I05",
+   "industry": "Jewellery",
+   "name": "Old-gold intake and exchange desk",
+   "one_liner": "For jewellers: at the counter, records purity reading, weight and photos of each old-gold trade-in, prices it on the day's rate, and writes a GST-correct two-line exchange invoice with the purity register entry.",
+   "score": 73,
+   "scores": {
+    "Pain & money at stake": 4,
+    "Who buys & willingness to pay": 4,
+    "Sales cycle": 4,
+    "Integration effort": 3,
+    "Competition & white space": 3,
+    "Why now (incl. public rails)": 4,
+    "Newcomer success": 4,
+    "Need for change": 3
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E166",
+     "E167",
+     "E171"
+    ],
+    "Who buys & willingness to pay": [
+     "E153",
+     "E154"
+    ],
+    "Sales cycle": [
+     "E145",
+     "E151"
+    ],
+    "Integration effort": [
+     "E166"
+    ],
+    "Competition & white space": [
+     "E151"
+    ],
+    "Why now (incl. public rails)": [
+     "E166",
+     "E168"
+    ],
+    "Newcomer success": [
+     "E169"
+    ],
+    "Need for change": [
+     "E171"
+    ]
+   },
+   "why": "Old-gold exchange has risen to 40-45% of sales at Senco and Titan and 46% at Kalyan, bringing refining and melting-loss costs (E166, E168). Charging GST on the net amount triggers notices, so each trade-in needs a purity register entry (E171). About 2.3 lakh BIS-registered shops already pay Rs 390-3,299 a month for jewellery software (E145, E153).",
+   "risks": [
+    "Relies on existing purity-testing devices at the counter (no hardware built, per the brief)",
+    "Jewellery ERPs could add an exchange workflow; they already bundle HUID and GST (E151)",
+    "Notice risk comes from vendor content with no count of notices (E171)"
+   ],
+   "evidence": [
+    "E145",
+    "E151",
+    "E153",
+    "E154",
+    "E166",
+    "E167",
+    "E168",
+    "E169",
+    "E171"
+   ]
+  },
+  {
+   "rank": 6,
+   "id": "I06",
+   "industry": "MSME exporters",
+   "name": "Export refund and eBRC recovery agent",
+   "one_liner": "For MSME exporters: matches bank remittances to shipping bills through the DGFT eBRC API, files eBRCs in bulk, and chases stuck IGST, drawback and RoDTEP claims by reading the error codes and drafting fixes; priced per shipment or as a share of money recovered.",
+   "score": 73,
+   "scores": {
+    "Pain & money at stake": 4,
+    "Who buys & willingness to pay": 4,
+    "Sales cycle": 3,
+    "Integration effort": 4,
+    "Competition & white space": 2,
+    "Why now (incl. public rails)": 5,
+    "Newcomer success": 4,
+    "Need for change": 3
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E175",
+     "E193",
+     "E194"
+    ],
+    "Who buys & willingness to pay": [
+     "E185",
+     "E192"
+    ],
+    "Sales cycle": [
+     "E188"
+    ],
+    "Integration effort": [
+     "E180"
+    ],
+    "Competition & white space": [
+     "E185",
+     "E189"
+    ],
+    "Why now (incl. public rails)": [
+     "E175",
+     "E180"
+    ],
+    "Newcomer success": [
+     "E189"
+    ],
+    "Need for change": [
+     "E194"
+    ]
+   },
+   "why": "IGST refunds, drawback and RoDTEP get stuck on data mismatches, and missed RoDTEP must be claimed within a year (E193, E194). DGFT now offers an API for software to fetch bank remittances and self-certify eBRCs (E180), the same rail that already saved exporters over Rs 125 crore in certificate fees (E175).",
+   "risks": [
+    "A listed vendor already bundles eBRC filing and refund error detection at Rs 11,999 a month (E185); competition scored 2",
+    "Skydo and other payment players fold compliance into collections (E189)",
+    "No figure in the evidence for how much refund money is stuck per exporter"
+   ],
+   "evidence": [
+    "E175",
+    "E180",
+    "E185",
+    "E188",
+    "E189",
+    "E192",
+    "E193",
+    "E194"
+   ]
+  },
+  {
+   "rank": 7,
+   "id": "I07",
+   "industry": "MSME credit (lenders)",
+   "name": "AI credit memo for MSME lenders",
+   "one_liner": "For NBFCs and small banks lending to MSMEs: turns AA bank data, GST returns and ULI data into a first-draft underwriting note in minutes.",
+   "score": 72,
+   "scores": {
+    "Pain & money at stake": 4,
+    "Who buys & willingness to pay": 5,
+    "Sales cycle": 2,
+    "Integration effort": 3,
+    "Competition & white space": 2,
+    "Why now (incl. public rails)": 5,
+    "Newcomer success": 4,
+    "Need for change": 3
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E83",
+     "E90"
+    ],
+    "Who buys & willingness to pay": [
+     "E76",
+     "E77",
+     "E85"
+    ],
+    "Sales cycle": [
+     "E77",
+     "E89"
+    ],
+    "Integration effort": [
+     "E70"
+    ],
+    "Competition & white space": [
+     "E85",
+     "E86"
+    ],
+    "Why now (incl. public rails)": [
+     "E69",
+     "E71",
+     "E73"
+    ],
+    "Newcomer success": [
+     "E85"
+    ],
+    "Need for change": [
+     "E87"
+    ]
+   },
+   "why": "AA-enabled lending reached Rs 3.82 lakh crore in FY26 and ULI lets a lender connect once to many data sources (E70, E71), yet RBI is still reviewing delays in deciding small-business loans (E90). Lenders already pay for statement analysis and OCR, such as a Rs 3 crore Union Bank tender (E77), and only 27% of NBFCs use AI (E87).",
+   "risks": [
+    "Crowded: FinBox and Perfios already sell AI credit tools (E85, E86)",
+    "Bank tenders and RBI's draft model-risk rules mean long sales cycles (E77, E89)",
+    "Few buyers: 64 lenders on ULI (E69); higher ACV but slow deals (b2b-saas)"
+   ],
+   "evidence": [
+    "E69",
+    "E70",
+    "E71",
+    "E72",
+    "E73",
+    "E76",
+    "E77",
+    "E83",
+    "E84",
+    "E85",
+    "E86",
+    "E87",
+    "E88",
+    "E89",
+    "E90"
+   ]
+  },
+  {
+   "rank": 8,
+   "id": "I08",
+   "industry": "Jewellery",
+   "name": "Gold-loan assay and valuation copilot",
+   "one_liner": "For NBFC and small-bank gold-loan branches (and jewellers acting as valuers): turns photos, weight and purity readings into RBI-format assay e-certificates with IBJA-based value and LTV checks.",
+   "score": 71,
+   "scores": {
+    "Pain & money at stake": 4,
+    "Who buys & willingness to pay": 4,
+    "Sales cycle": 3,
+    "Integration effort": 3,
+    "Competition & white space": 2,
+    "Why now (incl. public rails)": 5,
+    "Newcomer success": 4,
+    "Need for change": 3
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E142",
+     "E163"
+    ],
+    "Who buys & willingness to pay": [
+     "E76",
+     "E77"
+    ],
+    "Sales cycle": [
+     "E165"
+    ],
+    "Integration effort": [
+     "E142"
+    ],
+    "Why now (incl. public rails)": [
+     "E142",
+     "E143"
+    ],
+    "Newcomer success": [
+     "E170"
+    ],
+    "Need for change": [
+     "E164",
+     "E170"
+    ]
+   },
+   "why": "RBI's consolidated gold-loan rules require an assay certificate with purity, weights, deductions and an image for every pledge, plus tiered LTV (E142, E143). The gold-loan market is Rs 18.6 trillion and NBFC gold loans grew 70% in a year (E163, E165), with growth spreading to UP, Delhi and Gujarat (E164).",
+   "risks": [
+    "No evidence on competing assay software (scored 2)",
+    "Lender sales are slower than shop sales; branch rollouts need head-office approval",
+    "Gold-loan fintechs moved to their own NBFC books (E170), so the buyer set may be concentrated"
+   ],
+   "evidence": [
+    "E76",
+    "E77",
+    "E142",
+    "E143",
+    "E163",
+    "E164",
+    "E165",
+    "E170"
+   ]
+  },
+  {
+   "rank": 9,
+   "id": "I09",
+   "industry": "CA & tax practices",
+   "name": "GST notice reply assistant",
+   "one_liner": "For CA firms: reads DRC-01C, ASMT-10 and other GST notices, pulls the matching records and drafts a reply citing recent ITC rulings, in English or the client's language.",
+   "score": 69,
+   "scores": {
+    "Pain & money at stake": 4,
+    "Who buys & willingness to pay": 3,
+    "Sales cycle": 4,
+    "Integration effort": 3,
+    "Competition & white space": 3,
+    "Why now (incl. public rails)": 4,
+    "Newcomer success": 3,
+    "Need for change": 3
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E37",
+     "E62"
+    ],
+    "Who buys & willingness to pay": [
+     "E53"
+    ],
+    "Sales cycle": [
+     "E45",
+     "E46"
+    ],
+    "Integration effort": [
+     "E61"
+    ],
+    "Competition & white space": [
+     "E55"
+    ],
+    "Why now (incl. public rails)": [
+     "E36",
+     "E62"
+    ],
+    "Newcomer success": [
+     "E47"
+    ],
+    "Need for change": [
+     "E58",
+     "E64"
+    ]
+   },
+   "why": "ITC is the most litigated number in GST, and supplier-recipient mismatches have driven tens of thousands of ASMT-10/DRC notices (E37, E62). IMS now ties ITC to accepted records (E36), and ITC rulings are discussed in regional-language press (E64).",
+   "risks": [
+    "Sovos-IRIS already sells notice and litigation modules (E55)",
+    "No evidence on what CAs pay for this alone; may be a feature of the IMS copilot",
+    "Drafting errors carry liability for the CA"
+   ],
+   "evidence": [
+    "E36",
+    "E37",
+    "E45",
+    "E46",
+    "E47",
+    "E53",
+    "E55",
+    "E58",
+    "E61",
+    "E62",
+    "E64"
+   ]
+  },
+  {
+   "rank": 10,
+   "id": "I10",
+   "industry": "Textiles",
+   "name": "Factory audit and passport pack",
+   "one_liner": "For garment exporters: keeps one evidence vault (wages, hours, safety, fibre and origin papers) and fills each brand's audit questionnaire, UFLPA chain-of-custody and future EU passport fields.",
+   "score": 67,
+   "scores": {
+    "Pain & money at stake": 4,
+    "Who buys & willingness to pay": 3,
+    "Sales cycle": 3,
+    "Integration effort": 3,
+    "Competition & white space": 3,
+    "Why now (incl. public rails)": 4,
+    "Newcomer success": 3,
+    "Need for change": 3
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E131",
+     "E132",
+     "E133"
+    ],
+    "Who buys & willingness to pay": [
+     "E133"
+    ],
+    "Sales cycle": [
+     "E184"
+    ],
+    "Integration effort": [
+     "E140"
+    ],
+    "Competition & white space": [
+     "E118",
+     "E140"
+    ],
+    "Why now (incl. public rails)": [
+     "E124",
+     "E135"
+    ],
+    "Newcomer success": [
+     "E127"
+    ],
+    "Need for change": [
+     "E131"
+    ]
+   },
+   "why": "A typical factory faces 3-5 social audits a year, 76% say at least one brand insists on its own audit, and the same documents are prepared again each time at an estimated USD 4,000-16,000 all-in per audit (E131, E132). UFLPA already bars goods with Xinjiang cotton from the US, and zero-duty EU access under the India-EU FTA shifts Tiruppur toward buyers who will ask for passport data (E124, E135, E116).",
+   "risks": [
+    "The EU passport delegated act is planned for Q4 2027, not live, so that half of the value is later (E115)",
+    "TrusTrace sells traceability to brands, who invite suppliers onto their own platforms (E140)",
+    "The all-in audit cost figure is low-confidence (E132), and Kosha.ai's small raise shows buyers decide on price, not traceability (E118)"
+   ],
+   "evidence": [
+    "E115",
+    "E116",
+    "E118",
+    "E124",
+    "E127",
+    "E131",
+    "E132",
+    "E133",
+    "E135",
+    "E140",
+    "E184"
+   ]
+  }
+ ],
+ "also_considered": [
+  {
+   "name": "Vernacular WhatsApp sales desk for jewellers",
+   "industry": "Jewellery",
+   "score": 67,
+   "reason_dropped": "Scored 67: Meta's free WhatsApp Business AI covers generic chat (E27) and the only result is one unaudited case (E158)."
+  },
+  {
+   "name": "PM-JAY claim-file builder",
+   "industry": "Tier-2 hospitals",
+   "score": 67,
+   "reason_dropped": "Scored 67: the money stuck is large (E96, E110) but much of it waits on state budgets (E98), Care.fi and 260 rivals are in the space (E104), and hospital evidence is thin (19 items)."
+  },
+  {
+   "name": "Job-worker payment chase agent",
+   "industry": "Textiles",
+   "score": 66,
+   "reason_dropped": "Scored 66: big money (E81, E138) but no evidence job workers pay for software, and no competitor or newcomer evidence (scored 2)."
+  },
+  {
+   "name": "Job-work challan and ITC-04 copilot",
+   "industry": "Textiles",
+   "score": 66,
+   "reason_dropped": "Scored 66: no rupee figure for the pain and textile ERPs already include job-work modules (E123, E141)."
+  },
+  {
+   "name": "Indian-language document AI API",
+   "industry": "Cross-industry",
+   "score": 64,
+   "reason_dropped": "Scored 64: the rail option, but Bhashini is free and Tally builds its own reader (E25, E49); no evidence software makers want to buy it."
+  },
+  {
+   "name": "E-invoice 30-day deadline guard",
+   "industry": "CA & tax practices",
+   "score": 63,
+   "reason_dropped": "Scored 63: a feature that e-invoice tools already cover (E53), with a small base of 8.56 lakh e-invoicing GSTINs (E41)."
+  },
+  {
+   "name": "Karigar gold-issue tracker",
+   "industry": "Jewellery",
+   "score": 63,
+   "reason_dropped": "Scored 63: real pain (E152, E155) but ERPs already sell jobwork modules (E154) and nothing new makes it timely."
+  },
+  {
+   "name": "Vernacular collections calls for lenders",
+   "industry": "MSME credit (lenders)",
+   "score": 62,
+   "reason_dropped": "Scored 62: high loan volume (E92) and cheap voice (E06) but no evidence on collection costs, budgets or competitors."
+  },
+  {
+   "name": "Hindi voice order agent on Marg",
+   "industry": "Pharma distribution",
+   "score": 62,
+   "reason_dropped": "Scored 62: Marg already sells AI ordering (E204, E213) and is on-prem with no API (E230); Fundly and Retailio crowd the space (E222, E225)."
+  },
+  {
+   "name": "CA-channel MSME loan referrals",
+   "industry": "CA & tax practices",
+   "score": 58,
+   "reason_dropped": "Scored 58: GSPs may not use GST data to sell financial products (E59) and no evidence CAs want this."
+  },
+  {
+   "name": "EPM-funded export readiness for clusters",
+   "industry": "MSME exporters",
+   "score": 58,
+   "reason_dropped": "Scored 58: depends on scheme money and a CBAM extension planned for 2028, not live (E173, E183)."
+  },
+  {
+   "name": "Model-risk files for lender AI",
+   "industry": "MSME credit (lenders)",
+   "score": 58,
+   "reason_dropped": "Scored 58: rules are still a draft (E89) and there is no evidence on budgets or competitors."
+  },
+  {
+   "name": "Chemist compliance co-pilot",
+   "industry": "Pharma distribution",
+   "score": 57,
+   "reason_dropped": "Scored 57: chemists pay little (E215) and keep paper registers without pressure to change (E218)."
+  },
+  {
+   "name": "NHCX onboarding for small hospitals",
+   "industry": "Tier-2 hospitals",
+   "score": 55,
+   "reason_dropped": "Scored 55: insurers are still testing and uptake is slow (E94); no evidence on willingness to pay."
+  },
+  {
+   "name": "Vernacular WhatsApp/voice sales agents for MSMEs",
+   "industry": "Cross-industry",
+   "score": null,
+   "reason_dropped": "Killed: Meta gives Business AI free inside WhatsApp Business in all Indian languages (E27)."
+  },
+  {
+   "name": "AI seller agent on ONDC",
+   "industry": "Cross-industry",
+   "score": null,
+   "reason_dropped": "No evidence: the ONDC dashboard was not fetched."
+  },
+  {
+   "name": "AI soundbox for kirana voice billing",
+   "industry": "Cross-industry",
+   "score": null,
+   "reason_dropped": "Needs hardware, which the brief rules out (the Paytm Soundbox pattern, E23)."
+  },
+  {
+   "name": "AI fibre verification for textiles",
+   "industry": "Textiles",
+   "score": null,
+   "reason_dropped": "Needs a scanner (hardware) and Kosha.ai raised only about Rs 2.5 crore because buyers decide on price (E117, E118)."
+  }
+ ]
+}

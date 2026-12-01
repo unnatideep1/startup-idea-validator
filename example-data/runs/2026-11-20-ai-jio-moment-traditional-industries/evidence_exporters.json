@@ -1,0 +1,472 @@
+{
+  "items": [
+    {
+      "id": "E172",
+      "claim": "Government has funded a Rs 25,060 crore, six-year Export Promotion Mission targeting MSMEs and first-time exporters.",
+      "source_id": "S132",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2199733",
+      "accessed": "2026-11-22",
+      "quote": "EPM will span six years with a total outlay of ₹25,060 crore covering FY 2025-26 to FY 2030-31.",
+      "confidence": "high",
+      "questions": [
+        "Q5",
+        "Q7"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Also: 'The Mission explicitly targets MSMEs, first-time exporters and labour-intensive value chains'"
+    },
+    {
+      "id": "E173",
+      "claim": "EPM's Niryat Disha sub-scheme funds compliance, certification and district-level capacity building via clusters and associations — a subsidy channel for compliance tools.",
+      "source_id": "S132",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2199733",
+      "accessed": "2026-11-22",
+      "quote": "support for export quality and compliance (testing, certification, audits) ... and capacity-building at clusters, associations and district-level facilitation cells.",
+      "confidence": "high",
+      "questions": [
+        "Q13",
+        "Q5"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Possible co-funding route for a product sold through EPCs/clusters"
+    },
+    {
+      "id": "E174",
+      "claim": "DGFT will run EPM end-to-end on a dedicated digital platform aligned with trade and customs systems, plus a Rs 20,000 cr expansion of credit guarantees.",
+      "source_id": "S132",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2199733",
+      "accessed": "2026-11-22",
+      "quote": "DGFT will act as the implementing agency, operating a dedicated digital platform for end-to-end processes , from application to approval to disbursal, aligned with trade and customs systems.",
+      "confidence": "high",
+      "questions": [
+        "Q12",
+        "Q7"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "CGSE: 'providing up to ₹20,000 crore in additional credit support for eligible exporters, including MSMEs.'"
+    },
+    {
+      "id": "E175",
+      "claim": "Before self-certified eBRC, each bank realisation certificate cost exporters Rs 500-1,500; the switch saved over Rs 125 crore — showing per-document compliance cost and that rails can collapse it.",
+      "source_id": "S133",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2057038",
+      "accessed": "2026-11-22",
+      "quote": "Previously costing between ₹500-₹1,500 per eBRC, this system now saves exporters over ₹125 crore",
+      "confidence": "high",
+      "questions": [
+        "Q1",
+        "Q7"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Government-claimed savings"
+    },
+    {
+      "id": "E176",
+      "claim": "Over 6 lakh IEC holders are connected on DGFT's Trade Connect platform.",
+      "source_id": "S133",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2057038",
+      "accessed": "2026-11-22",
+      "quote": "has connected over 6 lakh IEC holders, 185 Indian Mission officials, and over 600 Export Promotion Council members",
+      "confidence": "high",
+      "questions": [
+        "Q2"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "IEC holders include inactive and import-only firms; upper bound of addressable base"
+    },
+    {
+      "id": "E177",
+      "claim": "Exporting MSMEs tripled from 52,849 (2020-21) to 1,73,350 (2024-25), with MSME exports at Rs 12.39 lakh crore.",
+      "source_id": "S134",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2087361",
+      "accessed": "2026-11-22",
+      "quote": "The total number of exporting MSMEs in 2024-25 has also increased considerably from 52,849 in 2020-21 to 1,73,350 in 2024-25.",
+      "confidence": "high",
+      "questions": [
+        "Q2",
+        "Q6"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Udyam-registered exporters only; core buyer count ~1.7 lakh"
+    },
+    {
+      "id": "E178",
+      "claim": "MSMEs' share of India's merchandise exports rose to 48.55% in 2024-25 from 43.59% in 2022-23.",
+      "source_id": "S135",
+      "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/msme-share-in-indias-merchandise-exports-rises-to-48-55-in-2024-25-govt/129902979",
+      "accessed": "2026-11-22",
+      "quote": "The share of exports from micro, small and medium enterprises (MSMEs) in India’s total merchandise exports increased to 48.55 per cent in 2024–25.",
+      "confidence": "high",
+      "questions": [
+        "Q2",
+        "Q6"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "E179",
+      "claim": "DGFT issued 1,88,061 new IECs in FY2025-26 (vs 1,64,928 in FY2024-25): a large flow of new would-be exporters each year.",
+      "source_id": "S136",
+      "url": "https://content.dgft.gov.in/Website/dgftprod/d7fcfaa2-4fa2-450d-90f6-da9a0be197f4/Monthly%20MIS%20Report%20for%20the%20Month%20of%20April-2026.pdf",
+      "accessed": "2026-11-22",
+      "quote": "Total number of IEC issued 13648 164928 15232 188061",
+      "confidence": "high",
+      "questions": [
+        "Q2",
+        "Q6"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Table 1 columns: Mar-25, FY25, Mar-26, FY26. Text: 'increase of 11.6 % in issuance of IEC during March 2025-26'"
+    },
+    {
+      "id": "E180",
+      "claim": "DGFT eBRC now receives bank IRMs automatically and offers an API for ERP/accounting software to fetch IRMs and self-certify eBRCs — a usable rail for third-party products.",
+      "source_id": "S137",
+      "url": "https://content.dgft.gov.in/Website/dgftprod/8ad44712-e64d-4e0f-8ae7-47d6d86588fb/API%20Integration%20and%20Bulk%20Upload%20Facility%20for%20Self-Certification%20of%20eBRC%20Signed.pdf",
+      "accessed": "2026-11-22",
+      "quote": "The Application Programming Interface (API) integration provides exporters with the capability to interface their Enterprise Resource Planning (ERP), Accounting, or other software systems directly with the DGFT eBRC system in near real-time.",
+      "confidence": "high",
+      "questions": [
+        "Q12",
+        "Q7"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Trade Notice 12/2024-25 dated 14 Aug 2024; matching IRM to shipping bill/invoice is the manual step left"
+    },
+    {
+      "id": "E181",
+      "claim": "Certificates of Origin went mandatory-electronic via eCoO 2.0 from 1 Jan 2025; the platform processes 7,000+ eCoOs daily across 125 issuing agencies.",
+      "source_id": "S138",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2096786",
+      "accessed": "2026-11-22",
+      "quote": "The platform processes over 7,000 eCoOs daily, including both preferential and non-preferential certificates, connecting 125 issuing agencies",
+      "confidence": "high",
+      "questions": [
+        "Q12",
+        "Q5",
+        "Q2"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "~2.5 million CoOs/year implied; each needs data entry from invoice/packing list"
+    },
+    {
+      "id": "E182",
+      "claim": "India's exports to the US fell 28.5% between May and October 2025 after tariffs rose to 50%; labour-intensive textiles/garments fell ~32%.",
+      "source_id": "S139",
+      "url": "https://www.gtri.co.in/upload/flagshipreport/1768537926.pdf",
+      "accessed": "2026-11-22",
+      "quote": "India’s exports to the U.S. down 28.5% in five months—from $8.8 bn in May to $6.3 bn",
+      "confidence": "high",
+      "questions": [
+        "Q6",
+        "Q7"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Pushes MSMEs to new markets (EU/UK/UAE) with new CoO/FTA and compliance work"
+    },
+    {
+      "id": "E183",
+      "claim": "EU plans to extend CBAM to ~180 steel/aluminium-based manufactured products (engineering goods, auto parts, machinery) from Jan 2028, with stricter reporting and verification.",
+      "source_id": "S140",
+      "url": "https://www.gtri.co.in/upload/flagshipreport/1778050699.pdf",
+      "accessed": "2026-11-22",
+      "quote": "EU plans to charge CBAM tax on 180 new steel- and aluminium-based products from January 2028.",
+      "confidence": "medium",
+      "questions": [
+        "Q5",
+        "Q6",
+        "Q7"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Based on a draft EU Parliament committee report; not final law"
+    },
+    {
+      "id": "E184",
+      "claim": "Tirupur exports about Rs 15,000 cr of garments to the US (30% of its exports), and MSME units cut manpower after the 50% tariff; the cluster association is a visible channel.",
+      "source_id": "S141",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/impact-of-50-us-tariff-on-indian-textile-exports-tirupur-msmes-face-crisis/articleshow/124238360.cms",
+      "accessed": "2026-11-22",
+      "quote": "K M Subramanian, president of Tirupur Exporters’ Association, says the city exports ₹15,000cr worth of garments to the US, which is 30% of our overall exports.",
+      "confidence": "medium",
+      "questions": [
+        "Q6",
+        "Q13"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "E185",
+      "claim": "Exporter compliance SaaS lists at Rs 0 (5 shipments/month), Rs 4,999/month (25 shipments) and Rs 11,999/month (100 shipments, includes eBRC filed through DGFT and refund error detection).",
+      "source_id": "S142",
+      "url": "https://www.softwaresuggest.com/exportease",
+      "accessed": "2026-11-22",
+      "quote": "Growth ₹11,999 Per Month 100 shipments a month Bank remittance pack eBRC filed through DGFT Refund error detection, 10 users",
+      "confidence": "high",
+      "questions": [
+        "Q4",
+        "Q3"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Implies ~Rs 120-200 per shipment price point; WhatsApp notifications included in Starter"
+    },
+    {
+      "id": "E186",
+      "claim": "Incumbent export software is fragmented into document generators (e.g. Export EMS, used by 2,500+ companies), accounting tools (Tally, Zoho), freight platforms and trade ERPs.",
+      "source_id": "S143",
+      "url": "https://www.eximly.in/blog/best-export-documentation-software-india",
+      "accessed": "2026-11-22",
+      "quote": "Export EMS states it is used by over 2,500 companies across India, which makes it one of the more established names in this category.",
+      "confidence": "medium",
+      "questions": [
+        "Q3"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Vendor-authored; 2,500 vs ~1.7 lakh exporting MSMEs suggests low penetration"
+    },
+    {
+      "id": "E187",
+      "claim": "Exporters on Tally keep a parallel Excel stack for export documents, and re-keying the same figure causes LC discrepancies — the core manual pain and white space.",
+      "source_id": "S143",
+      "url": "https://www.eximly.in/blog/best-export-documentation-software-india",
+      "accessed": "2026-11-22",
+      "quote": "Most exporters using Tally keep a parallel Excel stack for exactly this reason.",
+      "confidence": "medium",
+      "questions": [
+        "Q1",
+        "Q8"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Also: 'A discrepancy on a documentary credit costs both a fee and a delay in getting paid, and it is almost always caused by the same figure being typed twice.'"
+    },
+    {
+      "id": "E188",
+      "claim": "An AI-native export compliance suite (Liquidmind: HSN classification, shipping bill vs invoice cross-check of 40+ fields, regulation Q&A) launched Nov 2026 and is courting CHAs and CAIT for MSME reach.",
+      "source_id": "S144",
+      "url": "https://www.liquidmind.ai/",
+      "accessed": "2026-11-22",
+      "quote": "Upload Shipping Bill and Invoice. TradeGuard cross-matches 40+ fields and flags the discrepancies that would cost you at customs.",
+      "confidence": "medium",
+      "questions": [
+        "Q3",
+        "Q9",
+        "Q10",
+        "Q13"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Early-stage; its 'half of documents have errors' stat cites an ADB report not checked. MSME channel: 'Actively engaging with CAIT ... Leading Customs House Agents'"
+    },
+    {
+      "id": "E189",
+      "claim": "Skydo (cross-border payments for exporters) raised $10M Series A, serves 30,000+ MSMEs/freelancers, and bundles compliance docs (FIRA) with collections — payments players are absorbing post-shipment compliance.",
+      "source_id": "S145",
+      "url": "https://www.asiabusinessoutlook.com/news/skydo-raises-10m-to-boost-indias-crossborder-payments-nwid-10842.html",
+      "accessed": "2026-11-22",
+      "quote": "The platform instantly generates compliance documents like FIRA, and provides a full suite of accounts receivable tools like invoicing, payment reminders and accounting integration.",
+      "confidence": "medium",
+      "questions": [
+        "Q9",
+        "Q11"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Also: 'subsequent documentation and compliance can extend into weeks and months.'"
+    },
+    {
+      "id": "E190",
+      "claim": "Exporters lose 3-7% of revenue to forex mark-ups and opaque fees, per Skydo.",
+      "source_id": "S145",
+      "url": "https://www.asiabusinessoutlook.com/news/skydo-raises-10m-to-boost-indias-crossborder-payments-nwid-10842.html",
+      "accessed": "2026-11-22",
+      "quote": "these exporters often lose 3-7% of their revenue to hidden forex mark-ups and opaque fees.",
+      "confidence": "low",
+      "questions": [
+        "Q1",
+        "Q11"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Vendor claim; shows money flows (take rate) sit in payments, not documents"
+    },
+    {
+      "id": "E191",
+      "claim": "An in-house export documentation executive costs about Rs 2.8-4.4 lakh a year (avg Rs 3.5 lakh, Rs 29k/month).",
+      "source_id": "S146",
+      "url": "https://www.ambitionbox.com/profile/executive-export-documentation-salary",
+      "accessed": "2026-11-22",
+      "quote": "The average salary for a Executive Export Documentation in India is ₹3.5 Lakhs per year (₹29k per month) with 1 year of experience.",
+      "confidence": "medium",
+      "questions": [
+        "Q4",
+        "Q1"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "'1 - 3 yrs ₹2.8 Lakhs per year ... 12+ years ₹4.4 Lakhs per year'"
+    },
+    {
+      "id": "E192",
+      "claim": "Exporters pay CHAs Rs 3,000-8,000 per export shipment, plus Rs 1,000-2,500 per shipping bill filing and Rs 500-1,500 per Certificate of Origin.",
+      "source_id": "S147",
+      "url": "https://www.shiftmycargo.com/blog/cha-agent-in-mumbai-fees-documents-how-to-choose",
+      "accessed": "2026-11-22",
+      "quote": "Basic CHA service fee (export): ₹3,000 to ₹8,000 per shipment ... Shipping Bill filing fee: ₹1,000 to ₹2,500 Certificate of Origin fee: ₹500 to ₹1,500",
+      "confidence": "medium",
+      "questions": [
+        "Q4",
+        "Q13"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Mumbai prices from one CHA; CHA is mandatory per the same page"
+    },
+    {
+      "id": "E193",
+      "claim": "IGST refunds, drawback and RoDTEP get stuck on data mismatches between GST returns, invoices and shipping bills (e.g. SB005 invalid invoice number from formatting differences).",
+      "source_id": "S148",
+      "url": "https://www.stavyx.com/guides/export-refund-stuck-sb005-igst-drawback-rodtep",
+      "accessed": "2026-11-22",
+      "quote": "Common examples include: EGM not filed Gateway EGM unavailable invoice number mismatch Shipping Bill details mismatch GSTIN mismatch",
+      "confidence": "medium",
+      "questions": [
+        "Q1",
+        "Q8",
+        "Q12"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "'Commercial invoice: INV/2026/148 Shipping Bill: INV/2026/148 GST filing: INV-2026-148' — classic reconciliation job for AI"
+    },
+    {
+      "id": "E194",
+      "claim": "Shipping bills are keyed by CHAs from the last job's template, so RoDTEP flags are missed; recovery needs a written application within one year of clearance.",
+      "source_id": "S149",
+      "url": "https://scriphouse.com/resources/forgot-to-claim-rodtep-shipping-bill-amendment",
+      "accessed": "2026-11-22",
+      "quote": "In practice the declaration is keyed by the CHA, usually from the template of the last job.",
+      "confidence": "medium",
+      "questions": [
+        "Q1",
+        "Q5",
+        "Q8",
+        "Q13"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Rule: Export Entry (Post export conversion...) Regulations, 2025, 'generally within one year of clearance'"
+    },
+    {
+      "id": "E195",
+      "claim": "A first-time Tirupur MSME exporter (Rs 6.4 lakh order) lost a vessel and 13 days because the bank AD-code letter named the wrong port — single-field document errors cause real delays.",
+      "source_id": "S150",
+      "url": "https://righttoinformation.wiki/practical-guides/ad-code-registration-port-icegate-stuck-exporter-checklist",
+      "accessed": "2026-11-22",
+      "quote": "Total avoidable delay: thirteen days, caused by one wrong word on one letter.",
+      "confidence": "low",
+      "questions": [
+        "Q1",
+        "Q8"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Illustrative case on a guide site; not independently verified"
+    },
+    {
+      "id": "E196",
+      "claim": "Export-import training is offered in Bengali, Marathi, Tamil and Telugu channels, and a Hindi 'Export Roadmap 2026' course exists — new exporters learn the process in Indian languages.",
+      "source_id": "S151",
+      "url": "https://www.youtube.com/@iiiemeximinstitute",
+      "accessed": "2026-11-22",
+      "quote": "iiiEM Bengali - রফতানি আমদানি শিখুন ... iiiEM Marathi ... iiiEM Tamil ... iiiEM Telugu",
+      "confidence": "low",
+      "questions": [
+        "Q14"
+      ],
+      "industries": [
+        "MSME exporters"
+      ],
+      "notes": "Sub-channels have small audiences (85-949 subscribers); documents themselves are in English"
+    }
+  ],
+  "dry_sources": [],
+  "idea_seeds": [
+    {
+      "idea": "AI 'export document co-pilot' on WhatsApp: exporter forwards PO/proforma; AI drafts invoice, packing list, eCoO data and shipping-bill checklist, cross-checks HSN, invoice number and GSTIN against GST data before the CHA files. Paid by MSME exporter per shipment (~Rs 150-300) or bundled by the CHA.",
+      "why": "Errors from re-keying and CHA templates lose refunds and sailings; CHAs charge Rs 3-8k/shipment and a clerk costs ~Rs 3.5 L/yr; eCoO is already electronic at 7,000/day.",
+      "evidence": [
+        "E187",
+        "E193",
+        "E194",
+        "E192",
+        "E191",
+        "E181"
+      ]
+    },
+    {
+      "idea": "Post-shipment 'money recovery' agent: auto-matches bank IRMs to shipping bills via the DGFT eBRC API, files eBRCs in bulk, and chases stuck IGST/drawback/RoDTEP claims (reads ICEGATE error codes, drafts amendment letters). Priced as a % of recovered refunds or per shipment; sold through CHAs and payment platforms.",
+      "why": "eBRC API and bulk upload now exist; refunds stall on mismatches; vendors already charge Rs 5-12k/month for this; RoDTEP misses are recoverable only within one year.",
+      "evidence": [
+        "E180",
+        "E175",
+        "E185",
+        "E193",
+        "E194",
+        "E189"
+      ]
+    },
+    {
+      "idea": "EPM-funded 'export readiness' layer for clusters: AI that handles market-switch compliance (new-market CoO/FTA rules, CBAM emissions data packs for engineering MSMEs) sold B2B2C via EPCs, cluster associations and DGFT district cells, co-funded by Niryat Disha.",
+      "why": "US tariffs push MSMEs to EU/new markets; CBAM expands to engineering goods in 2028; EPM funds compliance and cluster capacity-building with Rs 25,060 cr.",
+      "evidence": [
+        "E172",
+        "E173",
+        "E182",
+        "E183",
+        "E184",
+        "E178"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1007 @@
+{
+ "productive": [
+  {
+   "name": "Stanford HAI AI Index 2025: State of AI in 10 charts",
+   "url": "https://hai.stanford.edu/news/ai-index-2025-state-of-ai-in-10-charts",
+   "type": "Academic",
+   "evidence_count": 4
+  },
+  {
+   "name": "Tally Solutions: The hidden cost of manual work in GST compliance for CA practices",
+   "url": "https://tallysolutions.com/smart-moves/expert-insights/the-hidden-cost-of-manual-work-in-gst-compliance-for-ca-practices/",
+   "type": "Competitors & pricing",
+   "evidence_count": 4
+  },
+  {
+   "name": "Paytm (One97) Annual Report FY2025-26",
+   "url": "https://paytm.com/document/ir/agm/fy/2025-26/Paytm_Annual_Report_2026.pdf",
+   "type": "Public data / filings",
+   "evidence_count": 3
+  },
+  {
+   "name": "Meta: Business AI on WhatsApp for small businesses in India (May 2026)",
+   "url": "https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/",
+   "type": "Competitors & pricing",
+   "evidence_count": 3
+  },
+  {
+   "name": "GST Portal: GST statistics (returns filed, taxpayers)",
+   "url": "https://www.gst.gov.in/download/gststatistics",
+   "type": "Public data / filings",
+   "evidence_count": 3
+  },
+  {
+   "name": "ICAI 76th Annual Report 2024-25 (PDF)",
+   "url": "https://resource.cdn.icai.org/8747476th-annual-report-icai.pdf",
+   "type": "Industry body",
+   "evidence_count": 3
+  },
+  {
+   "name": "RBI (Digital Lending) Directions, 2025",
+   "url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12848",
+   "type": "Government / regulatory",
+   "evidence_count": 3
+  },
+  {
+   "name": "Hodo HIS blog: ABDM and PM-JAY review - what 100-bed hospitals must fix",
+   "url": "https://hodo.in/post-abdm-pm-jay-review-what-100-bed-hospitals-must-fix-now",
+   "type": "Competitors & pricing",
+   "evidence_count": 3
+  },
+  {
+   "name": "BIS Papers No 152: Faster digital payments, incl. 'The organisation of digital payments in India - lessons from UPI'",
+   "url": "https://www.bis.org/publications/paper-152-faster-digital-payments-global-and-regional-perspectives",
+   "type": "Academic",
+   "evidence_count": 3
+  },
+  {
+   "name": "PIB (Ministry of Finance): MDR on UPI P2M transactions",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2310586",
+   "type": "Government / regulatory",
+   "evidence_count": 3
+  },
+  {
+   "name": "Textile Insights: Tiruppur knitwear exports FY25",
+   "url": "https://textileinsights.in/tiruppur-knitwear-exports-surge-20-to-rs-40000-cr-in-fy25/",
+   "type": "industry press (quotes TEA, AEPC)",
+   "evidence_count": 3
+  },
+  {
+   "name": "RBI Master Directions - lending against gold and silver collateral",
+   "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12859",
+   "type": "government/regulatory",
+   "evidence_count": 3
+  },
+  {
+   "name": "PIB Backgrounder: Export Promotion Mission (6 Dec 2025)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2199733",
+   "type": "government/regulatory",
+   "evidence_count": 3
+  },
+  {
+   "name": "Entrepreneur India - Jashvik commits Rs 400 cr+ to Marg ERP",
+   "url": "https://india.entrepreneur.com/news-and-trends/jashvik-capital-commits-over-inr-400-cr-to-marg-erp-for/495344",
+   "type": "funding news",
+   "evidence_count": 3
+  },
+  {
+   "name": "Sarvam AI API pricing",
+   "url": "https://www.sarvam.ai/api-pricing",
+   "type": "Competitors & pricing",
+   "evidence_count": 2
+  },
+  {
+   "name": "PIB: IndiaAI Mission common compute at under Rs 100 per GPU-hour",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2097709",
+   "type": "Government / regulatory",
+   "evidence_count": 2
+  },
+  {
+   "name": "Bhashini (National Language Translation Mission)",
+   "url": "https://bhashini.gov.in/",
+   "type": "Public rails / platforms",
+   "evidence_count": 2
+  },
+  {
+   "name": "SEBI: Pine Labs Limited prospectus (Nov 2025)",
+   "url": "https://www.sebi.gov.in/filings/public-issues/nov-2025/pine-labs-limited-prospectus_97725.html",
+   "type": "Public data / filings",
+   "evidence_count": 2
+  },
+  {
+   "name": "GST Portal: Invoice Management System (IMS) FAQ",
+   "url": "https://tutorial.gst.gov.in/userguide/returns/FAQ_IMS_Dashboard.htm",
+   "type": "Government / regulatory",
+   "evidence_count": 2
+  },
+  {
+   "name": "Vyapar TaxOne (formerly Suvit) pricing page",
+   "url": "https://taxone.vyapar.com/pricing",
+   "type": "Competitors & pricing",
+   "evidence_count": 2
+  },
+  {
+   "name": "TallyandGST: AI in Tally ('Docs by Ira', TallyPrime 7.1)",
+   "url": "https://tallyandgst.in/blog/ai-in-tally/",
+   "type": "Trade media",
+   "evidence_count": 2
+  },
+  {
+   "name": "Inc42: Vyapar acquires Suvit (Nov 2025)",
+   "url": "https://inc42.com/buzz/vyapar-acquires-suvit-to-boost-ai-led-accounting-automation-for-msmes/",
+   "type": "Funding news & databases",
+   "evidence_count": 2
+  },
+  {
+   "name": "BusinessLine: 64 lenders live on Unified Lending Interface (RBI)",
+   "url": "https://www.thehindubusinessline.com/money-and-banking/64-lenders-are-now-live-on-unified-lending-interface-platform-rbi-says/article70449875.ece",
+   "type": "Trade media",
+   "evidence_count": 2
+  },
+  {
+   "name": "Sahamati & CRIF: Consent to Credit - AA impact report (Samvaad 2026)",
+   "url": "https://sahamati.org.in/samvaad2026-consent-to-credit-aa-impact-report-by-sahamati-crif/",
+   "type": "Industry body",
+   "evidence_count": 2
+  },
+  {
+   "name": "SIDBI-TransUnion CIBIL MSME Pulse (May 2025)",
+   "url": "https://www.sidbi.in/head/uploads/msmepluse_documents/MSME_Pulse_Report_May_2025_Digital_Version_compressed.pdf",
+   "type": "Public data / filings",
+   "evidence_count": 2
+  },
+  {
+   "name": "Care.fi (hospital revenue-cycle and claims platform)",
+   "url": "https://carefi.in/",
+   "type": "Competitors & pricing",
+   "evidence_count": 2
+  },
+  {
+   "name": "Dainik Bhaskar (Hindi): Haryana private hospitals strike over Rs 1,200 crore Ayushman dues",
+   "url": "https://www.bhaskar.com/g/local/haryana/hisar/news/haryana-ayushman-bharat-hospitals-strike-payment-protest-hisar-138895264.html",
+   "type": "Customer voice",
+   "evidence_count": 2
+  },
+  {
+   "name": "Medical Dialogues: AHPI seeks 1% interest on delayed Ayushman Bharat payments",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/ayushman-bharat-faces-setback-in-delhi-ahpi-seeks-1-per-cent-interest-for-payment-delays-151053",
+   "type": "Trade media",
+   "evidence_count": 2
+  },
+  {
+   "name": "GSTN: Eligibility criteria for GST Suvidha Providers (GSP) 5.0",
+   "url": "https://gstn.org.in/assets/mainDashboard/Pdf/eligibility-batch-5.pdf",
+   "type": "Government / regulatory",
+   "evidence_count": 2
+  },
+  {
+   "name": "RBI: FREE-AI Committee report (Framework for Responsible and Ethical Enablement of AI)",
+   "url": "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306",
+   "type": "Government / regulatory",
+   "evidence_count": 2
+  },
+  {
+   "name": "KNO: Rs 601 cr Ayushman Bharat claims pending in J&K (by public/private hospital)",
+   "url": "https://www.kashmirnewsobserver.com/top-stories/rs-601-cr-ayushman-bharat-claims-pending-in-jandk-health-department-tells-assembly-panel-kno-209125",
+   "type": "Trade media",
+   "evidence_count": 2
+  },
+  {
+   "name": "Marathe et al., BMC Health Services Research 2025: private hospitals in PM-JAY/MJPJAY, Maharashtra",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11912764/",
+   "type": "Academic",
+   "evidence_count": 2
+  },
+  {
+   "name": "LocalCircles: GST small-business survey",
+   "url": "https://www.localcircles.com/a/press/page/gst-small-business-survey",
+   "type": "Demand signals",
+   "evidence_count": 2
+  },
+  {
+   "name": "CAclubindia: GSTR-2B mismatch and ITC protection - the complete 2026 playbook",
+   "url": "https://www.caclubindia.com/articles/gstr2b-mismatch-and-itc-protection-the-complete-2026-playbook-55807.asp",
+   "type": "Trade media",
+   "evidence_count": 2
+  },
+  {
+   "name": "Lokmat (Marathi): Rs 108 crore arrears under Mahatma Phule scheme in Kolhapur",
+   "url": "https://www.lokmat.com/kolhapur/rs-108-crore-in-arrears-under-the-mahatma-phule-scheme-in-kolhapur-district-a746/",
+   "type": "Trade media",
+   "evidence_count": 2
+  },
+  {
+   "name": "Divya Bhaskar (Gujarati): 57th GST Council meeting - relief and ITC disputes",
+   "url": "https://www.divyabhaskar.co.in/business/news/gst-council-meeting-relief-delivery-tax-arrest-powers-business-india-139290403.html",
+   "type": "Trade media",
+   "evidence_count": 2
+  },
+  {
+   "name": "European Commission: Digital Product Passport - textile apparel",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+   "type": "government / regulatory (EU)",
+   "evidence_count": 2
+  },
+  {
+   "name": "YourStory: Kosha.ai textile traceability profile",
+   "url": "https://yourstory.com/2025/12/this-startup-is-bringing-clarity-to-indias-textile-supply-chain",
+   "type": "funding & newcomers",
+   "evidence_count": 2
+  },
+  {
+   "name": "AprilTax (CA, Surat): Section 43B(h) MSME 45-day rule",
+   "url": "https://getapril.in/blog/section-43b-h-msme-payment-45-days",
+   "type": "regulatory explainer (CA)",
+   "evidence_count": 2
+  },
+  {
+   "name": "Wizix: Textile ERP software price in India (Surat)",
+   "url": "https://wizix.in/blog/textile-erp-software-price-india/",
+   "type": "competitor pricing",
+   "evidence_count": 2
+  },
+  {
+   "name": "Terra Insight: ITC-04 quarterly reconciliation for textile job work",
+   "url": "https://www.terra-insight.com/insights/itc-04-quarterly-return-textile-job-work-reconciliation/",
+   "type": "practitioner how-to (vendor)",
+   "evidence_count": 2
+  },
+  {
+   "name": "Economic Times: Groyyo raises $9.3M",
+   "url": "https://economictimes.indiatimes.com/tech/funding/manufacturing-automation-platform-groyyo-raises-9-3-million-led-by-cornerstone-ventures/articleshow/132443199.cms",
+   "type": "funding & newcomers",
+   "evidence_count": 2
+  },
+  {
+   "name": "Apparel-Merchandising: Spider net of certifications and audits",
+   "url": "https://www.apparel-merchandising.com/2026/07/the-spider-net-of-certifications-and.html",
+   "type": "customer voice / practitioner blog",
+   "evidence_count": 2
+  },
+  {
+   "name": "Dinamalar (Tamil): Tiruppur job-work firms await dues before Diwali",
+   "url": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/job-firms-expect-to-clear-dues-before-diwali/4353452",
+   "type": "local-language press",
+   "evidence_count": 2
+  },
+  {
+   "name": "Bhaskar English - CAG report on BIS hallmarking inspection lapse",
+   "url": "https://www.bhaskarenglish.in/national/news/cag-report-bis-hallmarked-gold-purity-inspection-lapse-139701033.html",
+   "type": "local-language press / audit",
+   "evidence_count": 2
+  },
+  {
+   "name": "CaratOS guide - jewellery stock management and HUID",
+   "url": "https://caratos.co.in/guides/jewellery-stock-management-huid/",
+   "type": "competitor / compliance guide",
+   "evidence_count": 2
+  },
+  {
+   "name": "GehnaERP vs Marg ERP 2026 comparison",
+   "url": "https://www.gehnaerp.com/resources/blog/gehnaerp-vs-marg-erp-2026-which-jewellery-software-fits-your-shop",
+   "type": "competitor & pricing",
+   "evidence_count": 2
+  },
+  {
+   "name": "Karigar ERP homepage and pricing page",
+   "url": "https://karigarerp.in/pricing",
+   "type": "competitor & pricing",
+   "evidence_count": 2
+  },
+  {
+   "name": "ERIONT - jewellery manufacturing software (Jaipur)",
+   "url": "https://eriont.com/jewellery-software/manufacturing/",
+   "type": "competitor & pricing",
+   "evidence_count": 2
+  },
+  {
+   "name": "JewelKhata - Best jewellery software in India 2026 (5 apps compared)",
+   "url": "https://jewelkhata.app/blog/best-jewellery-software-india-2026",
+   "type": "competitor review / customer voice proxy",
+   "evidence_count": 2
+  },
+  {
+   "name": "Fortiv Solutions case study - AI-native jewellery retail OS",
+   "url": "https://fortivsolutions.in/case-studies/ai-native-jewellery-retail-os",
+   "type": "competitor / AI case study",
+   "evidence_count": 2
+  },
+  {
+   "name": "Kotak MF blog - India gold loan market 2026 (citing Motilal Oswal, TransUnion CIBIL)",
+   "url": "https://www.kotakmf.com/Information/blogs/india-gold-loan-market-growth-rbi-rules",
+   "type": "demand signal / market data",
+   "evidence_count": 2
+  },
+  {
+   "name": "SRF Capital Studio - cash for gold business white paper",
+   "url": "https://srfcapital.studio/resources/articles/cash-for-gold-business",
+   "type": "industry analysis",
+   "evidence_count": 2
+  },
+  {
+   "name": "PIB: Department of Commerce first-100-days (eBRC, Trade Connect)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2057038",
+   "type": "government/regulatory",
+   "evidence_count": 2
+  },
+  {
+   "name": "Eximly: Best export documentation software India 2026 buyer's guide",
+   "url": "https://www.eximly.in/blog/best-export-documentation-software-india",
+   "type": "competitor / market map",
+   "evidence_count": 2
+  },
+  {
+   "name": "Asia Business Outlook: Skydo raises $10M Series A",
+   "url": "https://www.asiabusinessoutlook.com/news/skydo-raises-10m-to-boost-indias-crossborder-payments-nwid-10842.html",
+   "type": "funding news",
+   "evidence_count": 2
+  },
+  {
+   "name": "Pharmabiz - AIOCD mandates 'MRP minus 25%' for LBE claims",
+   "url": "https://www.pharmabiz.com/ArticleDetails.aspx?aid=182863&sid=1",
+   "type": "trade press",
+   "evidence_count": 2
+  },
+  {
+   "name": "Pharmabiz - Abbott to review zero-value credit notes",
+   "url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=186692&sid=2",
+   "type": "trade press",
+   "evidence_count": 2
+  },
+  {
+   "name": "Marg ERP - Pharma distribution software page",
+   "url": "https://margcompusoft.com/pharma-software.html",
+   "type": "competitor product page",
+   "evidence_count": 2
+  },
+  {
+   "name": "RAPS - India expands mandatory QR codes for traceability",
+   "url": "https://www.raps.org/resource/asia-pacific-roundup-india-expands-mandatory-use-of-qr-codes-for-traceability-starts-phased-transition.html",
+   "type": "regulatory news",
+   "evidence_count": 2
+  },
+  {
+   "name": "ShelfLifePro - Schedule H1 digital register",
+   "url": "https://shelflifepro.in/blog/schedule-h1-digital-register-pharmacy-compliance",
+   "type": "vendor blog / customer voice",
+   "evidence_count": 2
+  },
+  {
+   "name": "Software Advice - MARG ERP 9+ reviews",
+   "url": "https://www.softwareadvice.com/erp/marg-erp-9-plus-profile/reviews/",
+   "type": "customer reviews",
+   "evidence_count": 2
+  },
+  {
+   "name": "BestStartup - Fundly.ai $4M pre-Series A",
+   "url": "https://beststartup.in/fundly-ai-4-million-pre-series-a-pharma-india-2026/",
+   "type": "funding news",
+   "evidence_count": 2
+  },
+  {
+   "name": "RichAutomate - Marg ERP WhatsApp integration guide 2026",
+   "url": "https://richautomate.in/blog/marg-erp-whatsapp-integration-india-2026-setup-guide",
+   "type": "integrator blog / workaround",
+   "evidence_count": 2
+  },
+  {
+   "name": "NPCI UPI product statistics",
+   "url": "https://www.npci.org.in/what-we-do/upi/product-statistics",
+   "type": "Public rails / platforms",
+   "evidence_count": 1
+  },
+  {
+   "name": "Inc42: Razorpay financials",
+   "url": "https://inc42.com/company/razorpay/financials/",
+   "type": "Funding news & databases",
+   "evidence_count": 1
+  },
+  {
+   "name": "GSTN e-Invoice advisory: 30-day reporting limit for AATO Rs 10 crore+",
+   "url": "https://einvoice1.gst.gov.in/Documents/advisory270325.pdf",
+   "type": "Government / regulatory",
+   "evidence_count": 1
+  },
+  {
+   "name": "TallyPrime buy page (Silver/Gold, rental and lifetime)",
+   "url": "https://tallysolutions.com/buy-tally/",
+   "type": "Competitors & pricing",
+   "evidence_count": 1
+  },
+  {
+   "name": "CAclubindia forum: IMS threads (e.g. 'GST invoices: is no action acceptance in IMS?')",
+   "url": "https://www.caclubindia.com/forum/gst-invoices-no-action-ims-612491.asp",
+   "type": "Customer voice",
+   "evidence_count": 1
+  },
+  {
+   "name": "CA Guruji Classes (Hindi YouTube): IMS offline tool / GSTR-2B reconciliation",
+   "url": "https://www.youtube.com/watch?v=8wqwJSV-0kc",
+   "type": "Customer voice",
+   "evidence_count": 1
+  },
+  {
+   "name": "MSME Ministry gazette: companies above Rs 250 crore turnover must onboard TReDS",
+   "url": "https://egazette.gov.in/WriteReadData/2024/258523.pdf",
+   "type": "Government / regulatory",
+   "evidence_count": 1
+  },
+  {
+   "name": "Outlook Business: RXIL TReDS crosses Rs 2 lakh crore MSME invoice financing",
+   "url": "https://www.outlookbusiness.com/industry/rxil-msme-invoice-financing-2lakh-crore-fy25",
+   "type": "Trade media",
+   "evidence_count": 1
+  },
+  {
+   "name": "MSME Samadhaan (delayed payment monitoring portal)",
+   "url": "https://samadhaan.msme.gov.in/",
+   "type": "Public data / filings",
+   "evidence_count": 1
+  },
+  {
+   "name": "Rajya Sabha unstarred question AU2660 (Ministry of MSME): delayed payment cases",
+   "url": "https://www.sansad.in/getFile/annex/270/AU2660_oijwWV.pdf?source=pqars",
+   "type": "Government / regulatory",
+   "evidence_count": 1
+  },
+  {
+   "name": "Economic Times: FinBox raises $40M for AI credit infrastructure (Sep 2025)",
+   "url": "https://economictimes.indiatimes.com/tech/funding/digital-credit-infra-startup-finbox-raises-40-million-from-westbridge-capital-others/articleshow/123935989.cms",
+   "type": "Funding news & databases",
+   "evidence_count": 1
+  },
+  {
+   "name": "Perfios (product pages: Insights, OneCAM, FIN360)",
+   "url": "https://www.perfios.com/",
+   "type": "Competitors & pricing",
+   "evidence_count": 1
+  },
+  {
+   "name": "IIFL Finance (Hindi): Account Aggregator framework for business loans",
+   "url": "https://www.iifl.com/hi/blogs/business-loan/account-aggregator-framework-business-loans",
+   "type": "Trade media",
+   "evidence_count": 1
+  },
+  {
+   "name": "FACE: Digital Personal Loans report (Q1 FY26)",
+   "url": "https://faceofindia.org/wp-content/uploads/2025/10/Digital-Personal-Loans-Jun-2025.pdf",
+   "type": "Industry body",
+   "evidence_count": 1
+  },
+  {
+   "name": "Moneycontrol: Limited uptake hobbles NHCX",
+   "url": "https://www.moneycontrol.com/banking/limited-uptake-hobbles-ambition-for-india-s-national-health-claims-exchange-article-13689719.html",
+   "type": "Trade media",
+   "evidence_count": 1
+  },
+  {
+   "name": "Tracxn: Care.fi profile",
+   "url": "https://tracxn.com/d/companies/carefi/__N0TccpU1oq-m0rvhPcxS7AwblKqZi7hSRJxdAFlJS9M",
+   "type": "Funding news & databases",
+   "evidence_count": 1
+  },
+  {
+   "name": "Masters India GST software",
+   "url": "https://www.mastersindia.co/gst-software/",
+   "type": "Competitors & pricing",
+   "evidence_count": 1
+  },
+  {
+   "name": "Sovos press release: acquisition of IRIS APAC tax-technology business (IRIS GST)",
+   "url": "https://sovos.com/press-releases/sovos-expands-global-einvoicing-and-tax-compliance-coverage-with-acquisition-of-iris-apac-tax-technology-business/",
+   "type": "Competitors & pricing",
+   "evidence_count": 1
+  },
+  {
+   "name": "Zoho Books India pricing",
+   "url": "https://www.zoho.com/in/books/pricing/",
+   "type": "Competitors & pricing",
+   "evidence_count": 1
+  },
+  {
+   "name": "SoftwaresForCA: Clear GST vs Masters India comparison",
+   "url": "https://softwaresforca.com/compare/clear-gst-vs-masters-india",
+   "type": "Competitors & pricing",
+   "evidence_count": 1
+  },
+  {
+   "name": "GST developer API portal",
+   "url": "https://developer.gst.gov.in/apiportal/",
+   "type": "Public rails / platforms",
+   "evidence_count": 1
+  },
+  {
+   "name": "PIB: Government notifies DPDP Rules, 2025",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190014",
+   "type": "Government / regulatory",
+   "evidence_count": 1
+  },
+  {
+   "name": "RBI: draft Guidance on Regulatory Principles for Model Risk Management",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63006",
+   "type": "Government / regulatory",
+   "evidence_count": 1
+  },
+  {
+   "name": "Union Bank of India RFP: additional vendor for bank-statement analysis and OCR (Tender ID 2024_UBoI_768377_1)",
+   "url": "https://eprocure.gov.in/epublish/app?component=%24DirectLink&page=FrontEndViewTender&service=direct&sp=Smp%2FtdcndL4ZnEkh%2FXA48Rg%3D%3D",
+   "type": "Public data / filings",
+   "evidence_count": 1
+  },
+  {
+   "name": "UIIC RFP: Account Aggregator technology service provider",
+   "url": "https://uiic.co.in/web/rfp-selection-technology-service-provider-tsp-supply-implementation-customization-integration-and",
+   "type": "Public data / filings",
+   "evidence_count": 1
+  },
+  {
+   "name": "Business Standard: Account aggregator network gets a rate card; tech middlemen cut out",
+   "url": "https://www.business-standard.com/industry/banking/account-aggregator-network-gets-a-rate-card-tech-middlemen-cut-out-126101201021_1.html",
+   "type": "Trade media",
+   "evidence_count": 1
+  },
+  {
+   "name": "Elets BFSI: Sahamati defers AA fee model to 1 December 2026",
+   "url": "https://bfsi.eletsonline.com/sahamati-defers-account-aggregator-pricing-model-december-1-fiu-fip-fees/",
+   "type": "Trade media",
+   "evidence_count": 1
+  },
+  {
+   "name": "CASParser: Account Aggregator pricing 2026",
+   "url": "https://casparser.in/blog/account-aggregator-pricing-2026/",
+   "type": "Competitors & pricing",
+   "evidence_count": 1
+  },
+  {
+   "name": "Precisa: bank-statement analysis pricing in India",
+   "url": "https://precisa.in/blog/bank-statement-analysis-pricing-india/",
+   "type": "Competitors & pricing",
+   "evidence_count": 1
+  },
+  {
+   "name": "Lok Sabha unstarred question AU1210: AB PM-JAY claims and empanelment",
+   "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU1210_CaCGNZ.pdf?source=pqals",
+   "type": "Government / regulatory",
+   "evidence_count": 1
+  },
+  {
+   "name": "PIB: Taxation and Other Laws (Amendment) Bill 2026 amending PSS Act s.10A",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2296594",
+   "type": "Government / regulatory",
+   "evidence_count": 1
+  },
+  {
+   "name": "The Hindu: NPCI introduces 0.4% MDR on UPI payments above Rs 2,000",
+   "url": "https://www.thehindu.com/business/npci-introduces-04-percent-mdr-charge-on-upi-payments-above-rs-2000-exempts-small-merchants-person-to-person-transfers/article71468913.ece",
+   "type": "Trade media",
+   "evidence_count": 1
+  },
+  {
+   "name": "Lokmat (Marathi): Mahatma Jyotiba Phule health scheme arrears of Rs 647 crore",
+   "url": "https://www.lokmat.com/maharashtra/mahatma-jyotiba-phule-health-scheme-has-arrears-of-rs-647-crore-a-a746/",
+   "type": "Trade media",
+   "evidence_count": 1
+  },
+  {
+   "name": "Gujarat Samachar (Gujarati): GST tribunal ruling allowing ITC on showroom interiors",
+   "url": "https://www.gujaratsamachar.com/news/business-plus/details-of-gst-tribunals-verdict-allowing-input-tax-credit-on-showroom-decoration-and-interior-carpentry-work-51908616962",
+   "type": "Trade media",
+   "evidence_count": 1
+  },
+  {
+   "name": "Amar Ujala (Hindi): RBI asks banks to explain delays in loans to small industries",
+   "url": "https://www.amarujala.com/jammu/business-news-jammu-news-c-10-jam1024-1060618-2026-11-11",
+   "type": "Trade media",
+   "evidence_count": 1
+  },
+  {
+   "name": "Vastra ERP pricing page",
+   "url": "https://vastraerp.com/pricing",
+   "type": "competitor pricing",
+   "evidence_count": 1
+  },
+  {
+   "name": "US CBP: UFLPA enforcement statistics",
+   "url": "https://www.cbp.gov/newsroom/stats/trade/uyghur-forced-labor-prevention-act-enforcement-statistics",
+   "type": "government / regulatory (US)",
+   "evidence_count": 1
+  },
+  {
+   "name": "UN ESCAP/ILO/UN Women: Migrant women garment workers in Tiruppur",
+   "url": "https://repository.unescap.org/items/2afa26c3-33d7-4cb1-bf0f-85229b23bb84",
+   "type": "academic / multilateral",
+   "evidence_count": 1
+  },
+  {
+   "name": "BusinessLine: Bhashini 22 languages, 20M requests/day",
+   "url": "https://www.thehindubusinessline.com/news/bhashini-eyes-100-language-translation-accuracy-expand-languages-list/article70098988.ece",
+   "type": "public rails",
+   "evidence_count": 1
+  },
+  {
+   "name": "Asia Sourcing: Factory audit India pricing",
+   "url": "https://asiasourcing.co.in/services/factory-audit-india",
+   "type": "competitor pricing (outsourced service)",
+   "evidence_count": 1
+  },
+  {
+   "name": "BusinessLine: US tariffs choke orders for Indian textile exporters",
+   "url": "https://www.thehindubusinessline.com/companies/punitive-us-tariffs-choke-orders-squeeze-margins-and-force-production-cuts-for-indian-textile-exporters/article70402455.ece",
+   "type": "news (quotes AEPC, exporters)",
+   "evidence_count": 1
+  },
+  {
+   "name": "New Indian Express: India-EU FTA to expand market for textile exporters",
+   "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Jan/26/india-eu-fta-to-expand-market-for-textile-and-apparel-exporters",
+   "type": "news (quotes TEA, AEPC)",
+   "evidence_count": 1
+  },
+  {
+   "name": "Times of India: FOSTTA polls (Surat traders body)",
+   "url": "https://timesofindia.indiatimes.com/city/surat/fostta-polls-on-june-20-to-decide-leadership-of-surat-textile-traders/articleshow/131428302.cms",
+   "type": "news / association",
+   "evidence_count": 1
+  },
+  {
+   "name": "Rabi Agrawal & Associates: GST IMS practical guide",
+   "url": "https://www.rabiagrawalassociates.com/blog/gst-invoice-management-system-ims-accept-reject-pending-credit-notes",
+   "type": "regulatory explainer (CA)",
+   "evidence_count": 1
+  },
+  {
+   "name": "TrusTrace (about + home)",
+   "url": "https://trustrace.com/about-us",
+   "type": "competitor",
+   "evidence_count": 1
+  },
+  {
+   "name": "ZipDo: Top 10 textile billing software 2026",
+   "url": "https://zipdo.co/best/textile-billing-software/",
+   "type": "customer voice proxy (review listicle)",
+   "evidence_count": 1
+  },
+  {
+   "name": "Bhaskar Digital - CAG flags BIS lapses (English desk of Dainik Bhaskar)",
+   "url": "https://english.bhaskardigital.com/hallmarked-gold-purity-under-scanner-cag-flags-bis-lapses-81-of-jewellers-missed-inspection-in-2024-25/",
+   "type": "local-language press / audit",
+   "evidence_count": 1
+  },
+  {
+   "name": "JewelMaker.ai homepage",
+   "url": "https://jewelmaker.ai/",
+   "type": "competitor",
+   "evidence_count": 1
+  },
+  {
+   "name": "Orozone Jewel News - Aurevia AI design-to-CAD",
+   "url": "https://www.orozonejewelnews.in/article?slug=aurevia-targets-jewellery-s-design-to-cad-bottleneck-with-ai-powered-workflow",
+   "type": "trade press / newcomer",
+   "evidence_count": 1
+  },
+  {
+   "name": "IBEF - Gems and Jewellery Industry in India",
+   "url": "https://www.ibef.org/industry/gems-jewellery-india",
+   "type": "government-affiliated industry data",
+   "evidence_count": 1
+  },
+  {
+   "name": "ETBFSI - NBFC gold loan portfolio up 69.9% (RBI data)",
+   "url": "https://bfsi.economictimes.indiatimes.com/articles/nbfc-gold-loan-portfolio-rises-699-yoy-to-33-lakh-crore-by-may-2026-rbi-report/132239216",
+   "type": "news / RBI data",
+   "evidence_count": 1
+  },
+  {
+   "name": "The Hindu BusinessLine - Old gold finds new life",
+   "url": "https://www.thehindubusinessline.com/markets/gold/old-gold-finds-new-life-as-prices-hit-record-highs/article69545316.ece",
+   "type": "news / customer & retailer voice",
+   "evidence_count": 1
+  },
+  {
+   "name": "Entrackr - GIVA raises $100M+",
+   "url": "https://entrackr.com/news/giva-raises-over-100-mn-in-funding-round-led-by-multiples-pe-12779542",
+   "type": "funding news",
+   "evidence_count": 1
+  },
+  {
+   "name": "Economic Times - Gold loan fintechs build own loan books",
+   "url": "https://economictimes.indiatimes.com/tech/technology/gold-loan-fintech-companies-build-own-loan-books-as-rbi-tightens-norms/printarticle/130476169.cms",
+   "type": "funding news / competitor",
+   "evidence_count": 1
+  },
+  {
+   "name": "Terra Insight - Old-gold exchange GST Rule 32(5) valuation",
+   "url": "https://www.terra-insight.com/insights/old-gold-exchange-new-purchase-reconciliation-section-194ia-india/",
+   "type": "compliance / tax practitioner",
+   "evidence_count": 1
+  },
+  {
+   "name": "PIB: MSME exports and number of exporting MSMEs",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2087361",
+   "type": "government/data",
+   "evidence_count": 1
+  },
+  {
+   "name": "ETManufacturing: MSME share in merchandise exports 48.55% (2024-25)",
+   "url": "https://manufacturing.economictimes.indiatimes.com/news/industry/msme-share-in-indias-merchandise-exports-rises-to-48-55-in-2024-25-govt/129902979",
+   "type": "news (citing government)",
+   "evidence_count": 1
+  },
+  {
+   "name": "DGFT Monthly MIS Report on Export Promotion Schemes (April 2026 edition, FY2025-26 data)",
+   "url": "https://content.dgft.gov.in/Website/dgftprod/d7fcfaa2-4fa2-450d-90f6-da9a0be197f4/Monthly%20MIS%20Report%20for%20the%20Month%20of%20April-2026.pdf",
+   "type": "government/data",
+   "evidence_count": 1
+  },
+  {
+   "name": "DGFT Trade Notice 12/2024-25: API integration and bulk upload for eBRC self-certification",
+   "url": "https://content.dgft.gov.in/Website/dgftprod/8ad44712-e64d-4e0f-8ae7-47d6d86588fb/API%20Integration%20and%20Bulk%20Upload%20Facility%20for%20Self-Certification%20of%20eBRC%20Signed.pdf",
+   "type": "government/regulatory (public rail)",
+   "evidence_count": 1
+  },
+  {
+   "name": "PIB: DGFT eCoO 2.0 launch (Certificate of Origin)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2096786",
+   "type": "government/regulatory (public rail)",
+   "evidence_count": 1
+  },
+  {
+   "name": "GTRI: Product & sectoral impact of US tariffs (Nov 2025)",
+   "url": "https://www.gtri.co.in/upload/flagshipreport/1768537926.pdf",
+   "type": "think tank",
+   "evidence_count": 1
+  },
+  {
+   "name": "GTRI: EU plans to tax 180 more products under CBAM from Jan 2028",
+   "url": "https://www.gtri.co.in/upload/flagshipreport/1778050699.pdf",
+   "type": "think tank",
+   "evidence_count": 1
+  },
+  {
+   "name": "Times of India: Tirupur MSMEs face crisis from 50% US tariff",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/impact-of-50-us-tariff-on-indian-textile-exports-tirupur-msmes-face-crisis/articleshow/124238360.cms",
+   "type": "news / customer voice (cluster)",
+   "evidence_count": 1
+  },
+  {
+   "name": "SoftwareSuggest: ExportEase pricing (post-shipment compliance SaaS)",
+   "url": "https://www.softwaresuggest.com/exportease",
+   "type": "competitor pricing",
+   "evidence_count": 1
+  },
+  {
+   "name": "Liquidmind AI homepage (TradeGuard, TariffIQ, Patram)",
+   "url": "https://www.liquidmind.ai/",
+   "type": "competitor (AI-native)",
+   "evidence_count": 1
+  },
+  {
+   "name": "AmbitionBox: Executive Export Documentation salary",
+   "url": "https://www.ambitionbox.com/profile/executive-export-documentation-salary",
+   "type": "demand signal / labour cost",
+   "evidence_count": 1
+  },
+  {
+   "name": "ShiftMyCargo: CHA agent in Mumbai fees (2026)",
+   "url": "https://www.shiftmycargo.com/blog/cha-agent-in-mumbai-fees-documents-how-to-choose",
+   "type": "outsourced service pricing",
+   "evidence_count": 1
+  },
+  {
+   "name": "Stavyx guide: Export refund stuck (SB005, EGM, IGST, drawback, RoDTEP)",
+   "url": "https://www.stavyx.com/guides/export-refund-stuck-sb005-igst-drawback-rodtep",
+   "type": "customer voice / practitioner guide",
+   "evidence_count": 1
+  },
+  {
+   "name": "Scriphouse: Forgot to claim RoDTEP? Amend the shipping bill",
+   "url": "https://scriphouse.com/resources/forgot-to-claim-rodtep-shipping-bill-amendment",
+   "type": "customer voice / practitioner guide",
+   "evidence_count": 1
+  },
+  {
+   "name": "RightToInformation.wiki: AD code stuck at port/ICEGATE (Tirupur case)",
+   "url": "https://righttoinformation.wiki/practical-guides/ad-code-registration-port-icegate-stuck-exporter-checklist",
+   "type": "customer voice / case",
+   "evidence_count": 1
+  },
+  {
+   "name": "YouTube: iiiEM Export Import Business Development Center (regional-language channels)",
+   "url": "https://www.youtube.com/@iiiemeximinstitute",
+   "type": "customer voice / local language",
+   "evidence_count": 1
+  },
+  {
+   "name": "AIOCD - About us",
+   "url": "https://aiocd.org/about-us/",
+   "type": "industry body",
+   "evidence_count": 1
+  },
+  {
+   "name": "Express Pharma - Primus Partners Rs 48,000 cr leakage report",
+   "url": "https://www.expresspharma.in/primus-partners-launches-thought-leadership-report-highlighting-nearly-%e2%82%b948000-crore-annual-pharma-value-leakage/",
+   "type": "consulting report coverage",
+   "evidence_count": 1
+  },
+  {
+   "name": "Business Today - Chemists protest online medicine sales",
+   "url": "https://www.businesstoday.in/industry/pharma/story/chemists-protest-online-medicine-sales-seek-tighter-regulation-of-e-pharmacies-532550-2026-05-20",
+   "type": "news",
+   "evidence_count": 1
+  },
+  {
+   "name": "Doctors108 - E-pharmacies: the regulatory limbo explained",
+   "url": "https://doctors108.com/articles/for-doctors/e-pharmacies-in-india-the-regulatory-limbo-explained/",
+   "type": "legal explainer",
+   "evidence_count": 1
+  },
+  {
+   "name": "Unify Software (Marg partner) - Marg price list",
+   "url": "https://www.margsolutions.com/marg-software-price-list.php",
+   "type": "pricing page",
+   "evidence_count": 1
+  },
+  {
+   "name": "Indian Startup Times - Retailio deep dive",
+   "url": "https://www.indianstartuptimes.com/startup-deep-dive/retailio-deep-dive/",
+   "type": "startup profile",
+   "evidence_count": 1
+  },
+  {
+   "name": "Inc42 - Pharmarack profile",
+   "url": "https://inc42.com/company/pharmarack/",
+   "type": "startup database",
+   "evidence_count": 1
+  },
+  {
+   "name": "Founderland - Rio Health raises $4.5M",
+   "url": "https://founderland.ai/articles/rio-health-raises-45m-to-scale-20-minute-pharmacy-network-mukyxv4i",
+   "type": "funding news",
+   "evidence_count": 1
+  },
+  {
+   "name": "AajTak (Hindi) - What companies do with returned expired medicines",
+   "url": "https://www.aajtak.in/information/story/what-happens-to-expired-medicines-returned-to-pharmacy-companies-tstf-dskc-2630250-2026-08-26",
+   "type": "local-language press",
+   "evidence_count": 1
+  },
+  {
+   "name": "Pharmarketin - Indian Pharmaceutical Market 2026",
+   "url": "https://pharmarketin.com/indian-pharmaceutical-market-2026-size-growth-structure/",
+   "type": "market data compilation",
+   "evidence_count": 1
+  },
+  {
+   "name": "Tally Solutions - GST IMS and GSTR-2B credit-note changes",
+   "url": "https://tallysolutions.com/gst/gst-ims-and-gstr-2b-new-mechanism-to-correct-itc-mismatches-in-gstr-3b/",
+   "type": "public rail explainer",
+   "evidence_count": 1
+  }
+ ],
+ "dry": [
+  {
+   "name": "Entrackr (search: GST; repeat for 'claims', 'lending infra')",
+   "url": "https://entrackr.com/?s=GST",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "Google Trends (India; English and Hindi queries)",
+   "url": "https://trends.google.com/trends/explore?geo=IN&q=GST%20IMS",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "ONDC open-data dashboard",
+   "url": "https://open-data-internal.ondc.org/",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "Reddit r/CharteredAccountants (search 'IMS', 'reconciliation', 'Suvit', 'articleship')",
+   "url": "https://www.reddit.com/r/CharteredAccountants/search/?q=IMS",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "Naukri: 'accounts executive / TDS / GST accountant' jobs",
+   "url": "https://www.naukri.com/accounts-executive-tds-gst-accountant-jobs",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "RBIH: Unified Lending Interface (ULI) developer docs",
+   "url": "https://docs.rbihub.in/",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "Sahamati: Account Aggregator ecosystem dashboard",
+   "url": "https://sahamati.org.in/aa-dashboard/",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "G2: Perfios reviews",
+   "url": "https://www.g2.com/products/perfios/reviews",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "Reddit r/IndiaBusiness (search 'business loan rejected', 'GST bank mismatch')",
+   "url": "https://www.reddit.com/r/IndiaBusiness/search/?q=business%20loan",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "Naukri: 'credit manager MSME' jobs",
+   "url": "https://www.naukri.com/credit-manager-msme-jobs",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "NHCX (National Health Claims Exchange) portal",
+   "url": "https://nhcx.abdm.gov.in/",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "ABDM developer docs: NHCX concepts",
+   "url": "https://docs.abdm.gov.in/docs/nhcx/v1/concepts/",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "PM-JAY integrated portal (NHA)",
+   "url": "https://pmjay.nha.gov.in/",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "IRDAI Master Circular on Health Insurance Business (29 May 2024)",
+   "url": "https://ftp.caalley.com/irda24/Master_Circular_on_Health_Insurance_Business_29052024.pdf",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "IRDAI annual reports",
+   "url": "https://irdai.gov.in/annual-reports",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "YouTube (Hindi): ICICI Lombard TPA portal - pre-authorisation and IPD claim step by step",
+   "url": "https://www.youtube.com/watch?v=W5bUWWSzZN8",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "Naukri: 'TPA executive' jobs",
+   "url": "https://www.naukri.com/tpa-executive-jobs",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "ClearTax Clear GST (product page)",
+   "url": "https://cleartax.in/gst",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "e-Invoice portal: list of GSPs",
+   "url": "https://einvoice1.gst.gov.in/Others/GSPSLIST",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "ABDM: Health Data Management Policy",
+   "url": "https://abdm.gov.in/strapicms/uploads/health_management_policy_bac9429a79.pdf",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "SFIO GeM bid: AI/ML bank-statement analysis tool",
+   "url": "https://bidplus.gem.gov.in/bidding/bid/documentdownload/9268897/1777441552.pdf",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "Sahamati: benefits and fees of RE members",
+   "url": "https://sahamati.org.in/benefits-fees-of-re-members/",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "YouTube (Hindi): Loan reject hone se pehle ye 5 baatein sudhaar lo - business loan approval",
+   "url": "https://www.youtube.com/watch?v=9szUuUXku_Q",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "MeitY: Digital Personal Data Protection Rules, 2025 (notified text)",
+   "url": "https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  },
+  {
+   "name": "PIB press note - BIS hallmarking/HUID statistics (Oct 2026)",
+   "url": "https://pib.gov.in/PressNoteDetails.aspx?id=160709&NoteId=160709&ModuleId=3&reg=48&lang=2",
+   "reason": "no evidence item cited it (not fetched before research was cut short, blocked, or no usable data)"
+  }
+ ]
+}

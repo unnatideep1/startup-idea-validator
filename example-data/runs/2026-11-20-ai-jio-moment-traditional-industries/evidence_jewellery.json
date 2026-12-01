@@ -1,0 +1,560 @@
+{
+ "items": [
+  {
+   "id": "E142",
+   "claim": "Gold-loan lenders must issue an assay certificate with purity, gross/net weight, deductions, defects and an image of every pledge",
+   "source_id": "S112",
+   "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12859",
+   "accessed": "2026-11-22",
+   "quote": "A lender, while accepting the eligible collateral, shall prepare a certificate or e-certificate in duplicate ... state therein the purity (in terms of carats); gross weight ...; net weight of gold or silver content therein and deductions ...; damage, breakage or defects, if any, noticed in the collateral; image of the collateral",
+   "confidence": "high",
+   "questions": [
+    "Q5",
+    "Q1",
+    "Q12"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Creates per-pledge documentation work; image capture makes AI-vision assay support relevant"
+  },
+  {
+   "id": "E143",
+   "claim": "RBI requires standardised assaying, valuation by IBJA/exchange price per purity, and tiered LTV (85% up to Rs 2.5 lakh)",
+   "source_id": "S112",
+   "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12859",
+   "accessed": "2026-11-22",
+   "quote": "Total consumption loan amount per borrower ≤₹2.5 lakh: 85 per cent; > ₹2.5 lakh & ≤ ₹5 lakh: 80 per cent; > ₹5 lakh: 75 per cent ... A lender shall ensure that a standardised procedure is put in place to assay the purity of gold and silver collateral",
+   "confidence": "high",
+   "questions": [
+    "Q5",
+    "Q7"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "New consolidated rules (2025-26) are the why-now for gold-loan valuation tooling"
+  },
+  {
+   "id": "E144",
+   "claim": "Detailed credit assessment is required above Rs 2.5 lakh and ornaments per borrower capped at 1 kg gold",
+   "source_id": "S112",
+   "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12859",
+   "accessed": "2026-11-22",
+   "quote": "detailed credit assessment, including assessment of borrower's repayment capacity shall be undertaken in case the total loan amount ... is above ₹2.5 lakh ... aggregate weight of ornaments pledged ... shall not exceed 1 kilogram for gold ornaments",
+   "confidence": "high",
+   "questions": [
+    "Q5",
+    "Q12"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Credit assessment above Rs 2.5 lakh is where AA/ULI data could plug in (inference)"
+  },
+  {
+   "id": "E145",
+   "claim": "Around 2.3 lakh jewellery shops are BIS-registered across 392 mandatory-hallmarking districts, but only 5,444 of 28,865 licence holders were inspected in 2024-25",
+   "source_id": "S113",
+   "url": "https://www.bhaskarenglish.in/national/news/cag-report-bis-hallmarked-gold-purity-inspection-lapse-139701033.html",
+   "accessed": "2026-11-22",
+   "quote": "Selling gold without a hallmark is illegal in 392 districts across the country, which is why around 2.3 lakh jewellery shops have registered with the BIS. In 2024-25, there were 28,865 licence holders in total, but only 5,444 were inspected",
+   "confidence": "high",
+   "questions": [
+    "Q2",
+    "Q5",
+    "Q8"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Buyer count ~2.3 lakh; enforcement weak, so compliance urgency is moderate not acute"
+  },
+  {
+   "id": "E146",
+   "claim": "BIS cites staff shortage; AHC monitoring fell 44% short of target",
+   "source_id": "S113",
+   "url": "https://www.bhaskarenglish.in/national/news/cag-report-bis-hallmarked-gold-purity-inspection-lapse-139701033.html",
+   "accessed": "2026-11-22",
+   "quote": "The BIS also fell around 44% short of its target in monitoring these centres ... BIS said it was facing a staff shortage",
+   "confidence": "high",
+   "questions": [
+    "Q5",
+    "Q8"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Regulator capacity gap could pull in tech-led self-compliance (inference)"
+  },
+  {
+   "id": "E147",
+   "claim": "Consumers are told to verify HUID through the BIS Care app - a live public lookup rail",
+   "source_id": "S114",
+   "url": "https://english.bhaskardigital.com/hallmarked-gold-purity-under-scanner-cag-flags-bis-lapses-81-of-jewellers-missed-inspection-in-2024-25/",
+   "accessed": "2026-11-22",
+   "quote": "Buyers should check the hallmark and six-digit HUID number on gold jewellery before making a purchase. The HUID can be verified through the BIS Care app.",
+   "confidence": "high",
+   "questions": [
+    "Q12"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "No public HUID API found; app-only verification"
+  },
+  {
+   "id": "E148",
+   "claim": "Each hallmarked piece needs its own HUID recorded, printed on the tag and carried to the bill; jewellers under Rs 40 lakh turnover are exempt",
+   "source_id": "S115",
+   "url": "https://caratos.co.in/guides/jewellery-stock-management-huid/",
+   "accessed": "2026-11-22",
+   "quote": "Each HUID belongs to one piece, so record it against that piece when it comes in, print it on the tag and carry it to the customer's bill ... Jewellers with an annual turnover of up to ₹40 lakh.",
+   "confidence": "medium",
+   "questions": [
+    "Q1",
+    "Q5"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Vendor guide; exemption list cites BIS"
+  },
+  {
+   "id": "E149",
+   "claim": "BIS district coverage reached 392 after the eighth phase dated 3 August 2026",
+   "source_id": "S115",
+   "url": "https://caratos.co.in/guides/jewellery-stock-management-huid/",
+   "accessed": "2026-11-22",
+   "quote": "By BIS's own list, the eighth phase, dated 3 August 2026, brought the total to 392 districts.",
+   "confidence": "medium",
+   "questions": [
+    "Q5",
+    "Q7"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Corroborated by E145"
+  },
+  {
+   "id": "E150",
+   "claim": "GehnaERP (jewellery-only cloud ERP) claims 8,000+ jewellers in 112+ cities; Marg licence starts ~Rs 10,000 + GST",
+   "source_id": "S116",
+   "url": "https://www.gehnaerp.com/resources/blog/gehnaerp-vs-marg-erp-2026-which-jewellery-software-fits-your-shop",
+   "accessed": "2026-11-22",
+   "quote": "GehnaERP is newer, built specifically for Indian jewellers, and now used by over 8,000 jewellers across 112+ cities ... Licence-based, starting around ₹10,000 plus GST",
+   "confidence": "medium",
+   "questions": [
+    "Q3",
+    "Q4",
+    "Q9"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Vendor self-reported user count"
+  },
+  {
+   "id": "E151",
+   "claim": "Incumbent jewellery ERPs already bundle HUID, GST, girvi and karigar modules; Marg sells through dealers, GehnaERP direct via phone/WhatsApp",
+   "source_id": "S116",
+   "url": "https://www.gehnaerp.com/resources/blog/gehnaerp-vs-marg-erp-2026-which-jewellery-software-fits-your-shop",
+   "accessed": "2026-11-22",
+   "quote": "HUID and GST | Available | Available ... Support | Dealer network | Direct phone, WhatsApp and onboarding",
+   "confidence": "medium",
+   "questions": [
+    "Q3",
+    "Q13"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "HUID/GST tagging is table stakes, not white space"
+  },
+  {
+   "id": "E152",
+   "claim": "Karigar gold issue, returns and wastage are kept in notebooks and memory; mismatches cannot be traced",
+   "source_id": "S117",
+   "url": "https://karigarerp.in/pricing",
+   "accessed": "2026-11-22",
+   "quote": "Gold issued to karigars, returns, wastage and touch are kept in notebooks and memory. When the numbers do not meet, nobody can say where the difference came from.",
+   "confidence": "medium",
+   "questions": [
+    "Q1",
+    "Q8"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Vendor's problem statement"
+  },
+  {
+   "id": "E153",
+   "claim": "Jewellery manufacturing SaaS is priced Rs 390-3,299/month",
+   "source_id": "S117",
+   "url": "https://karigarerp.in/pricing",
+   "accessed": "2026-11-22",
+   "quote": "Core is ₹390 a month, Advanced is ₹1,299 a month and Enterprise is ₹3,299 a month.",
+   "confidence": "high",
+   "questions": [
+    "Q4"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Published price page"
+  },
+  {
+   "id": "E154",
+   "claim": "Small workshops pay Rs 20K-80K/year for off-the-shelf jobwork modules; B2B manufacturers pay Rs 10-18 lakh for custom builds plus Rs 50K-1.2L/month",
+   "source_id": "S118",
+   "url": "https://eriont.com/jewellery-software/manufacturing/",
+   "accessed": "2026-11-22",
+   "quote": "Small workshop, one karigar line | Off-the-shelf jobwork modules — Marg, MMI, Ornate | ₹20K–80K/year ... Manufacturer supplying B2B retailers | Custom manufacturing system ... | ₹10–18 L build + ₹50K–1.2L/mo",
+   "confidence": "medium",
+   "questions": [
+    "Q4",
+    "Q3"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Vendor estimates"
+  },
+  {
+   "id": "E155",
+   "claim": "The buying trigger for manufacturing software is a gold-loss dispute or a retailer asking for order status",
+   "source_id": "S118",
+   "url": "https://eriont.com/jewellery-software/manufacturing/",
+   "accessed": "2026-11-22",
+   "quote": "The trigger for custom is almost always the same: a gold-loss dispute you couldn't settle from your records, or a B2B retailer asking for order-status you couldn't answer.",
+   "confidence": "medium",
+   "questions": [
+    "Q1",
+    "Q8",
+    "Q13"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "E156",
+   "claim": "Generic ledgers (Khatabook) fail jewellers because they lack weight, purity and hallmark fields, forcing workarounds in notes",
+   "source_id": "S119",
+   "url": "https://jewelkhata.app/blog/best-jewellery-software-india-2026",
+   "accessed": "2026-11-22",
+   "quote": "there is no concept of weight, purity, or hallmark. You end up stuffing all of that into the notes field, which makes search and reports useless.",
+   "confidence": "low",
+   "questions": [
+    "Q8",
+    "Q3"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Competitor-authored; directional only"
+  },
+  {
+   "id": "E157",
+   "claim": "Single-shop jewellery apps work in English, Hindi and Punjabi and share invoices on WhatsApp",
+   "source_id": "S119",
+   "url": "https://jewelkhata.app/blog/best-jewellery-software-india-2026",
+   "accessed": "2026-11-22",
+   "quote": "Languages | English, Hindi, Punjabi ... one-tap WhatsApp invoice share",
+   "confidence": "low",
+   "questions": [
+    "Q14",
+    "Q12"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "E158",
+   "claim": "Retail jewellers face slow WhatsApp price enquiries, daily manual tag repricing and calls about custom order status; an AI assistant in Gujarati/Hindi lifted enquiry-to-visit from 14% to 38%",
+   "source_id": "S120",
+   "url": "https://fortivsolutions.in/case-studies/ai-native-jewellery-retail-os",
+   "accessed": "2026-11-22",
+   "quote": "WhatsApp enquiries waited hours for a price, staff repriced tags by hand every morning, and customers kept calling to ask where their custom orders were ... 38% — of enquiries become store visits, up from 14%",
+   "confidence": "low",
+   "questions": [
+    "Q1",
+    "Q10",
+    "Q14"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Single unaudited client-reported case; strong idea seed"
+  },
+  {
+   "id": "E159",
+   "claim": "Custom order turnaround fell from 18-22 days to 14 with karigar stage tracking and WhatsApp updates",
+   "source_id": "S120",
+   "url": "https://fortivsolutions.in/case-studies/ai-native-jewellery-retail-os",
+   "accessed": "2026-11-22",
+   "quote": "14 days | Custom order turnaround, down from 18–22",
+   "confidence": "low",
+   "questions": [
+    "Q1",
+    "Q10"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Unaudited"
+  },
+  {
+   "id": "E160",
+   "claim": "Small jewellery SaaS vendors serve only ~100s of jewellers each and sell on time saved (paperwork hours), not AI",
+   "source_id": "S121",
+   "url": "https://jewelmaker.ai/",
+   "accessed": "2026-11-22",
+   "quote": "Join 110+ Indian jewellers who have streamlined their business operations with JewelMaker ... Cut 2 hours of daily paperwork",
+   "confidence": "low",
+   "questions": [
+    "Q3",
+    "Q1"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Vendor claims; language-training claim dropped (seen only in snippet)"
+  },
+  {
+   "id": "E161",
+   "claim": "AI design-to-CAD newcomer (Aurevia, founded 2026) generates renders in ~60s and manufacturing CAD sheets for jewellery studios",
+   "source_id": "S122",
+   "url": "https://www.orozonejewelnews.in/article?slug=aurevia-targets-jewellery-s-design-to-cad-bottleneck-with-ai-powered-workflow",
+   "accessed": "2026-11-22",
+   "quote": "renders can be generated in about 60 seconds, while the workflow also supports dimensioned CAD sheets and AR-enabled client try-on",
+   "confidence": "medium",
+   "questions": [
+    "Q3",
+    "Q9",
+    "Q10"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "No funding disclosed"
+  },
+  {
+   "id": "E162",
+   "claim": "India gems & jewellery market Rs 7.31 lakh crore (US$85B, Jan 2026), 300,000+ players, 50 lakh+ employed",
+   "source_id": "S123",
+   "url": "https://www.ibef.org/industry/gems-jewellery-india",
+   "accessed": "2026-11-22",
+   "quote": "India's gems and jewellery market stood at Rs. 7,31,255 crore (US$ 85 billion) as of January 2026 ... supports more than 300,000 players ... employs over 50 lakh people",
+   "confidence": "high",
+   "questions": [
+    "Q2"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "E163",
+   "claim": "India gold-loan market is Rs 18.6 trillion (Mar 2026), up 50% in FY26, only ~8% of lendable household gold monetised",
+   "source_id": "S124",
+   "url": "https://www.kotakmf.com/Information/blogs/india-gold-loan-market-growth-rbi-rules",
+   "accessed": "2026-11-22",
+   "quote": "gold-backed lending has already grown into a ₹18.6 trillion credit category as of March 2026 ... FY26 alone added 50% year on year ... Only ~8% of the lendable value ... has been monetised",
+   "confidence": "medium",
+   "questions": [
+    "Q2",
+    "Q6",
+    "Q7"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Cites Motilal Oswal"
+  },
+  {
+   "id": "E164",
+   "claim": "Gold-loan growth is spreading north: UP origination +75%, Delhi +70%, MP/Rajasthan/Gujarat >50%",
+   "source_id": "S124",
+   "url": "https://www.kotakmf.com/Information/blogs/india-gold-loan-market-growth-rbi-rules",
+   "accessed": "2026-11-22",
+   "quote": "Uttar Pradesh recorded the highest origination growth at 75%, followed by Delhi at 70%, while Madhya Pradesh, Rajasthan and Gujarat each grew by more than 50%",
+   "confidence": "medium",
+   "questions": [
+    "Q6",
+    "Q14"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Hindi/Gujarati-belt growth matters for language"
+  },
+  {
+   "id": "E165",
+   "claim": "NBFC gold loans grew 69.9% YoY to Rs 3.30 lakh crore in May 2026, fastest NBFC segment",
+   "source_id": "S125",
+   "url": "https://bfsi.economictimes.indiatimes.com/articles/nbfc-gold-loan-portfolio-rises-699-yoy-to-33-lakh-crore-by-may-2026-rbi-report/132239216",
+   "accessed": "2026-11-22",
+   "quote": "outstanding loans against gold jewellery increased from Rs 1.94 lakh crore in May 2025 to Rs 3.30 lakh crore in May 2026",
+   "confidence": "high",
+   "questions": [
+    "Q2",
+    "Q6"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "RBI data"
+  },
+  {
+   "id": "E166",
+   "claim": "Old-gold exchange is now 40-45% of sales at Senco and Titan, up from 25-30%; it brings processing, refining and melting-loss costs",
+   "source_id": "S126",
+   "url": "https://www.thehindubusinessline.com/markets/gold/old-gold-finds-new-life-as-prices-hit-record-highs/article69545316.ece",
+   "accessed": "2026-11-22",
+   "quote": "old gold exchanges, which contributed 25–30% of sales two years ago, have now surged to 40–45% ... We do incur costs in processing, refining, melting losses, and delays.",
+   "confidence": "high",
+   "questions": [
+    "Q1",
+    "Q6"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Every exchange needs an on-counter purity test and valuation"
+  },
+  {
+   "id": "E167",
+   "claim": "India recycled 114 tonnes (~Rs 1.77 lakh crore) in 2024; buyback spreads 0.5-2%; the scarce asset is the trusted compliant counter",
+   "source_id": "S127",
+   "url": "https://srfcapital.studio/resources/articles/cash-for-gold-business",
+   "accessed": "2026-11-22",
+   "quote": "India recycled about 114 tonnes of gold in 2024 ... worth roughly ₹1.77 lakh crore ... the scarce asset is the trusted, compliant counter where households hand over gold",
+   "confidence": "medium",
+   "questions": [
+    "Q2",
+    "Q11"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "E168",
+   "claim": "Kalyan Jewellers' recycled gold share hit 46% of India business in Jun-2026 quarter",
+   "source_id": "S127",
+   "url": "https://srfcapital.studio/resources/articles/cash-for-gold-business",
+   "accessed": "2026-11-22",
+   "quote": "Kalyan Jewellers said recycled gold made up 46 percent of its India business in the June 2026 quarter, up from 31 percent in the March quarter",
+   "confidence": "medium",
+   "questions": [
+    "Q6"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Secondary citation of Indian Jeweller"
+  },
+  {
+   "id": "E169",
+   "claim": "GIVA raised $100M+; Rs 865 crore FY26 revenue, 70%+ CAGR, 400+ stores",
+   "source_id": "S128",
+   "url": "https://entrackr.com/news/giva-raises-over-100-mn-in-funding-round-led-by-multiples-pe-12779542",
+   "accessed": "2026-11-22",
+   "quote": "grew at a CAGR of over 70% in the past three years, ending FY26 with revenue of around Rs 865 crore",
+   "confidence": "high",
+   "questions": [
+    "Q9",
+    "Q6"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Organised retail newcomer; squeezes small jewellers"
+  },
+  {
+   "id": "E170",
+   "claim": "Gold-loan fintechs (Rupeek, Indiagold, Oro) moved from sourcing to own NBFC books after RBI tightened norms",
+   "source_id": "S129",
+   "url": "https://economictimes.indiatimes.com/tech/technology/gold-loan-fintech-companies-build-own-loan-books-as-rbi-tightens-norms/printarticle/130476169.cms",
+   "accessed": "2026-11-22",
+   "quote": "Gold loan fintech startups are shifting focus from loan sourcing and distribution to building their own loan books, as the Reserve Bank of India (RBI) tightens regulations",
+   "confidence": "high",
+   "questions": [
+    "Q3",
+    "Q5",
+    "Q9",
+    "Q11"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Value capture moved to balance-sheet layer"
+  },
+  {
+   "id": "E171",
+   "claim": "Old-gold exchange GST is commonly mis-invoiced (GST on net), triggering Section 73/74 notices; needs purity-assay register per trade-in",
+   "source_id": "S130",
+   "url": "https://www.terra-insight.com/insights/old-gold-exchange-new-purchase-reconciliation-section-194ia-india/",
+   "accessed": "2026-11-22",
+   "quote": "Jewellers that intuitively charge GST on the net invoice trigger undervaluation notices under Section 73/74 ... Purity-assay register linked to each incoming trade-in (weight, karat, buy-back rate, customer PAN ...)",
+   "confidence": "medium",
+   "questions": [
+    "Q5",
+    "Q1",
+    "Q8",
+    "Q12"
+   ],
+   "industries": [
+    "Jewellery"
+   ],
+   "notes": "Vendor content; no count of notices"
+  }
+ ],
+ "dry_sources": [
+  "S131"
+ ],
+ "idea_seeds": [
+  {
+   "idea": "AI old-gold intake desk: phone camera + XRF/touchstone reading + scale photo -> purity/weight record, GST-correct two-line exchange invoice (Rule 32(5)), TCS/PAN checks; sold per-transaction to the ~2.3 lakh BIS jewellers, priced Rs 1,000-2,000/month",
+   "why": "Exchange is 40-46% of sales at chains and growing; mis-invoicing triggers notices; existing ERPs treat it as a field, not a workflow",
+   "evidence": [
+    "E166",
+    "E168",
+    "E171",
+    "E145",
+    "E153"
+   ]
+  },
+  {
+   "idea": "Girvi/gold-loan assay copilot for small jewellers and NBFC branches: image + weight + purity -> RBI-format e-certificate, IBJA-based valuation, LTV alerts; jeweller earns as gold-loan origination partner, lender pays per file",
+   "why": "Rs 18.6 trillion market growing 50%; RBI now mandates standard assay certificates with images; fintechs moved to own books and need cheap valuers in UP/Gujarat growth belts",
+   "evidence": [
+    "E142",
+    "E143",
+    "E163",
+    "E164",
+    "E165",
+    "E170"
+   ]
+  },
+  {
+   "idea": "Vernacular WhatsApp AI sales + custom-order desk for jewellers: live-rate quotes, Gujarati/Hindi replies, karigar stage updates; SaaS Rs 2-5K/month paid by shop owner",
+   "why": "Single case shows 14%->38% enquiry-to-visit and faster custom orders; generic ledgers fail; incumbents focus on billing not front-office",
+   "evidence": [
+    "E158",
+    "E159",
+    "E156",
+    "E152",
+    "E157"
+   ]
+  }
+ ]
+}

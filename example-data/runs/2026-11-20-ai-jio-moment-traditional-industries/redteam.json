@@ -1,0 +1,153 @@
+{
+ "rubric_check": "PASS",
+ "rubric_check_detail": "top10.json uses the india-traditional-ai scoring rubric exactly: same 8 criteria, same weights (20/15/10/10/15/15/5/10, sum 100). All 10 totals recompute as sum(score x weight)/5 (I01 85 ... I10 67). Every score of 4 or 5 cites evidence ids that exist in evidence.json. b2b-saas secondary points (ACV, switching cost) are noted in risks rather than scored, which the playbook allows.",
+ "founder_fit_checked": false,
+ "notes": "Founder fit skipped: idea-pipeline-data/founder_profile.md does not exist. Web checks were limited to incumbent and regulator moves; those URLs are cited inline in findings and in each attack's 'urls' field, not added to evidence.json. Biggest finding from the web checks: the CA-side ideas (I02, I03, I09) face incumbents that have already shipped the core feature (TallyPrime IMS with auto-accept, Clear's AI ITC reconciliation, Vyapar TaxOne IMS bulk actions, Tally Docs by Ira adding bank statements in Nov 2026), so CA & tax practices, the top-ranked industry, is the easiest to reach but the hardest place to build a large AI company. Survivors are the ideas where the job is rule-bound, money-at-stake is a rupee number someone can point to, and no incumbent ships the exact job yet.",
+ "verdicts": [
+  {
+   "idea_id": "I01",
+   "outcome": "survive",
+   "reason": "Survives: a documented rupee leak (Abbott's 8% zero-value credit notes and two-month manual fix) in a rule-bound job (MRP minus 25%) that Marg records but does not recover, sold on a share of money recovered through AIOCD's network.",
+   "attacks": [
+    {"test": "Will customers pay", "finding": "Signer is the distributor owner (recovered claims go straight to margin); the manufacturer's commercial/claims team is a second buyer. Today they pay Marg Rs 10,300-26,000 one-time plus Rs 3,750-9,000 a year, so a SaaS fee is hard, but a share of claims recovered prices against the leak, not the software budget. Pain is concrete: 8% of one maker's return claims got zero-value notes and needed two months of manual review. Weakness: no evidence of a per-distributor rupee figure for claims written off.", "evidence": ["E208", "E209", "E206", "E215", "E203"]},
+    {"test": "Distribution", "finding": "AIOCD (12.4 lakh members) is the body that set the MRP-25% rule and fights deductions, so it is a natural channel; Marg's 850+ dealers show the trade buys through local partners. About 65,000 distributors is a reachable, concentrated base. First 10: one AIOCD state chapter plus one manufacturer that wants cleaner claims.", "evidence": ["E202", "E203", "E224", "E206"]},
+    {"test": "Why now", "finding": "Strong: AIOCD's MRP-25% rule (deadline Dec 2025), the Nov 2025 FDC ban forcing mass returns, IMS handling credit notes from Oct 2025, CDSCO's 30-day expired-return rule, and QR codes carrying batch/expiry make the job rule-bound and machine-readable for the first time.", "evidence": ["E206", "E207", "E229", "E227", "E216", "E217"]},
+    {"test": "Why won't incumbents build it", "finding": "Marg is the threat: it already has breakage/expiry issue entries and 'records supplier claims' (https://care.margcompusoft.com/margerp/breakage-expiry-issue/177813/1/how-to-issue-breakage-expiry-purchase-return-goods-to-multiple-suppliers-in-one-time-in-marg-software, https://margcompusoft.com/pharma-distribution-software.html) and has Rs 400 crore of new capital for AI. But Marg records claims on the distributor side; the leak is matching each strip to the original purchase across the manufacturer's system, which is cross-company work Marg's on-prem, no-API product does not do. RebateLedger (https://rebateledger.com/industries/pharma) and small ERPs auto-generate RTC credit notes, but none in evidence or search chases manufacturer acceptance. Marg could ship a claims tracker in one release; it is unlikely to ship two-sided matching quickly.", "evidence": ["E204", "E213", "E214", "E230", "E220"], "urls": ["https://margcompusoft.com/pharma-distribution-software.html", "https://care.margcompusoft.com/margerp/breakage-expiry-issue/177813/1/how-to-issue-breakage-expiry-purchase-return-goods-to-multiple-suppliers-in-one-time-in-marg-software", "https://rebateledger.com/industries/pharma"]},
+    {"test": "Regulatory and data risk", "finding": "Low: no licence needed to process claims; data is commercial (invoices, batches), not patient data. Data access is the real risk: Marg has no public API, so intake starts from exports, photos and PDFs.", "evidence": ["E230", "E217"]},
+    {"test": "Industry check", "finding": "Research supports pharma distribution as a start: ranked second, reachable through AIOCD and already paying for Marg. But ordering, payments and credit are crowded (Retailio, Fundly, Marg Pay), which is why claims recovery, not ordering, is the wedge.", "evidence": ["E222", "E225", "E213"]},
+    {"test": "Kill criteria", "finding": "No hit. Data exists digitally on the manufacturer side and in Marg exports; price can be a take-rate so it is not bounded by Marg's licence; no incumbent bundles claim recovery free; QR coverage is partial until 2027-28 but the idea works today from invoices.", "evidence": ["E216", "E215"]},
+    {"test": "Large company or niche", "finding": "On its own it is a niche tool for ~65,000 distributors. Path to scale: become the claims and credit-note network between manufacturers, distributors and chemists (two-sided, like a clearing layer), then finance pending claims (working capital against verified credit notes, the Paytm lesson that lending is where margin sits), then extend to FMCG and agri-input channels that have the same expiry/damage claims. Large-company potential: medium-high if the network and financing steps work.", "evidence": ["E21", "E22", "E224", "E228"]}
+   ]
+  },
+  {
+   "idea_id": "I02",
+   "outcome": "killed",
+   "reason": "Killed: TallyPrime, Zoho Books, Clear and Vyapar TaxOne already ship IMS accept/reject with auto-matching, Vyapar sells the whole CA bundle for Rs 7,000 a year, so the remaining 'eligibility judgement' is a one-release feature, not a company.",
+   "attacks": [
+    {"test": "Will customers pay", "finding": "CA firms pay Rs 7,000-35,000 a year for GST tools, and the IMS rule creates monthly work, so there is a budget, but it is small and already spent on incumbents.", "evidence": ["E45", "E53", "E36"]},
+    {"test": "Distribution", "finding": "Strongest part: 1.55 lakh practising CAs reach 1.49 crore regular filers, ICAI is pushing automation, Hindi YouTube teaches IMS. Cheap channels exist, but incumbents use the same ones.", "evidence": ["E42", "E39", "E44", "E65"]},
+    {"test": "Why now", "finding": "Real: IMS mandatory from April 2026 with ITC tied to accepted records; 57th GST Council pushing real-time IMS sync. But the same rule change made every incumbent ship IMS support.", "evidence": ["E36", "E62", "E31"]},
+    {"test": "Why won't incumbents build it", "finding": "They already did. TallyPrime has connected IMS with bulk accept/reject/pending and auto-accept of matched invoices (https://tallysolutions.com/gst/gst-invoice-reconciliation-tallyprime-ims/, https://help.tallysolutions.com/invoice-management-system-inward-in-tallyprime/); ClearGST markets 'AI-powered ITC reconciliation' with 150+ fuzzy rules and accept/reject match suggestions (https://cleartax.in/gst); Vyapar TaxOne sells IMS bulk actions with 'eligibility criteria' queues (https://taxone.vyapar.com/post/ims-bulk-invoice-processing); Zoho Books includes IMS at Rs 749/month. Tally admits it leaves eligibility to humans, but blocked-credit and period rules are a rules table any of them can add.", "evidence": ["E35", "E45", "E47", "E52", "E53", "E55"], "urls": ["https://tallysolutions.com/gst/gst-invoice-reconciliation-tallyprime-ims/", "https://help.tallysolutions.com/invoice-management-system-inward-in-tallyprime/", "https://cleartax.in/gst", "https://taxone.vyapar.com/post/ims-bulk-invoice-processing"]},
+    {"test": "Regulatory and data risk", "finding": "Pulling GST data at scale needs a GSP/ASP partner; GSPs cannot use GST data to sell financial products, which blocks the obvious lending upsell.", "evidence": ["E60", "E61", "E59"]},
+    {"test": "Industry check", "finding": "The research confirms CA practices are the easiest to reach but contradicts 'low-hanging' for a new company: competition was scored 2 at the industry level and the web check shows the IMS feature is now table stakes.", "evidence": ["E45", "E52", "E53"]},
+    {"test": "Kill criteria", "finding": "Hits 'a large incumbent (Tally, Zoho) already bundles it for free or near-free' and b2b-saas 'checkbox feature the incumbent just added' and '10+ funded competitors'.", "evidence": ["E52", "E35", "E47", "E55"]},
+    {"test": "Large company or niche", "finding": "At Rs 7,000-35,000 per firm the ceiling is a few hundred crore of revenue, contested by Tally and Clear; the GSP rule blocks the lending path. Niche feature.", "evidence": ["E45", "E59"]}
+   ]
+  },
+  {
+   "idea_id": "I03",
+   "outcome": "killed",
+   "reason": "Killed: Tally's Docs by Ira already turns invoices and, since Nov 2026, PDF bank statements into vouchers, and Vyapar TaxOne bundles data-entry automation at Rs 7,000 a year; Indian-language and handwriting support is one model upgrade away for them.",
+   "attacks": [
+    {"test": "Will customers pay", "finding": "Same low CA budget as I02; the time cost is real (illustrative 200 staff hours per cycle) but the figure is low-confidence.", "evidence": ["E32", "E45", "E53"]},
+    {"test": "Distribution", "finding": "Same CA channel; no advantage over Tally, which sits inside 2.7 million businesses.", "evidence": ["E51", "E42"]},
+    {"test": "Why now", "finding": "Cheap Indian-language AI and Bhashini are real, but they are equally cheap for Tally and Vyapar; the why-now does not favour a newcomer.", "evidence": ["E01", "E05", "E25"]},
+    {"test": "Why won't incumbents build it", "finding": "They are building it now. Tally's release notes add PDF bank-statement import and journal vouchers to Docs by Ira (https://help.tallysolutions.com/release-notes-docs-by-ira-tallyprime/); the help page still says handwritten and non-English documents are unsupported (https://help.tallysolutions.com/docs-by-ira/), so the gap is narrowing to handwriting and languages, which Bhashini/Sarvam models make cheap for Tally too. Vyapar TaxOne (ex-Suvit) already sells AI data-entry automation to 10,000+ firms.", "evidence": ["E49", "E50", "E45", "E46", "E47"], "urls": ["https://help.tallysolutions.com/release-notes-docs-by-ira-tallyprime/", "https://help.tallysolutions.com/docs-by-ira/"]},
+    {"test": "Regulatory and data risk", "finding": "Low regulatory risk; accuracy on handwritten bills is unproven in evidence, and errors flow into books the CA signs.", "evidence": []},
+    {"test": "Kill criteria", "finding": "Hits 'incumbent bundles it near-free' (Tally page packs after 100 free pages; Vyapar Rs 7,000 unlimited) and b2b-saas 'checkbox feature'.", "evidence": ["E49", "E45"]},
+    {"test": "Large company or niche", "finding": "OCR is being commoditised by model price drops; a voucher tool for CAs is a feature. Niche.", "evidence": ["E01", "E02"]}
+   ]
+  },
+  {
+   "idea_id": "I04",
+   "outcome": "survive",
+   "reason": "Survives: exporters already pay Rs 3,000-8,000 per shipment and Rs 3.5 lakh a year for clerks, the exporter base tripled, new DGFT rails are live, and the job sits next to forex and trade finance, the layer where money is made; the risk is a fast-moving AI-native rival (Liquidmind) and payments players.",
+   "attacks": [
+    {"test": "Will customers pay", "finding": "Clear spend today: CHAs charge Rs 3,000-8,000 per shipment plus Rs 1,000-2,500 per shipping bill and Rs 500-1,500 per CoO; an in-house documentation executive costs ~Rs 3.5 lakh a year; compliance SaaS lists at Rs 4,999-11,999 a month. The exporter owner signs from the same budget that pays the CHA. A mistake costs real money (missed vessel, stuck refunds, LC discrepancies).", "evidence": ["E191", "E192", "E185", "E187", "E193", "E195"]},
+    {"test": "Distribution", "finding": "Exporters are spread out, but CHAs are a concentrated channel (each files for many exporters), cluster associations like Tiruppur's are visible, and 6 lakh IEC holders sit on DGFT Trade Connect. EPM's Niryat Disha funds compliance capacity through clusters and associations, a possible subsidised channel. Liquidmind is already courting CHAs and CAIT, which shows the channel works and is contested.", "evidence": ["E184", "E188", "E176", "E173"]},
+    {"test": "Why now", "finding": "Strong: eCoO 2.0 mandatory since Jan 2025, DGFT eBRC API for third-party software, Rs 25,060 crore Export Promotion Mission aimed at MSMEs, exporting MSMEs tripled to 1.73 lakh and 1.88 lakh new IECs a year, and US tariffs pushing exporters to new markets with new paperwork.", "evidence": ["E181", "E180", "E172", "E177", "E179", "E182"]},
+    {"test": "Why won't incumbents build it", "finding": "No large incumbent owns the job: export software is fragmented (Export EMS document generator, Tally/Zoho accounting, freight platforms). Tally users keep a parallel Excel stack. The real threats are newcomers: Liquidmind's TradeGuard cross-checks 40+ fields between shipping bill and invoice (https://www.liquidmind.ai/, https://www.liquidmind.ai/newsletter/best-ai-tools-for-exporters-and-freight-forwarders-2026), Tarixo does compliance screening, and Skydo bundles FIRA docs with collections. A 2026 newcomer launching the same feature is validation and a race, not an incumbent bundle.", "evidence": ["E186", "E187", "E188", "E189"], "urls": ["https://www.liquidmind.ai/", "https://www.liquidmind.ai/newsletter/best-ai-tools-for-exporters-and-freight-forwarders-2026"]},
+    {"test": "Regulatory and data risk", "finding": "Low: drafting and checking documents needs no licence; the CHA (licensed) still files. Moving into payments later would need a PA-CB licence or a partner bank.", "evidence": ["E180", "E192"]},
+    {"test": "Industry check", "finding": "MSME exporters ranked third; research supports it (12 high-confidence items, clear spend, live rails), though tariff shocks squeeze exporter margins.", "evidence": ["E178", "E134"]},
+    {"test": "Kill criteria", "finding": "No hit: rails are live (eBRC API, eCoO 2.0), price is below what exporters pay CHAs and clerks, data exists as PO/invoice PDFs and GST data, and no incumbent bundles cross-checking free. I06 (eBRC/refund recovery) should be folded in as a module, not sold alone.", "evidence": ["E180", "E181", "E191"]},
+    {"test": "Large company or niche", "finding": "As a document checker it is a mid-size tool (1.73 lakh exporting MSMEs). Path to scale is the Razorpay pattern: the document workflow is the wedge that sees every shipment, then add eBRC/refund recovery (I06), collections and forex (exporters lose 3-7% of revenue to FX mark-ups on Rs 12.39 lakh crore of MSME exports) and pre/post-shipment finance against verified documents. That is a large-company path, but Skydo is coming from the payments side, so speed to CHA distribution decides it.", "evidence": ["E190", "E177", "E189", "E174"]}
+   ]
+  },
+  {
+   "idea_id": "I05",
+   "outcome": "killed",
+   "reason": "Killed: jewellery ERPs already sell this exact workflow; GehnaERP markets old-gold valuation at the live rate, bill adjustment and correct GST, and the notice-risk evidence is vendor content.",
+   "attacks": [
+    {"test": "Will customers pay", "finding": "Jewellers pay Rs 390-3,299 a month for software, so a separate exchange tool must fit inside that small budget.", "evidence": ["E153", "E150"]},
+    {"test": "Distribution", "finding": "2.3 lakh BIS-registered shops; Marg sells through dealers, GehnaERP direct by WhatsApp; a newcomer has no cheaper route.", "evidence": ["E145", "E151"]},
+    {"test": "Why now", "finding": "Exchange share rising to 40-46% at large chains is real, but large chains run their own systems; the GST-on-net notice risk is a vendor claim with no count.", "evidence": ["E166", "E168", "E171"]},
+    {"test": "Why won't incumbents build it", "finding": "Already built: GehnaERP's old-gold exchange flow records weight and purity, values at the live rate, deducts in the same bill with correct GST and URD purchase handling (https://www.gehnaerp.com/resources/blog/old-gold-exchange-for-jewellers-2026-how-to-manage-it-without-errors). Incumbent ERPs already bundle HUID, GST, girvi and karigar.", "evidence": ["E151", "E150"], "urls": ["https://www.gehnaerp.com/resources/blog/old-gold-exchange-for-jewellers-2026-how-to-manage-it-without-errors"]},
+    {"test": "Regulatory and data risk", "finding": "Low; relies on the shop's existing purity tester.", "evidence": []},
+    {"test": "Kill criteria", "finding": "Hits 'incumbent already bundles it near-free' and b2b-saas 'checkbox feature'.", "evidence": ["E151"]},
+    {"test": "Large company or niche", "finding": "A module inside a Rs 390-3,299/month ERP. Niche.", "evidence": ["E153"]}
+   ]
+  },
+  {
+   "idea_id": "I06",
+   "outcome": "killed",
+   "reason": "Killed as a standalone: a listed vendor already bundles eBRC filing and refund error detection at Rs 11,999 a month, Skydo folds compliance into collections, and there is no evidence of how much refund money is stuck per exporter; keep it as a module of I04.",
+   "attacks": [
+    {"test": "Will customers pay", "finding": "Exporters paid Rs 500-1,500 per BRC before self-certification, but the rail collapsed that cost; stuck IGST/RoDTEP is real but unquantified per exporter.", "evidence": ["E175", "E193", "E194"]},
+    {"test": "Distribution", "finding": "Same CHA/association route as I04; no separate channel.", "evidence": ["E188", "E184"]},
+    {"test": "Why now", "finding": "DGFT eBRC API is live and open to software, which is exactly why others already use it.", "evidence": ["E180"]},
+    {"test": "Why won't incumbents build it", "finding": "Already bundled: exporter compliance SaaS at Rs 11,999/month includes eBRC filed through DGFT and refund error detection; Skydo issues FIRA documents with collections. Banks issuing IRMs could add it too.", "evidence": ["E185", "E189"]},
+    {"test": "Regulatory and data risk", "finding": "Low; self-certification is allowed.", "evidence": ["E180"]},
+    {"test": "Kill criteria", "finding": "Hits b2b-saas 'checkbox feature' and the API makes it easy for everyone; the analyst scored competition 2.", "evidence": ["E185"]},
+    {"test": "Large company or niche", "finding": "A feature; its value is as part of I04's exporter back office.", "evidence": []}
+   ]
+  },
+  {
+   "idea_id": "I07",
+   "outcome": "killed",
+   "reason": "Killed: Perfios already sells CAM AI, an AI credit-assessment memo used by 50+ institutions, FinBox has $40M for AI credit tools, and bank buyers mean tenders and RBI model-risk reviews.",
+   "attacks": [
+    {"test": "Will customers pay", "finding": "Yes, lenders pay (statement-analysis tools, a Rs 3 crore Union Bank tender), but through procurement.", "evidence": ["E76", "E77"]},
+    {"test": "Distribution", "finding": "Few buyers (64 lenders on ULI), field sales and tenders only; no cheap channel.", "evidence": ["E69", "E77"]},
+    {"test": "Why now", "finding": "AA and ULI are live and growing, but they also feed incumbents.", "evidence": ["E70", "E71", "E73"]},
+    {"test": "Why won't incumbents build it", "finding": "Already built: Perfios CAM AI (Aug 2025) generates credit assessment memos from statements, GST and financials, deployed at 50+ institutions (https://perfios.ai/company/press-release/perfios-launches-cam-ai-powers-85-faster-underwriting/, https://perfios.ai/in/products/cam/). FinBox raised $40M for AI products.", "evidence": ["E85", "E86"], "urls": ["https://perfios.ai/company/press-release/perfios-launches-cam-ai-powers-85-faster-underwriting/", "https://perfios.ai/in/products/cam/"]},
+    {"test": "Regulatory and data risk", "finding": "High: RBI draft model-risk guidance covers third-party AI models; DPDP consent rules apply to borrower data.", "evidence": ["E89", "E17"]},
+    {"test": "Kill criteria", "finding": "Hits b2b-saas 'ACV/sales motion mismatch' for a startup and 'funded incumbents already do this well'.", "evidence": ["E85", "E86", "E77"]},
+    {"test": "Large company or niche", "finding": "Large market, but Perfios and FinBox own it; a newcomer is a me-too.", "evidence": ["E85"]}
+   ]
+  },
+  {
+   "idea_id": "I08",
+   "outcome": "survive",
+   "reason": "Survives (weakest of three): RBI now requires an assay e-certificate with image and IBJA-based value for every pledge, RBI has banned a lender over assay deviations, and the gold-loan book grew 50% to Rs 18.6 trillion, but sales are to lenders and LOS vendors could add it.",
+   "attacks": [
+    {"test": "Will customers pay", "finding": "Signer is the head of gold-loan operations or compliance at an NBFC, small finance bank or co-operative bank, from the operations/compliance budget. Motive is regulatory: RBI's directions require a duplicate assay certificate with purity, weights, deductions, defects, image and value for every pledge (https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4633), and RBI barred IIFL Finance from new gold loans in 2024 over deviations in assaying purity and net weight (https://www.oquilia.com/news/rbi-iifl-finance-gold-loan-embargo-assaying-ltv). Lenders already pay for document tools (Rs 1-50 per statement). No evidence yet of a per-pledge price lenders accept.", "evidence": ["E142", "E143", "E76", "E77"], "urls": ["https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=4633", "https://www.oquilia.com/news/rbi-iifl-finance-gold-loan-embargo-assaying-ltv"]},
+    {"test": "Distribution", "finding": "Weak spot: lenders buy through head office, and the biggest gold lenders build in-house. A cheaper route is the long tail: co-operative and small banks and NBFCs growing gold books in UP, Delhi, MP, Rajasthan and Gujarat, and jewellers who act as approved valuers. No evidence on how fast these buy.", "evidence": ["E164", "E165", "E170"]},
+    {"test": "Why now", "finding": "Strong and live: RBI's consolidated gold-loan directions (assay certificate with image, IBJA/exchange valuation by purity, tiered LTV), RBI's Sept 2024 review listing valuation without the customer, LTV monitoring and auction weaknesses (https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=12735), and NBFC gold loans up 70% in a year.", "evidence": ["E142", "E143", "E144", "E163", "E165"], "urls": ["https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=12735"]},
+    {"test": "Why won't incumbents build it", "finding": "Loan-origination vendors such as Pennant are pitching AI across the gold-loan lifecycle (https://www.pennanttech.com/blog/ai-in-gold-lending-how-agentic-ai-is-transforming-indias-oldest-form-of-credit/) and GoldPE sells an automated pawn machine with AI valuation at IBJA rates (hardware) (https://goldpe.co.in/). Pennant's pitch starts after appraisal ('takes the structured information that comes out of the appraisal'), so the photo-plus-reading-to-certificate step and its audit trail are still open. A big LOS vendor could add a certificate template in one release; the defence is image-based checks and a reusable pledge record, which is more than a template. The analyst had no competitor evidence (scored 2), which counts against it.", "evidence": ["E170"], "urls": ["https://www.pennanttech.com/blog/ai-in-gold-lending-how-agentic-ai-is-transforming-indias-oldest-form-of-credit/", "https://goldpe.co.in/"]},
+    {"test": "Regulatory and data risk", "finding": "Medium: the product supports, not replaces, the lender's appraiser, so no licence is needed; but it sits inside RBI-supervised processes (model-risk draft guidance, outsourcing rules) and must not drift into valuation without the customer present.", "evidence": ["E89", "E142"]},
+    {"test": "Industry check", "finding": "Jewellery as an industry ranked lower, but this idea is really lending infrastructure on top of jewellery; the research supports the lender side (high-confidence RBI and market items) more than the shop side.", "evidence": ["E163", "E165", "E142"]},
+    {"test": "Kill criteria", "finding": "No hit: rule is live, data (purity reading, weight, photo) is captured at the counter today, no incumbent bundles it free, no licence needed. Needs existing purity testers, not new hardware, so the brief's no-hardware rule holds.", "evidence": ["E142", "E143"]},
+    {"test": "Large company or niche", "finding": "As a certificate generator it is a niche compliance tool. Path to scale: become the standard digital record of every pledged ornament (assay, image, value) reused for surprise verification, auctions, top-ups, co-lending and securitisation, priced per pledge across a Rs 18.6 trillion book where only ~8% of household gold is monetised. That is a collateral-data rail, a large-company outcome only if several lenders adopt one format.", "evidence": ["E163", "E142", "E144"]}
+   ]
+  },
+  {
+   "idea_id": "I09",
+   "outcome": "killed",
+   "reason": "Killed: Sovos-IRIS already sells notice and litigation modules, there is no evidence CAs pay for notice drafting alone, and drafting errors carry liability; at best a feature of a CA suite.",
+   "attacks": [
+    {"test": "Will customers pay", "finding": "No evidence of what CAs pay for notice replies on their own; they bill clients per notice, so the tool fights their own fee.", "evidence": ["E53"]},
+    {"test": "Distribution", "finding": "Same crowded CA channel as I02.", "evidence": ["E42", "E45"]},
+    {"test": "Why now", "finding": "Tens of thousands of ASMT-10/DRC notices and IMS make it timely, but IMS itself should reduce mismatch notices over time.", "evidence": ["E62", "E36", "E37"]},
+    {"test": "Why won't incumbents build it", "finding": "Sovos acquired IRIS's GST business including notice and litigation management; Clear and Vyapar can add a drafting prompt in one release.", "evidence": ["E55"]},
+    {"test": "Regulatory and data risk", "finding": "Professional liability for wrong replies sits with the CA; hallucinated rulings are a real risk.", "evidence": []},
+    {"test": "Kill criteria", "finding": "Hits b2b-saas 'checkbox feature' and is project-based (churn when the notice closes).", "evidence": ["E55"]},
+    {"test": "Large company or niche", "finding": "Niche feature.", "evidence": []}
+   ]
+  },
+  {
+   "idea_id": "I10",
+   "outcome": "killed",
+   "reason": "Killed: half the value depends on the EU textile passport, which is planned for Q4 2027 and not live; brands push suppliers onto their own platforms like TrusTrace; and tariff-hit exporters buy on price.",
+   "attacks": [
+    {"test": "Will customers pay", "finding": "Factories pay USD 650-1,400 per outsourced audit, but the all-in cost figure is low-confidence, and exporters are absorbing 15-18% of FOB after US tariffs, so new software spend is hard.", "evidence": ["E133", "E132", "E134"]},
+    {"test": "Distribution", "finding": "Tiruppur's association is a visible channel, but the cluster is shrinking headcount after tariffs.", "evidence": ["E184", "E134"]},
+    {"test": "Why now", "finding": "UFLPA and repeat social audits are live; the EU DPP is not (delegated act planned Q4 2027).", "evidence": ["E124", "E131", "E115"]},
+    {"test": "Why won't incumbents build it", "finding": "Brands already buy traceability (TrusTrace) and invite suppliers to upload into the brand's platform, so the supplier-side vault competes with free brand portals.", "evidence": ["E140"]},
+    {"test": "Regulatory and data risk", "finding": "Low licensing risk; data accuracy liability if audit evidence is wrong.", "evidence": []},
+    {"test": "Kill criteria", "finding": "Hits 'the rule the idea depends on is proposed but not live, with no date' for the passport half; Kosha.ai's small raise shows buyers choose on price, not traceability.", "evidence": ["E115", "E118"]},
+    {"test": "Large company or niche", "finding": "Garment-exporter compliance vault is a niche today; it could become an I04 module when the EU passport goes live.", "evidence": ["E135"]}
+   ]
+  }
+ ],
+ "survivors": ["I01", "I04", "I08"]
+}

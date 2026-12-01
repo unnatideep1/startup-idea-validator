@@ -1,0 +1,27 @@
+{
+  "title": "AI's Jio moment for traditional Indian industries",
+  "slug": "ai-jio-moment-traditional-industries",
+  "summary": "Cheap Jio data plus UPI created a wave of new companies (Razorpay, Paytm, Pine Labs, Mosambee) that helped traditional businesses go digital. Find the equivalent with AI: the traditional Indian industry where adoption is the lowest-hanging fruit, and the product (a vertical app or a cross-industry enabler) most likely to become a large company.",
+  "space": "Traditional industry adopting AI",
+  "playbook": "india-traditional-ai",
+  "secondary_playbook": "b2b-saas",
+  "scope": "Open: any traditional Indian industry (manufacturing, retail and kirana, construction, real estate, logistics, agriculture, healthcare, education, MSME services, government). Both vertical products for one industry and cross-industry enablers ('AI rails', like Razorpay or Pine Labs for payments) are in scope.",
+  "industry": "Open (decided by the industry scan)",
+  "use_case": "Open: any workflow where AI removes manual work, paperwork, language friction or delay",
+  "geography": "India",
+  "buyer": "Businesses or institutions in the chosen industry, or the platforms that serve many of them (decided by research)",
+  "user": "Owners, staff and field workers, many of whom work in Indian languages and on phones",
+  "business_model": "Open: SaaS, per-transaction, take rate, or embedded in an existing platform",
+  "key_questions": [
+    "What is AI's 'Jio moment': which cost collapse or new capability (cheap inference, Indian-language voice, document understanding) now makes adoption cheap for small businesses?",
+    "In the Jio and UPI wave, which layer captured the most value (rails, merchant tools like POS and payment gateways, or vertical apps), and what does that imply for AI?",
+    "Which public rails (UPI, ONDC, Account Aggregator, ULI, GSTN e-invoicing, Bhashini) can an AI product build on?"
+  ],
+  "constraints": [
+    "No hardware manufacturing",
+    "Ambition is a large company, not a lifestyle business: the idea must be able to reach many businesses"
+  ],
+  "goal": "One industry and one product with evidence of demand and willingness to pay, a clear path to scale (like Razorpay on UPI), and a first test that can run in 4 weeks",
+  "prior_runs": [],
+  "approved": "2026-11-20"
+}

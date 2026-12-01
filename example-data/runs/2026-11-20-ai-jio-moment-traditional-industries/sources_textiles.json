@@ -1,0 +1,396 @@
+{
+  "industry": "Textiles & garments",
+  "sources": [
+    {
+      "id": "S92",
+      "name": "Textile Insights: Tiruppur knitwear exports FY25",
+      "url": "https://textileinsights.in/tiruppur-knitwear-exports-surge-20-to-rs-40000-cr-in-fy25/",
+      "type": "industry press (quotes TEA, AEPC)",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q2",
+        "Q6"
+      ],
+      "why": "Cluster size and AEPC RMG export total, quoted from association heads",
+      "credibility": 3,
+      "recency": "2025-07-04",
+      "bias": "trade press, association optimism",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S93",
+      "name": "European Commission: Digital Product Passport - textile apparel",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en",
+      "type": "government / regulatory (EU)",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q5",
+        "Q7",
+        "Q12"
+      ],
+      "why": "Primary source on DPP scope and timeline for textiles",
+      "credibility": 5,
+      "recency": "2026 (page live Nov 2026)",
+      "bias": "none (regulator)",
+      "access": "free",
+      "india_relevance": "medium"
+    },
+    {
+      "id": "S94",
+      "name": "YourStory: Kosha.ai textile traceability profile",
+      "url": "https://yourstory.com/2025/12/this-startup-is-bringing-clarity-to-indias-textile-supply-chain",
+      "type": "funding & newcomers",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q3",
+        "Q8",
+        "Q9"
+      ],
+      "why": "Indian AI/traceability newcomer, funding and founder view of data gaps",
+      "credibility": 3,
+      "recency": "2025-12-05",
+      "bias": "founder-sourced profile",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S95",
+      "name": "AprilTax (CA, Surat): Section 43B(h) MSME 45-day rule",
+      "url": "https://getapril.in/blog/section-43b-h-msme-payment-45-days",
+      "type": "regulatory explainer (CA)",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q5",
+        "Q7"
+      ],
+      "why": "Clear statement of 15/45-day payment rule and 2026 section mapping",
+      "credibility": 4,
+      "recency": "updated 2026-11-12",
+      "bias": "vendor blog but cites Act",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S96",
+      "name": "Vastra ERP pricing page",
+      "url": "https://vastraerp.com/pricing",
+      "type": "competitor pricing",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q3",
+        "Q4"
+      ],
+      "why": "Published price for textile ERP",
+      "credibility": 4,
+      "recency": "live Nov 2026",
+      "bias": "vendor",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S97",
+      "name": "Wizix: Textile ERP software price in India (Surat)",
+      "url": "https://wizix.in/blog/textile-erp-software-price-india/",
+      "type": "competitor pricing",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q4"
+      ],
+      "why": "Market price bands for textile software in India",
+      "credibility": 3,
+      "recency": "2026-07-28",
+      "bias": "vendor marketing",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S98",
+      "name": "US CBP: UFLPA enforcement statistics",
+      "url": "https://www.cbp.gov/newsroom/stats/trade/uyghur-forced-labor-prevention-act-enforcement-statistics",
+      "type": "government / regulatory (US)",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q5"
+      ],
+      "why": "Primary statement of UFLPA rebuttable presumption on cotton goods",
+      "credibility": 5,
+      "recency": "modified 2026-11-04",
+      "bias": "none (regulator)",
+      "access": "free",
+      "india_relevance": "medium"
+    },
+    {
+      "id": "S99",
+      "name": "Terra Insight: ITC-04 quarterly reconciliation for textile job work",
+      "url": "https://www.terra-insight.com/insights/itc-04-quarterly-return-textile-job-work-reconciliation/",
+      "type": "practitioner how-to (vendor)",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q1",
+        "Q5",
+        "Q12"
+      ],
+      "why": "Describes manual challan-to-ITC-04 reconciliation in job-work chains",
+      "credibility": 3,
+      "recency": "2026-07-06",
+      "bias": "reconciliation vendor content",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S100",
+      "name": "Economic Times: Groyyo raises $9.3M",
+      "url": "https://economictimes.indiatimes.com/tech/funding/manufacturing-automation-platform-groyyo-raises-9-3-million-led-by-cornerstone-ventures/articleshow/132443199.cms",
+      "type": "funding & newcomers",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q3",
+        "Q9",
+        "Q11"
+      ],
+      "why": "Largest recent AI-apparel raise; revenue and network size",
+      "credibility": 4,
+      "recency": "2026-07-16",
+      "bias": "company-provided numbers",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S101",
+      "name": "UN ESCAP/ILO/UN Women: Migrant women garment workers in Tiruppur",
+      "url": "https://repository.unescap.org/items/2afa26c3-33d7-4cb1-bf0f-85229b23bb84",
+      "type": "academic / multilateral",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q14"
+      ],
+      "why": "Origin states of Tiruppur workforce -> languages",
+      "credibility": 5,
+      "recency": "2026-06-15",
+      "bias": "none",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S102",
+      "name": "BusinessLine: Bhashini 22 languages, 20M requests/day",
+      "url": "https://www.thehindubusinessline.com/news/bhashini-eyes-100-language-translation-accuracy-expand-languages-list/article70098988.ece",
+      "type": "public rails",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q10",
+        "Q12",
+        "Q14"
+      ],
+      "why": "Bhashini capability and usage",
+      "credibility": 4,
+      "recency": "2025-09-27",
+      "bias": "CEO interview",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S103",
+      "name": "Apparel-Merchandising: Spider net of certifications and audits",
+      "url": "https://www.apparel-merchandising.com/2026/07/the-spider-net-of-certifications-and.html",
+      "type": "customer voice / practitioner blog",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q1",
+        "Q4",
+        "Q8"
+      ],
+      "why": "Audit fatigue, WRAP survey numbers, cost per audit",
+      "credibility": 3,
+      "recency": "2026-07-03",
+      "bias": "practitioner opinion; cost estimates are illustrative",
+      "access": "free",
+      "india_relevance": "medium"
+    },
+    {
+      "id": "S104",
+      "name": "Asia Sourcing: Factory audit India pricing",
+      "url": "https://asiasourcing.co.in/services/factory-audit-india",
+      "type": "competitor pricing (outsourced service)",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q4"
+      ],
+      "why": "Published price of social/technical audits in India",
+      "credibility": 4,
+      "recency": "live Nov 2026",
+      "bias": "vendor",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S105",
+      "name": "BusinessLine: US tariffs choke orders for Indian textile exporters",
+      "url": "https://www.thehindubusinessline.com/companies/punitive-us-tariffs-choke-orders-squeeze-margins-and-force-production-cuts-for-indian-textile-exporters/article70402455.ece",
+      "type": "news (quotes AEPC, exporters)",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q1",
+        "Q6"
+      ],
+      "why": "Margin squeeze, order losses in Tiruppur",
+      "credibility": 4,
+      "recency": "2025-12-16",
+      "bias": "exporter lobbying angle",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S106",
+      "name": "New Indian Express: India-EU FTA to expand market for textile exporters",
+      "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Jan/26/india-eu-fta-to-expand-market-for-textile-and-apparel-exporters",
+      "type": "news (quotes TEA, AEPC)",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q6",
+        "Q7"
+      ],
+      "why": "EU FTA, Tiruppur EU exposure",
+      "credibility": 4,
+      "recency": "2026-01-26",
+      "bias": "association optimism",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S107",
+      "name": "Times of India: FOSTTA polls (Surat traders body)",
+      "url": "https://timesofindia.indiatimes.com/city/surat/fostta-polls-on-june-20-to-decide-leadership-of-surat-textile-traders/articleshow/131428302.cms",
+      "type": "news / association",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q2",
+        "Q13"
+      ],
+      "why": "Size of Surat traders' association = channel",
+      "credibility": 4,
+      "recency": "2026-06-01",
+      "bias": "none",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S108",
+      "name": "Rabi Agrawal & Associates: GST IMS practical guide",
+      "url": "https://www.rabiagrawalassociates.com/blog/gst-invoice-management-system-ims-accept-reject-pending-credit-notes",
+      "type": "regulatory explainer (CA)",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q7",
+        "Q12"
+      ],
+      "why": "IMS rail mechanics and 2026 GST Council status",
+      "credibility": 4,
+      "recency": "2026-10-16",
+      "bias": "CA firm blog",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S109",
+      "name": "Dinamalar (Tamil): Tiruppur job-work firms await dues before Diwali",
+      "url": "https://www.dinamalar.com/news/tamil-nadu-district-news-tiruppur/job-firms-expect-to-clear-dues-before-diwali/4353452",
+      "type": "local-language press",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q1",
+        "Q5",
+        "Q8",
+        "Q14"
+      ],
+      "why": "Voice of Tamil job-work owners on 30-90 day payment delays",
+      "credibility": 4,
+      "recency": "2026-10-18",
+      "bias": "none",
+      "access": "free",
+      "india_relevance": "high"
+    },
+    {
+      "id": "S110",
+      "name": "TrusTrace (about + home)",
+      "url": "https://trustrace.com/about-us",
+      "type": "competitor",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q3",
+        "Q11"
+      ],
+      "why": "Global traceability SaaS with Indian roots, sells to brands",
+      "credibility": 4,
+      "recency": "live Nov 2026",
+      "bias": "vendor",
+      "access": "free",
+      "india_relevance": "medium"
+    },
+    {
+      "id": "S111",
+      "name": "ZipDo: Top 10 textile billing software 2026",
+      "url": "https://zipdo.co/best/textile-billing-software/",
+      "type": "customer voice proxy (review listicle)",
+      "industries": [
+        "Textiles"
+      ],
+      "questions": [
+        "Q3",
+        "Q8"
+      ],
+      "why": "Lists Tally/Busy/Vyapar as default and cons on job-work reconciliation",
+      "credibility": 2,
+      "recency": "updated 2026-11-20",
+      "bias": "commissioned desk research, likely AI-written",
+      "access": "free",
+      "india_relevance": "high"
+    }
+  ],
+  "gaps": [
+    "Q9/Q13 partial: no named customer reviews (Play Store/Reddit blocked) and no sales-cycle data; route inferred from associations (TEA, FOSTTA).",
+    "Q2: no textile-specific Udyam/MSME count opened; PIB pages returned 403 (pib.gov.in PRID 2157862, 2098770, 2219250).",
+    "Q10: no source directly on AI cost collapse for this industry; Bhashini only.",
+    "Dry/unreachable URLs not registered: TOI Surat weavers Rs 25 cr default (no body), News18 Gujarati Rs 100 cr Nepal dues (no body), Business Standard Groyyo (403), Naukri (timeout), Reddit (bot wall), AEPC home, GST portal news.",
+    "Q4: no evidence of what job workers/traders pay for collections or factoring (TReDS) - next step."
+  ]
+}

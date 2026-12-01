@@ -1,0 +1,157 @@
+{
+ "textiles": [
+  {
+   "idea": "AI receivables + 45-day MSME claim agent on WhatsApp (Tamil/Gujarati voice) for job workers and weavers: reads challans/invoices, tracks the 43B(h) clock against each buyer, sends polite reminders, and nudges buyers' accountants with the deduction-loss amount; later routes to TReDS/invoice finance. Job workers pay ~Rs 500-1,000/month or a % of recovered dues; lenders pay per lead.",
+   "why": "Payment delays of 30-90 days despite 45-day rule; buyer loses tax deduction - makes the buyer's CA chase it; IMS gives invoice-level data.",
+   "evidence": [
+    "E138",
+    "E139",
+    "E119",
+    "E120",
+    "E137",
+    "E136"
+   ]
+  },
+  {
+   "idea": "Job-work challan-to-ITC-04 copilot for Tiruppur/Surat principals: photo/WhatsApp capture of Rule 55 challans, auto-match returns across multi-hop chains, ageing vs 1-year deemed-supply clock, file-ready ITC-04. Sold via TEA/FOSTTA and CAs at Rs 2-5k/month - under Vastra/Tally-add-on pricing.",
+   "why": "Manual reconciliation at challan-serial level; billing tools weak on job chaining; buyers already pay Rs 500-12,000/month for textile software.",
+   "evidence": [
+    "E125",
+    "E126",
+    "E141",
+    "E121",
+    "E122",
+    "E123"
+   ]
+  },
+  {
+   "idea": "Supplier-side 'audit & passport pack' for exporters: AI assembles one reusable evidence vault (wages, hours, fire safety, fibre/origin docs) and auto-fills each brand's audit questionnaire, UFLPA cotton chain-of-custody and future EU DPP fields; exporter pays per audit pack (~USD 300-1,000, below the USD 650-1,400 audit fee) or brands pay via TrusTrace-like integrations.",
+   "why": "3-5 audits/yr, same documents re-prepared; UFLPA presumption and EU DPP push proof onto suppliers; EU FTA shifts exports toward EU.",
+   "evidence": [
+    "E131",
+    "E132",
+    "E133",
+    "E124",
+    "E115",
+    "E116",
+    "E135",
+    "E140"
+   ]
+  }
+ ],
+ "jewellery": [
+  {
+   "idea": "AI old-gold intake desk: phone camera + XRF/touchstone reading + scale photo -> purity/weight record, GST-correct two-line exchange invoice (Rule 32(5)), TCS/PAN checks; sold per-transaction to the ~2.3 lakh BIS jewellers, priced Rs 1,000-2,000/month",
+   "why": "Exchange is 40-46% of sales at chains and growing; mis-invoicing triggers notices; existing ERPs treat it as a field, not a workflow",
+   "evidence": [
+    "E166",
+    "E168",
+    "E171",
+    "E145",
+    "E153"
+   ]
+  },
+  {
+   "idea": "Girvi/gold-loan assay copilot for small jewellers and NBFC branches: image + weight + purity -> RBI-format e-certificate, IBJA-based valuation, LTV alerts; jeweller earns as gold-loan origination partner, lender pays per file",
+   "why": "Rs 18.6 trillion market growing 50%; RBI now mandates standard assay certificates with images; fintechs moved to own books and need cheap valuers in UP/Gujarat growth belts",
+   "evidence": [
+    "E142",
+    "E143",
+    "E163",
+    "E164",
+    "E165",
+    "E170"
+   ]
+  },
+  {
+   "idea": "Vernacular WhatsApp AI sales + custom-order desk for jewellers: live-rate quotes, Gujarati/Hindi replies, karigar stage updates; SaaS Rs 2-5K/month paid by shop owner",
+   "why": "Single case shows 14%->38% enquiry-to-visit and faster custom orders; generic ledgers fail; incumbents focus on billing not front-office",
+   "evidence": [
+    "E158",
+    "E159",
+    "E156",
+    "E152",
+    "E157"
+   ]
+  }
+ ],
+ "exporters": [
+  {
+   "idea": "AI 'export document co-pilot' on WhatsApp: exporter forwards PO/proforma; AI drafts invoice, packing list, eCoO data and shipping-bill checklist, cross-checks HSN, invoice number and GSTIN against GST data before the CHA files. Paid by MSME exporter per shipment (~Rs 150-300) or bundled by the CHA.",
+   "why": "Errors from re-keying and CHA templates lose refunds and sailings; CHAs charge Rs 3-8k/shipment and a clerk costs ~Rs 3.5 L/yr; eCoO is already electronic at 7,000/day.",
+   "evidence": [
+    "E187",
+    "E193",
+    "E194",
+    "E192",
+    "E191",
+    "E181"
+   ]
+  },
+  {
+   "idea": "Post-shipment 'money recovery' agent: auto-matches bank IRMs to shipping bills via the DGFT eBRC API, files eBRCs in bulk, and chases stuck IGST/drawback/RoDTEP claims (reads ICEGATE error codes, drafts amendment letters). Priced as a % of recovered refunds or per shipment; sold through CHAs and payment platforms.",
+   "why": "eBRC API and bulk upload now exist; refunds stall on mismatches; vendors already charge Rs 5-12k/month for this; RoDTEP misses are recoverable only within one year.",
+   "evidence": [
+    "E180",
+    "E175",
+    "E185",
+    "E193",
+    "E194",
+    "E189"
+   ]
+  },
+  {
+   "idea": "EPM-funded 'export readiness' layer for clusters: AI that handles market-switch compliance (new-market CoO/FTA rules, CBAM emissions data packs for engineering MSMEs) sold B2B2C via EPCs, cluster associations and DGFT district cells, co-funded by Niryat Disha.",
+   "why": "US tariffs push MSMEs to EU/new markets; CBAM expands to engineering goods in 2028; EPM funds compliance and cluster capacity-building with Rs 25,060 cr.",
+   "evidence": [
+    "E172",
+    "E173",
+    "E182",
+    "E183",
+    "E184",
+    "E178"
+   ]
+  }
+ ],
+ "pharma": [
+  {
+   "idea": "AI expiry/returns & claims agent for distributors: reads chemist return lists (photos/WhatsApp), matches each strip to original invoice and batch (QR where present), computes LBE at agreed rules (MRP-25%), files claims to each manufacturer/CFA and chases credit notes, reconciling them in GST IMS. Distributor pays per claim recovered (take rate) or ~Rs 1-3k/month.",
+   "why": "Claim matching failures and manual reviews are the visible rupee pain (zero-value notes, LBE disputes); new QR and IMS rails make matching automatable; Marg focuses on ordering/payment, not claims recovery.",
+   "evidence": [
+    "E206",
+    "E207",
+    "E208",
+    "E209",
+    "E216",
+    "E217",
+    "E229",
+    "E214"
+   ]
+  },
+  {
+   "idea": "Hindi/Hinglish WhatsApp + voice order agent sitting on top of the distributor's existing Marg/on-prem ERP: chemist sends voice note or photo of a list, AI maps to SKUs, checks stock/scheme, posts order; sold via Marg channel partners or AIOCD state units at ~Rs 500-1,000/month per distributor.",
+   "why": "Ordering still on paper/WhatsApp with staff copy-pasting; AI order parsing in Hindi works (Rio Health); but Marg's AI ordering push means it must be a layer that partners resell, not a rival ERP.",
+   "evidence": [
+    "E224",
+    "E230",
+    "E226",
+    "E203",
+    "E204",
+    "E231"
+   ]
+  },
+  {
+   "idea": "Chemist compliance co-pilot: auto-fills Schedule H1 register from billing + prescription photo, flags DPCO/MRP and banned-FDC stock, and generates expiry return lists within the 30-day CDSCO window; chemists pay ~Rs 200-400/month, upsold by distributors.",
+   "why": "Paper registers and inspection risk; frequent rule shocks (FDC ban, MRP changes); offline chemists under e-pharmacy pressure need cheap tools; price anchored to Marg renewal Rs 4-9k/yr.",
+   "evidence": [
+    "E218",
+    "E219",
+    "E207",
+    "E227",
+    "E211",
+    "E215",
+    "E221"
+   ]
+  }
+ ]
+}

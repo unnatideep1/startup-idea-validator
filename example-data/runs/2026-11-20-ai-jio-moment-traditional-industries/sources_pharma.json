@@ -1,0 +1,404 @@
+{
+ "industry": "Pharma distribution & chemists",
+ "sources": [
+  {
+   "id": "S152",
+   "name": "AIOCD - About us",
+   "url": "https://aiocd.org/about-us/",
+   "type": "industry body",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q2",
+    "Q13"
+   ],
+   "why": "Apex trade body; member count and channel for reaching chemists",
+   "credibility": 4,
+   "recency": "undated page, crawled 2026-11",
+   "bias": "Advocacy body; inflates reach",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S153",
+   "name": "Entrepreneur India - Jashvik commits Rs 400 cr+ to Marg ERP",
+   "url": "https://india.entrepreneur.com/news-and-trends/jashvik-capital-commits-over-inr-400-cr-to-marg-erp-for/495344",
+   "type": "funding news",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q3",
+    "Q9",
+    "Q11",
+    "Q13"
+   ],
+   "why": "Incumbent's share, channel network and AI ordering push",
+   "credibility": 4,
+   "recency": "2025-08-01",
+   "bias": "Company-supplied claims",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S154",
+   "name": "Pharmabiz - AIOCD mandates 'MRP minus 25%' for LBE claims",
+   "url": "https://www.pharmabiz.com/ArticleDetails.aspx?aid=182863&sid=1",
+   "type": "trade press",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q1",
+    "Q5",
+    "Q8"
+   ],
+   "why": "Expiry/near-expiry claim disputes and FDC-ban returns",
+   "credibility": 4,
+   "recency": "2025-12-06",
+   "bias": "Pro-trade framing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S155",
+   "name": "Pharmabiz - Abbott to review zero-value credit notes",
+   "url": "https://www.pharmabiz.com/NewsDetails.aspx?aid=186692&sid=2",
+   "type": "trade press",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q1",
+    "Q8"
+   ],
+   "why": "Concrete claims-matching failure (missing purchase references)",
+   "credibility": 4,
+   "recency": "2026-06-23",
+   "bias": "Pro-trade framing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S156",
+   "name": "Express Pharma - Primus Partners Rs 48,000 cr leakage report",
+   "url": "https://www.expresspharma.in/primus-partners-launches-thought-leadership-report-highlighting-nearly-%e2%82%b948000-crore-annual-pharma-value-leakage/",
+   "type": "consulting report coverage",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q1",
+    "Q6"
+   ],
+   "why": "Rupee size of expiry/overstock leakage",
+   "credibility": 3,
+   "recency": "2026-07-22",
+   "bias": "Consultancy thought leadership; mostly govt/household leakage, not trade",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S157",
+   "name": "Business Today - Chemists protest online medicine sales",
+   "url": "https://www.businesstoday.in/industry/pharma/story/chemists-protest-online-medicine-sales-seek-tighter-regulation-of-e-pharmacies-532550-2026-05-20",
+   "type": "news",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q5",
+    "Q6"
+   ],
+   "why": "E-pharmacy and quick-commerce threat; market size",
+   "credibility": 4,
+   "recency": "2026-05-20",
+   "bias": "Balanced news",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S158",
+   "name": "Doctors108 - E-pharmacies: the regulatory limbo explained",
+   "url": "https://doctors108.com/articles/for-doctors/e-pharmacies-in-india-the-regulatory-limbo-explained/",
+   "type": "legal explainer",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q5"
+   ],
+   "why": "Status of 2018 draft e-pharmacy rules and court orders",
+   "credibility": 3,
+   "recency": "2026-08-30",
+   "bias": "Secondary explainer, not primary law",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S159",
+   "name": "Marg ERP - Pharma distribution software page",
+   "url": "https://margcompusoft.com/pharma-software.html",
+   "type": "competitor product page",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q3",
+    "Q11",
+    "Q12"
+   ],
+   "why": "Incumbent feature set: ERP-to-ERP ordering, Marg Pay, PDF purchase import",
+   "credibility": 4,
+   "recency": "live 2026-11",
+   "bias": "Vendor marketing",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S160",
+   "name": "Unify Software (Marg partner) - Marg price list",
+   "url": "https://www.margsolutions.com/marg-software-price-list.php",
+   "type": "pricing page",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q4",
+    "Q13"
+   ],
+   "why": "Rupee price of the dominant pharma ERP via channel partner",
+   "credibility": 3,
+   "recency": "live 2026-11",
+   "bias": "Reseller page; may differ from Marg list",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S161",
+   "name": "RAPS - India expands mandatory QR codes for traceability",
+   "url": "https://www.raps.org/resource/asia-pacific-roundup-india-expands-mandatory-use-of-qr-codes-for-traceability-starts-phased-transition.html",
+   "type": "regulatory news",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q5",
+    "Q7",
+    "Q12"
+   ],
+   "why": "New track-and-trace rail and deadlines (PIB original blocked)",
+   "credibility": 4,
+   "recency": "2026-06-29",
+   "bias": "Neutral",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S162",
+   "name": "ShelfLifePro - Schedule H1 digital register",
+   "url": "https://shelflifepro.in/blog/schedule-h1-digital-register-pharmacy-compliance",
+   "type": "vendor blog / customer voice",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q1",
+    "Q5",
+    "Q3"
+   ],
+   "why": "Paper register reality at chemists and compliance fields",
+   "credibility": 3,
+   "recency": "2026-01-20",
+   "bias": "Vendor selling the fix",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S163",
+   "name": "Software Advice - MARG ERP 9+ reviews",
+   "url": "https://www.softwareadvice.com/erp/marg-erp-9-plus-profile/reviews/",
+   "type": "customer reviews",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q8",
+    "Q4"
+   ],
+   "why": "Complaints about incumbent support, pricing, partner model",
+   "credibility": 3,
+   "recency": "reviews 2019-2026",
+   "bias": "Self-selected reviewers; small n=55",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S164",
+   "name": "Indian Startup Times - Retailio deep dive",
+   "url": "https://www.indianstartuptimes.com/startup-deep-dive/retailio-deep-dive/",
+   "type": "startup profile",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q3",
+    "Q9",
+    "Q11"
+   ],
+   "why": "B2B ordering + embedded credit model",
+   "credibility": 3,
+   "recency": "2026-10",
+   "bias": "Aggregator; funding undisclosed",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S165",
+   "name": "Inc42 - Pharmarack profile",
+   "url": "https://inc42.com/company/pharmarack/",
+   "type": "startup database",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q3",
+    "Q9"
+   ],
+   "why": "Revenue of a B2B ordering/SaaS player",
+   "credibility": 4,
+   "recency": "FY25 data",
+   "bias": "Datalabs estimates",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S166",
+   "name": "BestStartup - Fundly.ai $4M pre-Series A",
+   "url": "https://beststartup.in/fundly-ai-4-million-pre-series-a-pharma-india-2026/",
+   "type": "funding news",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q1",
+    "Q2",
+    "Q9",
+    "Q10",
+    "Q11"
+   ],
+   "why": "AI-native ordering+credit newcomer; workflow description",
+   "credibility": 3,
+   "recency": "2026-09-09",
+   "bias": "Promotional tone",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S167",
+   "name": "Founderland - Rio Health raises $4.5M",
+   "url": "https://founderland.ai/articles/rio-health-raises-45m-to-scale-20-minute-pharmacy-network-mukyxv4i",
+   "type": "funding news",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q6",
+    "Q9",
+    "Q10",
+    "Q14"
+   ],
+   "why": "AI order parsing in Hindi/Hinglish, quick pharmacy",
+   "credibility": 3,
+   "recency": "2026-09-28",
+   "bias": "Secondary, cites Business Standard",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S168",
+   "name": "AajTak (Hindi) - What companies do with returned expired medicines",
+   "url": "https://www.aajtak.in/information/story/what-happens-to-expired-medicines-returned-to-pharmacy-companies-tstf-dskc-2630250-2026-08-26",
+   "type": "local-language press",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q5",
+    "Q14"
+   ],
+   "why": "CDSCO 2025 guidance on return within 30 days; Hindi framing",
+   "credibility": 3,
+   "recency": "2026-08-26",
+   "bias": "General audience",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S169",
+   "name": "Pharmarketin - Indian Pharmaceutical Market 2026",
+   "url": "https://pharmarketin.com/indian-pharmaceutical-market-2026-size-growth-structure/",
+   "type": "market data compilation",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q2",
+    "Q6"
+   ],
+   "why": "IPM size from Pharmarack/IQVIA",
+   "credibility": 3,
+   "recency": "2026-10-13",
+   "bias": "Secondary compilation",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S170",
+   "name": "Tally Solutions - GST IMS and GSTR-2B credit-note changes",
+   "url": "https://tallysolutions.com/gst/gst-ims-and-gstr-2b-new-mechanism-to-correct-itc-mismatches-in-gstr-3b/",
+   "type": "public rail explainer",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q7",
+    "Q12"
+   ],
+   "why": "IMS rail that touches every credit note",
+   "credibility": 4,
+   "recency": "2026-10-19",
+   "bias": "Vendor but factual",
+   "access": "free",
+   "india_relevance": "high"
+  },
+  {
+   "id": "S171",
+   "name": "RichAutomate - Marg ERP WhatsApp integration guide 2026",
+   "url": "https://richautomate.in/blog/marg-erp-whatsapp-integration-india-2026-setup-guide",
+   "type": "integrator blog / workaround",
+   "industries": [
+    "Pharma distribution"
+   ],
+   "questions": [
+    "Q8",
+    "Q1",
+    "Q12"
+   ],
+   "why": "Workarounds: staff copy-pasting into WhatsApp; on-prem Marg",
+   "credibility": 3,
+   "recency": "2026-07-30",
+   "bias": "Vendor selling integration",
+   "access": "free",
+   "india_relevance": "high"
+  }
+ ],
+ "gaps": [
+  "Q13 sales cycle length and who signs at distributors not directly evidenced (only channel-partner route via Marg)",
+  "Q14 language: thin; only Hindi/Hinglish ordering (Rio) and Hindi press; no survey of chemists' working language",
+  "Q4: no price data for B2B ordering apps (Pharmarack/Retailio take rates) or for claims-clerk salaries",
+  "Demand-signal job posts: Naukri page timed out; PIB QR press release returned 403; RebateLedger buyback page 402 (no source IDs left, not logged)",
+  "Q1 rupee cost of trade-level expiry (distributor/chemist) not found; only system-wide Rs 48,000 cr estimate"
+ ]
+}

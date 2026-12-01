@@ -1,0 +1,459 @@
+{
+ "method": "evidence-based industry screen",
+ "playbook": "india-traditional-ai",
+ "rubric": [
+  {
+   "criterion": "Pain & money at stake",
+   "weight": 20
+  },
+  {
+   "criterion": "Digital readiness",
+   "weight": 15
+  },
+  {
+   "criterion": "Buyer reachability & sales cycle",
+   "weight": 15
+  },
+  {
+   "criterion": "Willingness to pay for software",
+   "weight": 15
+  },
+  {
+   "criterion": "Competition density (low is good)",
+   "weight": 15
+  },
+  {
+   "criterion": "Why now (rules & rails)",
+   "weight": 10
+  },
+  {
+   "criterion": "Regulatory friction (low is good)",
+   "weight": 10
+  }
+ ],
+ "coverage_note": "Scores come from evidence.json only; the two quick screens are shown as priors. Evidence per industry (plus 29 cross-industry items): CA & tax practices 36 (13 high-confidence), Pharma distribution 30 (13 high-confidence), MSME exporters 25 (12 high-confidence), MSME credit (lenders) 31 (24 high-confidence), Textiles 30 (17 high-confidence), Jewellery 30 (12 high-confidence), Tier-2 hospitals 19 (4 high-confidence). Tier-2 hospitals has the thinnest and least reliable coverage, so its scores are capped at 3 except pain, and its confidence is low. Textiles has no evidence on regulatory friction, so that criterion is a neutral 3.",
+ "industries": [
+  {
+   "rank": 1,
+   "industry": "CA & tax practices",
+   "score": 82,
+   "scores": {
+    "Pain & money at stake": 4,
+    "Digital readiness": 5,
+    "Buyer reachability & sales cycle": 5,
+    "Willingness to pay for software": 4,
+    "Competition density (low is good)": 2,
+    "Why now (rules & rails)": 5,
+    "Regulatory friction (low is good)": 4
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E34",
+     "E37",
+     "E56",
+     "E57",
+     "E62"
+    ],
+    "Digital readiness": [
+     "E40",
+     "E45",
+     "E46",
+     "E51"
+    ],
+    "Buyer reachability & sales cycle": [
+     "E42",
+     "E43",
+     "E44",
+     "E46"
+    ],
+    "Willingness to pay for software": [
+     "E45",
+     "E53"
+    ],
+    "Competition density (low is good)": [
+     "E45",
+     "E47",
+     "E49",
+     "E52",
+     "E53",
+     "E55"
+    ],
+    "Why now (rules & rails)": [
+     "E31",
+     "E36",
+     "E62"
+    ],
+    "Regulatory friction (low is good)": [
+     "E60",
+     "E61"
+    ]
+   },
+   "verdict": "Lowest-hanging fruit: about 1.55 lakh practising CA firms already file online and buy GST tools, and the IMS rule made from April 2026 forces invoice-by-invoice ITC work every month (E36, E42, E45); the catch is a crowded GST-tool market (E52, E53).",
+   "lowest_hanging_fruit": "An ITC/IMS judgement copilot that tells CA staff which supplier invoices to accept, reject or hold for each client (E35, E36).",
+   "evidence_count": 36,
+   "high_confidence_items": 13,
+   "confidence": "high",
+   "prior_scores": {
+    "scan": 82,
+    "recheck": 77
+   }
+  },
+  {
+   "rank": 2,
+   "industry": "Pharma distribution",
+   "score": 75,
+   "scores": {
+    "Pain & money at stake": 4,
+    "Digital readiness": 4,
+    "Buyer reachability & sales cycle": 5,
+    "Willingness to pay for software": 4,
+    "Competition density (low is good)": 2,
+    "Why now (rules & rails)": 4,
+    "Regulatory friction (low is good)": 3
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E206",
+     "E208",
+     "E209",
+     "E210"
+    ],
+    "Digital readiness": [
+     "E203",
+     "E213"
+    ],
+    "Buyer reachability & sales cycle": [
+     "E202",
+     "E203",
+     "E206"
+    ],
+    "Willingness to pay for software": [
+     "E203",
+     "E215"
+    ],
+    "Competition density (low is good)": [
+     "E204",
+     "E213",
+     "E222",
+     "E225"
+    ],
+    "Why now (rules & rails)": [
+     "E206",
+     "E207",
+     "E216",
+     "E229"
+    ],
+    "Regulatory friction (low is good)": [
+     "E212",
+     "E219"
+    ]
+   },
+   "verdict": "Strong second: distributors already pay for Marg and are reachable through AIOCD, and near-expiry claims leak visible money (8% of one maker's return claims got zero-value notes) (E203, E206, E208), but ordering and payments are already crowded (E204, E225).",
+   "lowest_hanging_fruit": "A returns and expiry-claim agent that matches each returned strip to its invoice and batch and chases the credit note (E206, E208, E217, E229).",
+   "evidence_count": 30,
+   "high_confidence_items": 13,
+   "confidence": "medium",
+   "prior_scores": {
+    "scan": 53,
+    "recheck": 62
+   }
+  },
+  {
+   "rank": 3,
+   "industry": "MSME exporters",
+   "score": 74,
+   "scores": {
+    "Pain & money at stake": 4,
+    "Digital readiness": 4,
+    "Buyer reachability & sales cycle": 3,
+    "Willingness to pay for software": 4,
+    "Competition density (low is good)": 3,
+    "Why now (rules & rails)": 5,
+    "Regulatory friction (low is good)": 3
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E187",
+     "E191",
+     "E192",
+     "E193",
+     "E195"
+    ],
+    "Digital readiness": [
+     "E176",
+     "E180",
+     "E181"
+    ],
+    "Buyer reachability & sales cycle": [
+     "E173",
+     "E184",
+     "E188"
+    ],
+    "Willingness to pay for software": [
+     "E185",
+     "E191",
+     "E192"
+    ],
+    "Competition density (low is good)": [
+     "E186",
+     "E188",
+     "E189"
+    ],
+    "Why now (rules & rails)": [
+     "E172",
+     "E180",
+     "E181",
+     "E182"
+    ],
+    "Regulatory friction (low is good)": [
+     "E180"
+    ]
+   },
+   "verdict": "Good fruit with fresh rails: eCoO and the eBRC API went digital in 2024-25 and exporters already pay per shipment for documents, yet refunds still stall on typed-twice mismatches (E180, E181, E185, E193); buyers are spread out and harder to reach (E177, E188).",
+   "lowest_hanging_fruit": "A document cross-check copilot that catches invoice, shipping-bill and GST mismatches before the CHA files (E187, E193, E194).",
+   "evidence_count": 25,
+   "high_confidence_items": 12,
+   "confidence": "medium",
+   "prior_scores": {
+    "scan": null,
+    "recheck": 62
+   }
+  },
+  {
+   "rank": 4,
+   "industry": "MSME credit (lenders)",
+   "score": 72,
+   "scores": {
+    "Pain & money at stake": 4,
+    "Digital readiness": 5,
+    "Buyer reachability & sales cycle": 2,
+    "Willingness to pay for software": 5,
+    "Competition density (low is good)": 2,
+    "Why now (rules & rails)": 5,
+    "Regulatory friction (low is good)": 2
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E83",
+     "E84",
+     "E90"
+    ],
+    "Digital readiness": [
+     "E69",
+     "E71"
+    ],
+    "Buyer reachability & sales cycle": [
+     "E69",
+     "E77",
+     "E78"
+    ],
+    "Willingness to pay for software": [
+     "E73",
+     "E76",
+     "E77",
+     "E85"
+    ],
+    "Competition density (low is good)": [
+     "E76",
+     "E85",
+     "E86"
+    ],
+    "Why now (rules & rails)": [
+     "E69",
+     "E71",
+     "E73",
+     "E89"
+    ],
+    "Regulatory friction (low is good)": [
+     "E66",
+     "E67",
+     "E68",
+     "E89"
+    ]
+   },
+   "verdict": "Big budgets and new rails (AA, ULI) but not low-hanging: few buyers, tenders, RBI rules and funded incumbents like FinBox and Perfios make each sale slow (E69, E77, E85, E86, E89).",
+   "lowest_hanging_fruit": "A first-draft credit memo built from AA bank data, GST returns and ULI data for small-business loans (E69, E71, E90).",
+   "evidence_count": 31,
+   "high_confidence_items": 24,
+   "confidence": "high",
+   "prior_scores": {
+    "scan": 76,
+    "recheck": 76
+   }
+  },
+  {
+   "rank": 5,
+   "industry": "Textiles",
+   "score": 72,
+   "scores": {
+    "Pain & money at stake": 4,
+    "Digital readiness": 3,
+    "Buyer reachability & sales cycle": 4,
+    "Willingness to pay for software": 3,
+    "Competition density (low is good)": 4,
+    "Why now (rules & rails)": 4,
+    "Regulatory friction (low is good)": 3
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E120",
+     "E125",
+     "E132",
+     "E138",
+     "E139"
+    ],
+    "Digital readiness": [
+     "E117",
+     "E123",
+     "E141"
+    ],
+    "Buyer reachability & sales cycle": [
+     "E112",
+     "E136",
+     "E184"
+    ],
+    "Willingness to pay for software": [
+     "E118",
+     "E121",
+     "E122"
+    ],
+    "Competition density (low is good)": [
+     "E118",
+     "E128",
+     "E141"
+    ],
+    "Why now (rules & rails)": [
+     "E115",
+     "E119",
+     "E135",
+     "E137"
+    ]
+   },
+   "verdict": "Open field but weak payers: tools are thin and clusters are easy to reach (E128, E136, E141), yet job workers wait 30-90 days to be paid and the price-led trade spends little on software (E118, E138).",
+   "lowest_hanging_fruit": "A WhatsApp agent that tracks each buyer's 45-day payment clock for job workers and chases dues (E119, E138, E139).",
+   "evidence_count": 30,
+   "high_confidence_items": 17,
+   "confidence": "medium",
+   "prior_scores": {
+    "scan": 52,
+    "recheck": 63
+   }
+  },
+  {
+   "rank": 6,
+   "industry": "Jewellery",
+   "score": 72,
+   "scores": {
+    "Pain & money at stake": 4,
+    "Digital readiness": 3,
+    "Buyer reachability & sales cycle": 4,
+    "Willingness to pay for software": 4,
+    "Competition density (low is good)": 3,
+    "Why now (rules & rails)": 4,
+    "Regulatory friction (low is good)": 3
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E152",
+     "E166",
+     "E167",
+     "E171"
+    ],
+    "Digital readiness": [
+     "E150",
+     "E152",
+     "E157"
+    ],
+    "Buyer reachability & sales cycle": [
+     "E145",
+     "E151"
+    ],
+    "Willingness to pay for software": [
+     "E153",
+     "E154"
+    ],
+    "Competition density (low is good)": [
+     "E151",
+     "E156",
+     "E160"
+    ],
+    "Why now (rules & rails)": [
+     "E142",
+     "E143",
+     "E149",
+     "E166"
+    ],
+    "Regulatory friction (low is good)": [
+     "E145",
+     "E148"
+    ]
+   },
+   "verdict": "Real but mid-sized fruit: 2.3 lakh registered shops already pay small SaaS fees and old-gold exchange is now 40-45% of sales at chains (E145, E153, E166), but ERPs already bundle the basic compliance (E151).",
+   "lowest_hanging_fruit": "An old-gold intake desk that records purity and weight and writes a GST-correct exchange invoice (E166, E171).",
+   "evidence_count": 30,
+   "high_confidence_items": 12,
+   "confidence": "medium",
+   "prior_scores": {
+    "scan": 60,
+    "recheck": 63
+   }
+  },
+  {
+   "rank": 7,
+   "industry": "Tier-2 hospitals",
+   "score": 61,
+   "scores": {
+    "Pain & money at stake": 4,
+    "Digital readiness": 3,
+    "Buyer reachability & sales cycle": 3,
+    "Willingness to pay for software": 3,
+    "Competition density (low is good)": 2,
+    "Why now (rules & rails)": 3,
+    "Regulatory friction (low is good)": 3
+   },
+   "score_evidence": {
+    "Pain & money at stake": [
+     "E95",
+     "E96",
+     "E98",
+     "E110",
+     "E111"
+    ],
+    "Digital readiness": [
+     "E94",
+     "E105",
+     "E110"
+    ],
+    "Buyer reachability & sales cycle": [
+     "E93",
+     "E99",
+     "E101"
+    ],
+    "Willingness to pay for software": [
+     "E104"
+    ],
+    "Competition density (low is good)": [
+     "E102",
+     "E104"
+    ],
+    "Why now (rules & rails)": [
+     "E94",
+     "E96"
+    ],
+    "Regulatory friction (low is good)": [
+     "E17"
+    ]
+   },
+   "verdict": "Big money stuck but not low-hanging: thousands of crores of scheme claims are unpaid, yet much of it waits on state budget releases rather than paperwork, Care.fi faces 260 rivals on small revenue, and only 19 evidence items cover the sector (E98, E104, E111).",
+   "lowest_hanging_fruit": "A PM-JAY claim-file builder that checks package codes and documents before submission (E105, E106, E109).",
+   "evidence_count": 19,
+   "high_confidence_items": 4,
+   "confidence": "low",
+   "prior_scores": {
+    "scan": 73,
+    "recheck": 64
+   }
+  }
+ ],
+ "summary": "CA & tax practices is the lowest-hanging fruit (82): a reachable, already-paying buyer of about 1.55 lakh firms, with a new rule (IMS) creating monthly work (E36, E42, E45). Pharma distribution and MSME exporters come next, both with visible money leaks and new rails, ahead of lenders, whose budgets are large but whose sales are slow and regulated (E77, E89, E180, E208). Jewellery and textiles are open but pay less, and Tier-2 hospitals ranks last mainly because the stuck money is a state budget problem and the evidence is thin (E98, E104)."
+}
