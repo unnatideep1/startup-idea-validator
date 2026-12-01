@@ -1,13 +1,13 @@
 {
-  "name": "idea-pipeline",
+  "name": "startup-idea-validator",
   "owner": {
     "name": "Unnati Deep"
   },
   "plugins": [
     {
-      "name": "idea-pipeline",
+      "name": "startup-idea-validator",
       "source": "./",
-      "description": "Turn any business-idea brief into one researched top pick, with sourced evidence at every step and a progressive HTML dashboard."
+      "description": "Describe a business idea or space. AI agents research it, try to kill it, and return the one idea most worth testing, with a source for every claim."
     }
   ]
 }

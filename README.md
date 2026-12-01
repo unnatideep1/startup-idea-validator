@@ -1,18 +1,18 @@
-# idea-pipeline
+# Startup Idea Validator
 
-A Claude plugin that turns any business-idea brief into **one researched top pick**. It works for consumer apps, B2B SaaS, traditional Indian industries adopting AI, or a new space. Every claim carries a source, and a dashboard fills in as each stage finishes.
+Describe a business idea or a space. AI agents research it, try to kill it, and return the one idea most worth testing, with a source for every claim.
 
-**It finds the industry; it doesn't assume it.** You describe a space ("AI for traditional Indian industries"), not a solution. The pipeline first screens many industries for the lowest-hanging fruit, then researches the best few side by side, and only then picks the solution with the highest chance of success. If you do name one industry, it screens that industry's segments instead.
+Works for consumer apps, B2B SaaS, traditional industries adopting AI, or any new space.
 
-- **Industry scout:** screens 12-20 industries (or segments) on the playbook's screen rubric and shortlists about 3, with a "why not now" for every other one.
-- **Source hunter:** works out what to ask and names the exact sources to answer it (portals, associations, forums, review pages, job posts), not "industry reports".
-- **Source checker:** builds its own list blind, then audits the hunter's plan for gaps and bias.
-- **Researcher:** builds an evidence log. Each item has a URL, the date accessed, a quote and a confidence level.
-- **Analyst:** scores ideas from all shortlisted industries on the playbook's rubric and returns one top 10.
-- **Red team:** the kill gate. It tries to sink every idea and leaves about three.
-- **Entrepreneur:** picks one industry and solution, says why for each, and names the riskiest assumption to test first.
+## How it helps
 
-You approve three things: the brief, the top 10 and the pick.
+- **Saves weeks of desk research.** Agents work out the right sources for your space (government portals, industry bodies, reviews, forums, job posts) and collect the evidence.
+- **No made-up claims.** Every data point links to its source.
+- **Tests ideas before you build.** A red team tries to kill each idea on willingness to pay, distribution, competition and regulation. In the example run, it cut 10 ideas to 3.
+- **Tells you what to test first.** The pick comes with its riskiest assumption and a cheap test to run.
+- **You stay in control.** It stops for your approval after the brief, the top 10 and the pick.
+
+Results show in one dashboard. See the [example run](#example-a-real-run).
 
 ## How it works
 
@@ -77,7 +77,9 @@ idea-pipeline-data/
 5. Top 10 ideas as short cards, tagged by industry. Expand one for the reasoning, scores, red-team verdict and cited evidence.
 6. The pick: industry and solution, why each, and the riskiest assumption with its test
 
-**Example (a real run):** open [`example-data/runs/2026-11-20-ai-jio-moment-traditional-industries/dashboard.html`](example-data/runs/2026-11-20-ai-jio-moment-traditional-industries/dashboard.html), built from the brief in [`example-data/briefs/`](example-data/briefs/ai-jio-moment-traditional-industries.md): "find AI's Jio moment for traditional Indian industries". It screens 19 industries, runs a blind re-check of the screen, ranks a top 10 across the shortlisted industries on cited evidence, red-teams them and picks an expiry and returns claim agent for pharma distributors, with the riskiest assumption and a 4-week test. `playbook_proposals.md` shows the playbook changes the run suggested. The research is from November 2026 and has not been tested with customers.
+### Example (a real run)
+
+ open [`example-data/runs/2026-11-20-ai-jio-moment-traditional-industries/dashboard.html`](example-data/runs/2026-11-20-ai-jio-moment-traditional-industries/dashboard.html), built from the brief in [`example-data/briefs/`](example-data/briefs/ai-jio-moment-traditional-industries.md): "find AI's Jio moment for traditional Indian industries". It screens 19 industries, runs a blind re-check of the screen, ranks a top 10 across the shortlisted industries on cited evidence, red-teams them and picks an expiry and returns claim agent for pharma distributors, with the riskiest assumption and a 4-week test. `playbook_proposals.md` shows the playbook changes the run suggested. The research is from November 2026 and has not been tested with customers.
 
 ## Install
 
@@ -85,13 +87,13 @@ idea-pipeline-data/
 
 **Claude Code:**
 ```
-/plugin marketplace add unnatideep1/idea-pipeline
-/plugin install idea-pipeline@idea-pipeline
+/plugin marketplace add unnatideep1/startup-idea-validator
+/plugin install startup-idea-validator@startup-idea-validator
 ```
 
-**Cowork:** add `unnatideep1/idea-pipeline` as a plugin source in the plugins settings, then install **idea-pipeline**.
+**Cowork:** add `unnatideep1/startup-idea-validator` as a plugin source in the plugins settings, then install **startup-idea-validator**.
 
-**Local clone:** `/plugin marketplace add /path/to/idea-pipeline`.
+**Local clone:** `/plugin marketplace add /path/to/startup-idea-validator`.
 
 ## Use
 
