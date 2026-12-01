@@ -79,7 +79,7 @@ idea-pipeline-data/
 
 ### Example (a real run)
 
- open [`example-data/runs/2026-11-20-ai-jio-moment-traditional-industries/dashboard.html`](example-data/runs/2026-11-20-ai-jio-moment-traditional-industries/dashboard.html), built from the brief in [`example-data/briefs/`](example-data/briefs/ai-jio-moment-traditional-industries.md): "find AI's Jio moment for traditional Indian industries". It screens 19 industries, runs a blind re-check of the screen, ranks a top 10 across the shortlisted industries on cited evidence, red-teams them and picks an expiry and returns claim agent for pharma distributors, with the riskiest assumption and a 4-week test. `playbook_proposals.md` shows the playbook changes the run suggested. The research is from November 2026 and has not been tested with customers.
+Open [`example-data/runs/2026-11-20-ai-jio-moment-traditional-industries/dashboard.html`](example-data/runs/2026-11-20-ai-jio-moment-traditional-industries/dashboard.html), built from the brief in [`example-data/briefs/`](example-data/briefs/ai-jio-moment-traditional-industries.md): "find AI's Jio moment for traditional Indian industries". It screens 19 industries, runs a blind re-check of the screen, ranks a top 10 across the shortlisted industries on cited evidence, red-teams them and picks an expiry and returns claim agent for pharma distributors, with the riskiest assumption and a 4-week test. `playbook_proposals.md` shows the playbook changes the run suggested. The research is from November 2026 and has not been tested with customers.
 
 ## Install
 
